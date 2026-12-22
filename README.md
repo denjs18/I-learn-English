@@ -11,10 +11,14 @@ Les choix pédagogiques et leurs sources sont dans [docs/METHODE.md](docs/METHOD
 
 ## L'installer sur un téléphone
 
-Il faut que le dossier `app/` soit en ligne. Avec GitHub Pages : *Settings → Pages → Source : GitHub Actions*, puis relancer l'action « Mise en ligne ». Ensuite, ouvrir l'adresse obtenue :
+L'app est en ligne ici : **https://denjs18.github.io/I-learn-English/**
 
-- **iPhone** : dans Safari, bouton Partager, puis « Sur l'écran d'accueil »
-- **Android** : dans Chrome, menu ⋮, puis « Ajouter à l'écran d'accueil »
+- **iPhone** : ouvrir l'adresse dans Safari, bouton Partager, puis « Sur l'écran d'accueil »
+- **Android** : ouvrir l'adresse dans Chrome, menu ⋮, puis « Ajouter à l'écran d'accueil »
+
+Ouvrir ensuite l'app depuis son icône **avant** de passer le test de niveau : sur iPhone, la progression faite dans Safari ne suit pas dans l'app installée.
+
+Chaque envoi sur `main` lance les tests, puis met en ligne le dossier `app/` (*Settings → Pages → Source : GitHub Actions*).
 
 La progression reste dans le téléphone. *Progrès → Réglages* permet de la copier, de la restaurer, d'ajouter une personne et de télécharger toutes les voix.
 
