@@ -1,0 +1,637 @@
+# c-adjectifs|Adjectifs courants|mots courants
+awake|réveillé|A1|Were you awake at 2:30 last night?|Étais-tu réveillé à 2 h 30 la nuit dernière ?
+bad|mauvais|A1|She is in a bad mood.|Elle est de mauvaise humeur.
+beautiful|beau, belle|A1|He showed us a beautiful hat.|Il nous montra un beau chapeau.
+best|meilleur|A1|I want to be the best.|Je veux être le meilleur.
+better|meilleur, mieux|A1|We can be a lot better.|Nous pouvons être bien meilleurs.
+black|noir|A1|Do you see a black horse?|Est-ce que tu vois un cheval noir ?
+blank|vierge, vide|A1|This page was intentionally left blank.|Cette page est laissée intentionnellement vide.
+blue|bleu|A1|Do you have any in blue?|En avez-vous en bleu ?
+broken|cassé|A1|I knew my leg was broken.|Je savais que ma jambe était cassée.
+brown|marron, brun|A1|They have brown skin and black hair.|Ils ont la peau marron et les cheveux noirs.
+careful|prudent|A1|I need to be more careful.|Je dois être plus prudent.
+clean|propre|A1|I put on some clean clothes.|Je mets des vêtements propres.
+closed|fermé|A1|The gate is closed at eight.|La porte est fermée à huit heures.
+cool|frais, cool|A1|It was nice and cool there.|Il y faisait beau et frais.
+cute|mignon|A1|I know that she is cute.|Je sais qu'elle est mignonne.
+dear|cher|A1|She is dear to me.|Elle m'est chère.
+delicious|délicieux|A1|This is delicious. What is it?|C'est délicieux. Qu'est-ce que c'est?
+dirty|sale|A1|Keep your dirty hands off me!|Ôte tes sales pattes de moi !
+dry|sec|A1|The air is dry in here.|L'air est sec ici.
+due|prévu, dû|A1|Give credit where credit is due.|Honneur à celui auquel l'honneur est dû.
+elementary|élémentaire|A1|She took an elementary Spanish course.|Elle a suivi un cours élémentaire d'espagnol.
+everyday|quotidien|A1|She wanted to get away from everyday life.|Elle voulait échapper au train-train quotidien.
+excellent|excellent|A1|I think it's an excellent idea.|Je pense que c'est une excellente idée.
+exciting|passionnant, excitant|A1|Today is a very exciting day.|Aujourd'hui est une journée passionnante.
+false|faux|A1|I don't want to raise false hopes.|Je ne veux pas générer de faux espoirs.
+fat|gros, gras|A1||
+favorite|préféré|A1|I don't have a favorite song.|Je n'ai pas de chanson préférée.
+first|premier|A1|I need a first aid kit.|Il me faut une trousse de premier secours.
+foggy|brumeux|A1|She slowly disappeared into the foggy forest.|Elle disparut lentement dans la forêt brumeuse.
+following|suivant|A1|The situation changed the following year.|La situation changea l'année suivante.
+foreign|étranger|A1|Do you have any foreign books?|Avez-vous des livres étrangers ?
+glad|content, ravi|A1|I am glad to see her.|Je suis contente de la voir.
+good|bon|A1|He must be a good boy.|C'est sûrement un bon garçon.
+gray|gris|A1|I picked out the gray hat.|J'ai choisi le chapeau gris.
+great|génial, grand|A1|I think you're a great guy.|Je trouve que tu es un mec génial.
+green|vert|A1|I don't care for green tea.|Je n'aime pas le thé vert.
+high|haut, élevé|A1|Jump as high as you can.|Saute le plus haut que tu peux.
+hot|chaud|A1|It is too hot to work.|Il fait trop chaud pour travailler.
+hungry|affamé, qui a faim|A1|I'm as hungry as a bear.|Je suis aussi affamé qu'un ours.
+ideal|idéal|A1|He is an ideal husband for me.|C'est un mari idéal pour moi.
+interested|intéressé|A1|I am interested in this story.|Cette histoire m'intéresse.
+long|long|A1|Do I have to wait long?|Dois-je attendre longtemps ?
+lovely|charmant, adorable|A1|He's a lovely young man.|C'est un charmant jeune homme.
+lucky|chanceux|A1|I may win if I'm lucky.|Je peux gagner si j'ai de la chance.
+merry|joyeux|A1|Merry Christmas to all of you!|Joyeux Noël à vous tous !
+only|seul, unique|A1|I only need to buy one.|J'ai seulement besoin d'en acheter un.
+orange|orange|A1|Do you guys want an orange?|Voulez-vous une orange ?
+own|propre (à soi)|A1|I like being my own boss.|J'aime être mon propre patron.
+personal|personnel|A1|May I ask a personal question?|Puis-je poser une question personnelle ?
+pink|rose|A1|Pink is not just for girls.|Le rose n'est pas que pour les filles.
+poor|pauvre|A1|She is as poor as ever.|Elle est toujours aussi pauvre.
+rainy|pluvieux|A1|Monday will be a rainy day.|Lundi sera un jour pluvieux.
+real|vrai, réel|A1|We had a real good time.|On a vraiment passé un bon moment.
+red|rouge|A1|I have a new red car.|J'ai une nouvelle voiture rouge.
+rich|riche|A1|He is said to be rich.|On dit qu'il est riche.
+second|deuxième|A1|She is a second year student.|C'est une élève de deuxième année.
+social|social|A1|My sister is engaged in social work.|Ma sœur s'implique dans des œuvres sociales.
+sorry|désolé|A1|I'm sorry I have to go.|Désolé, je dois partir.
+special|spécial|A1|This is a very special night.|C'est une nuit très spéciale.
+successful|qui réussit, réussi|A1|We want it to be successful.|Nous voulons que ce soit une réussite.
+sure|sûr|A1|I'm not sure I get it.|Je ne suis pas sûr de comprendre.
+sweet|sucré, doux|A1|My sister has a sweet tooth.|Ma sœur aime les sucreries.
+thick|épais|A1|The wall is two meters thick.|Le mur est épais de deux mètres.
+thin|mince, fin|A1|He was a tall, thin man.|C'était un homme grand et mince.
+tired|fatigué|A1|I am too tired to run.|Je suis trop fatigué pour courir.
+true|vrai|A1|I know it to be true.|Je sais que c'est vrai.
+well|bien|A1|I may as well go now.|Je ferais bien d'y aller maintenant.
+white|blanc|A1|I don't have a white shirt.|Je n'ai pas de chemise blanche.
+wonderful|merveilleux|A1|I think it's a wonderful idea.|Je pense que c'est une merveilleuse idée.
+yellow|jaune|A1|Some of the balls are yellow.|Certaines boules sont jaunes.
+young|jeune|A1|He met a nice young man.|Il a rencontré un gentil jeune homme.
+last|dernier|A2|I was the last in line.|J'étais le dernier de la file.
+next|prochain|A2|He has a test next week.|Il a un examen la semaine prochaine.
+additional|supplémentaire|A2|Do you have plans for additional education?|Avez-vous des projets de formation supplémentaire ?
+adult|adulte|A2|He treats me as an adult.|Il me traite comme un adulte.
+advanced|avancé|A2|The army advanced up the hill.|L'armée avança sur la colline.
+alive|vivant, en vie|A2|One of the dogs is alive.|L'un des chiens est vivant.
+annoying|agaçant, énervant|A2|What kind of things do you find annoying?|Quel genre de choses trouvez-vous agaçantes ?
+appropriate|approprié|A2|I don't think that that's appropriate.|Je ne pense pas que cela soit approprié.
+armed|armé|A2|He is armed to the teeth.|Il est armé jusqu'aux dents.
+artificial|artificiel|A2|Artificial intelligence is changing the world.|L'intelligence artificielle change le monde.
+asleep|endormi|A2|I fell asleep on the couch.|Je me suis endormi sur le canapé.
+attractive|attirant|A2|I think she is charming and attractive.|Je la trouve charmante et attirante.
+automatic|automatique|A2|Do you drive a manual or automatic?|Est-ce que tu conduis une boîte manuelle ou automatique ?
+basic|élémentaire, de base|A2|Mathematics is basic to all sciences.|Les mathématiques sont la base de toute science.
+boiled|bouilli|A2|Water turns into steam when it is boiled.|L'eau se transforme en vapeur quand elle est bouillie.
+brilliant|brillant|A2|I've just had a brilliant idea.|Je viens d'avoir une brillante idée.
+chemical|chimique|A2|The chemical formula for water is H₂O.|La formule chimique de l'eau est H₂O.
+classic|classique|A2|He had a classic education.|Il a suivi un parcours scolaire classique.
+clear|clair|A2|I just want to be clear.|Je veux simplement être clair.
+colorful|coloré|A2|Women like colorful umbrellas.|Les femmes apprécient les parapluies colorés.
+comfortable|confortable|A2|I found the bed very comfortable.|J’ai trouvé le lit très confortable.
+common|commun, courant|A2|We had a lot in common.|On avait beaucoup de choses en commun.
+crazy|fou|A2|I was young and crazy once.|J'étais jeune et fou autrefois.
+daily|quotidien|A2|Tell me about your daily life.|Parle-moi de ta vie quotidienne.
+direct|direct|A2|Let me give you a direct answer.|Laissez-moi vous donner une réponse directe.
+disappointing|décevant|A2|That movie was a bit disappointing.|Ce film était un peu décevant.
+dishonest|malhonnête|A2|I think that's kind of dishonest.|Je trouve que c'est un peu malhonnête.
+double|double|A2|Are you living a double life?|Est-ce que tu mènes une double vie ?
+electric|électrique|A2|Have you paid the electric bill?|As-tu payé la facture d'électricité ?
+embarrassing|gênant|A2|This is kind of embarrassing.|C'est un peu gênant.
+energetic|énergique|A2|How come you're always so energetic?|Comment se fait-il que vous soyez toujours aussi énergique ?
+enormous|énorme|A2|An elephant is an enormous animal.|Un éléphant est un animal énorme.
+extra|supplémentaire|A2|Do you have an extra key?|Avez-vous une clé supplémentaire ?
+familiar|familier|A2|His name is familiar to us.|Son nom nous est familier.
+fancy|chic, fantaisie|A2|We ate at a fancy restaurant.|On a mangé dans un restaurant chic.
+fantastic|fantastique|A2|I think it's a fantastic idea.|Je pense que c'est une idée fantastique.
+fascinating|fascinant|A2|This book is a fascinating read.|Ce livre est une lecture fascinante.
+female|femelle, féminin|A2|A doe is a female deer.|La biche est la femelle du cerf.
+final|final, dernier|A2|I just had my final exam today.|Je viens de passer mon examen final aujourd'hui.
+fresh|frais|A2|None of these eggs are fresh.|Aucun de ces œufs n'est frais.
+fried|frit|A2|Avoid fried foods for a while.|Évitez la friture pour un temps.
+frightened|effrayé|A2|I'm sorry if I frightened you.|Je suis désolé si je t'ai effrayé.
+frightening|effrayant|A2|Is bungee jumping frightening or fun?|Le saut à l'élastique, c'est effrayant ou amusant ?
+gentle|doux|A2|The doctor is gentle with his patients.|Le docteur est doux avec ses patients.
+golden|doré, en or|A2|I have a nice golden fountain pen.|J'ai un joli stylo-plume doré.
+greedy|avide, gourmand|A2|I know Tom is a greedy man.|Je sais que Tom est un homme avide.
+handicapped|handicapé|A2|She devoted her life to helping the handicapped.|Elle a consacré sa vie à l'aide aux handicapés.
+harmful|nocif|A2|This medicine has no harmful side effects.|Ce médicament n'a pas d'effets secondaires nocifs.
+helpful|serviable, utile|A2|I'm just trying to be helpful.|J'essaie juste d'être serviable.
+human|humain|A2|He is devoid of human feeling.|Il est dépourvu de sentiments humains.
+impatient|impatient|A2|He is impatient to see you.|Il est impatient de te voir.
+impossible|impossible|A2|It is impossible to do it.|C'est impossible à faire.
+inexpensive|bon marché|A2|We stayed at an inexpensive hotel.|On a séjourné dans un hôtel bon marché.
+instant|instantané|A2|"Coffee?" "Is it instant?" "Yes." "Then no."|« Café ? » « Instantané ? » « Oui. » « Alors, non. »
+intelligent|intelligent|A2|He is less intelligent than me.|Il est moins intelligent que moi.
+international|international|A2|English has become an international language.|L'anglais est devenu une langue internationale.
+latest|dernier, plus récent|A2|Have you heard the latest rumors?|As-tu entendu les dernières rumeurs ?
+local|local|A2|I'll give you a local anesthetic.|Je vais vous administrer un anesthésique local.
+logical|logique|A2|It's the logical thing to do.|C'est la chose logique à faire.
+lost|perdu|A2|I lost a lot of blood.|J’ai perdu beaucoup de sang.
+low|bas|A2|I try to keep a low profile.|J'essaie de faire profil bas.
+mad|fou, furieux|A2|I feel like I'm going mad.|J'ai l'impression de devenir fou.
+magic|magique|A2|I wish I had a magic wand.|J'aimerais avoir une baguette magique.
+major|majeur|A2|Traffic is a major urban problem.|La circulation est un problème urbain majeur.
+married|marié|A2|I got married 8 years ago.|Je me suis marié il y a 8 ans.
+marvelous|merveilleux|A2|She has a marvelous sense of humor.|Elle a un merveilleux sens de l'humour.
+medical|médical|A2|We need to get some medical supplies.|Il nous faut nous procurer des articles médicaux.
+military|militaire|A2|My dad was in the military.|Mon père était militaire.
+missing|disparu, manquant|A2|One of my suitcases is missing.|Une de mes valises a disparu.
+modern|moderne|A2|I read a lot of modern authors.|Je lis beaucoup d'auteurs modernes.
+musical|musical|A2|Did you come from a musical family?|Viens-tu d'une famille de musiciens ?
+mysterious|mystérieux|A2|This place has a mysterious atmosphere.|Cet endroit a une atmosphère mystérieuse.
+national|national|A2|It's a matter of national pride.|C'est une question de fierté nationale.
+natural|naturel|A2|Natural food will do you good.|La nourriture naturelle te fera du bien.
+negative|négatif|A2|Why are you being so negative?|Pourquoi es-tu si négatif ?
+normal|normal|A2|I just want to be normal.|Je veux simplement être normal.
+official|officiel|A2|This list is not official.|Cette liste n'est pas officielle.
+original|original|A2|He has a lot of original ideas.|Il a beaucoup d'idées originales.
+peaceful|paisible|A2|Country life is very peaceful in comparison with city life.|La vie campagnarde est très paisible en comparaison de la vie citadine.
+perfect|parfait|A2|I want it to be perfect.|Je veux que ce soit parfait.
+physical|physique|A2|He is in excellent physical condition.|Il est en excellente condition physique.
+pleasant|agréable|A2|Did you have a pleasant trip?|As-tu passé un agréable voyage ?
+pleased|content|A2|She was pleased with the gift.|Elle était contente du cadeau.
+political|politique|A2|They formed a new political party.|Ils ont formé un nouveau parti politique.
+popular|populaire|A2|This is a real popular item.|C'est un article fort populaire.
+powerful|puissant|A2|Germany then had a powerful army.|L'Allemagne avait alors une armée puissante.
+precise|précis|A2|The measurements need to be precise.|Les mesures doivent être précises.
+private|privé|A2|May I see you in private?|Puis-je vous voir en privé ?
+professional|professionnel|A2|You're a professional, and I'm an amateur.|Tu es un professionnel et je suis un amateur.
+proper|correct, convenable|A2|You need proper shoes for hiking.|Il te faut des chaussures convenables pour randonner.
+quick|rapide|A2|I want to make this quick.|Je veux faire ça rapidement.
+recent|récent|A2|Recent advances in medicine are remarkable.|Les récentes avancées de la médecine sont remarquables.
+regular|régulier|A2|We have a lot of regular customers.|Nous avons beaucoup de clients réguliers.
+relaxed|détendu|A2|They relaxed in front of the fire.|Ils se détendirent face au feu.
+remote|éloigné|A2|Remote forest clearings turn out to be great places for raves.|Les clairières éloignées se révèlent être des endroits idéaux pour des raves.
+retired|à la retraite|A2|He retired at the age of 65.|Il a pris sa retraite à 65 ans.
+romantic|romantique|A2|I am not romantic at all.|Je ne suis pas du tout romantique.
+royal|royal|A2|The royal wedding was a magnificent occasion.|Le mariage royal fut un événement magnifique.
+scientific|scientifique|A2|Your theory has no scientific basis.|Ta théorie n'a pas de fondement scientifique.
+separate|séparé|A2|We'll have to separate the wires.|Nous devrons séparer les fils.
+significant|important, significatif|A2|He has made a significant decision.|Il a pris une importante décision.
+silly|bête, idiot|A2|I suppose it was a bit silly.|Je suppose que c'était un peu bête.
+simple|simple|A2|It isn't as simple as that.|Ce n'est pas si simple.
+single|célibataire, seul|A2|Are both of you still single?|Êtes-vous tous les deux célibataires ?
+sleepless|sans sommeil|A2||
+sleepy|qui a sommeil|A2|He seems to be very sleepy.|Il a l'air d'avoir très sommeil.
+specific|précis, spécifique|A2|Can you be a bit more specific?|Peux-tu être un peu plus précis ?
+sudden|soudain|A2|His sudden death was a tragedy.|Son soudain décès fut une tragédie.
+surprising|surprenant|A2|It was surprising that she said that.|Il était surprenant qu'elle ait dit ça.
+tidy|rangé, ordonné|A2|The cottage was clean and tidy.|Le cottage était propre et bien rangé.
+traditional|traditionnel|A2|Noh is a traditional Japanese art.|Le nô est un art traditionnel japonais.
+uncertain|incertain|A2|Tom's future remains uncertain.|L'avenir de Tom reste incertain.
+uncomfortable|inconfortable, mal à l'aise|A2|I'm uncomfortable in these new shoes.|Ces nouvelles chaussures sont inconfortables.
+uneasy|mal à l'aise|A2|I felt very uneasy.|Je me sentis fort mal à l'aise.
+unfair|injuste|A2|You're being very unfair to me.|Tu deviens très injuste envers moi.
+unforgettable|inoubliable|A2|It was an unforgettable experience.|Ce fut une expérience inoubliable.
+unhappy|malheureux|A2|I never want us to be unhappy.|Jamais je ne veux que nous soyons malheureux.
+unhealthy|malsain|A2|I think it's unhealthy to eat more than 20 oranges a day.|Je pense qu'il est malsain de manger plus de 20 oranges par jour.
+unimportant|sans importance|A2|I wouldn't say it was unimportant.|Je ne dirais pas que c'était sans importance.
+unknown|inconnu|A2|The cause of the fire is unknown.|La cause de l'incendie est inconnue.
+unnecessary|inutile|A2|My presence seems to be unnecessary.|Ma présence semble être inutile.
+unpleasant|désagréable|A2|This fruit has an unpleasant smell.|Ce fruit a une odeur désagréable.
+unusual|inhabituel|A2|This is a rather unusual request.|C'est une demande plutôt inhabituelle.
+used|d'occasion, utilisé|A2|She should have bought a used car.|Elle aurait dû s'acheter une voiture d'occasion.
+usual|habituel|A2|I got up early as usual.|Je me suis levé tôt, comme d'habitude.
+violent|violent|A2|The police said I was violent.|La police a dit que j'étais violent.
+weekly|hebdomadaire|A2|Don't forget our weekly meeting.|N'oubliez pas notre réunion hebdomadaire.
+well-known|bien connu|A2|He's a well-known television personality.|C'est une personnalité bien connue de la télévision.
+wet|mouillé|A2|I don't mind if I get wet.|Je m'en moque si je suis mouillé.
+wild|sauvage|A2|A fox is a wild animal.|Le renard est un animal sauvage.
+wise|sage|A2|I think that might be wise.|Je pense que ce serait sage.
+wooden|en bois|A2|I like to wear wooden clogs.|J'aime porter des sabots en bois.
+worse|pire|A2|It could be a lot worse.|Ça pourrait être bien pire.
+worst|pire|A2|The worst is yet to come.|Le pire reste encore à venir.
+general|général|B1|He reached the rank of general.|Il atteignit le grade de général.
+able|capable|B1|I was able to do it.|J'étais capable de le faire.
+abnormal|anormal|B1|This warm weather is abnormal for February.|Ce temps chaud est anormal pour un mois de février.
+absent|absent|B1|I'll be absent for a week.|Pendant une semaine, je serai absent.
+absolute|absolu|B1|I have absolute trust in you.|J'ai une absolue confiance en vous.
+abstract|abstrait|B1|The theory is too abstract for me.|La théorie est trop abstraite pour moi.
+abundant|abondant|B1|Oil is abundant in that country.|Le pétrole est abondant dans ce pays.
+academic|universitaire, scolaire|B1|She always prides herself on her academic background.|Elle tire toujours gloire de sa formation universitaire.
+accessible|accessible|B1|This airport is easily accessible by bus.|Cet aéroport est facilement accessible par le bus.
+active|actif|B1|The stock market is very active.|Le marché des changes est très actif.
+adorable|adorable|B1|The cat is adorable.|Le chat est adorable.
+aggressive|agressif|B1|I tried to be more aggressive.|J'ai essayé de me montrer plus agressif.
+alcoholic|alcoolisé, alcoolique|B1|Sake is a traditional Japanese alcoholic drink.|Le saké est une boisson alcoolique traditionnelle japonaise.
+alike|semblable, pareil|B1|They are all alike to me.|Ils sont tous semblables à moi.
+allergic|allergique|B1|Are you allergic to any foods?|Êtes-vous allergique à certains aliments ?
+amazed|stupéfait|B1|I'm amazed at your audacity.|Je suis stupéfait de votre audace.
+amusing|amusant|B1|I fail to see what's so amusing.|Je n'arrive pas à voir ce qui est si amusant.
+annual|annuel|B1|How much is the annual membership fee?|Que coûte la cotisation annuelle ?
+apparent|apparent|B1|His apparent anger proved to be only a joke.|Son apparente colère n'était en fait qu'une plaisanterie.
+artistic|artistique|B1|I have absolutely no artistic skills.|Je n'ai absolument aucun talent artistique.
+aware|conscient|B1|I was aware of the danger.|J'étais conscient du danger.
+bare|nu|B1|The top of the hill was bare.|Le sommet de la colline était nu.
+bent|tordu, plié|B1|The tines of the fork were bent.|Les dents de la fourchette étaient tordues.
+bilingual|bilingue|B1|My friend is bilingual.|Mon ami est bilingue.
+bold|audacieux|B1|We need somebody with bold new ideas.|Nous avons besoin de quelqu'un avec de nouvelles idées audacieuses.
+brand-new|tout neuf|B1|Maybe I will buy a brand-new computer.|Je vais peut-être acheter un ordinateur tout neuf.
+broad|large|B1|He has broad shoulders.|Il a de larges épaules.
+calm|calme|B1|How can you be so calm?|Comment peux-tu être aussi calme ?
+canned|en conserve|B1|Canned food doesn't interest her.|La nourriture en conserve ne l'intéresse pas.
+capable|capable|B1|He is capable of doing it.|Il est capable de le faire.
+careless|négligent, imprudent|B1|I admit that I was careless.|J'admets avoir été négligent.
+cautious|prudent|B1|I want to be cautious.|Je veux être prudent.
+central|central|B1|Central Park is near where I work.|Central Park est proche de mon lieu de travail.
+challenging|stimulant, difficile|B1|It's both challenging and exciting.|C'est à la fois stimulant et passionnant.
+cheerful|joyeux|B1|Why are you so cheerful?|Pourquoi es-tu si joyeux ?
+chief|principal|B1|Rice is the chief crop in this area.|Le riz est la principale culture de cette région.
+civil|civil|B1|Can we avoid a civil war?|Peut-on éviter une guerre civile ?
+complex|complexe|B1|This is a very complex issue.|C'est un problème très compliqué.
+complicated|compliqué|B1|It isn't as complicated as it sounds.|Ce n'est pas aussi compliqué qu'il y paraît.
+concerned|inquiet|B1|You don't seem to be concerned.|Tu n'as pas l'air d'être inquiète.
+confusing|déroutant|B1|It can be confusing at first.|Ça peut être déroutant, au premier abord.
+conscious|conscient|B1|He was conscious of his mistake.|Il était conscient de son erreur.
+conservative|conservateur|B1|A conservative is not always a reactionary.|Un conservateur n'est pas toujours un réactionnaire.
+considerable|considérable|B1|Keeping a car is a considerable expense.|Entretenir une voiture, c'est une dépense considérable.
+contrary|contraire|B1|I have no proof to the contrary.|Je n'ai aucune preuve du contraire.
+countless|innombrable|B1|Countless stars were twinkling in the sky.|D'innombrables étoiles scintillaient dans le ciel.
+courageous|courageux|B1|I think that Tom is courageous.|Je pense que Tom est courageux.
+critical|critique|B1|Your mother is in critical condition.|Ta mère se trouve dans un état critique.
+cruel|cruel|B1|How can you be so cruel?|Comment pouvez-vous être si cruel ?
+cultural|culturel|B1|Our company supports several cultural events.|Notre entreprise soutient différents événements culturels.
+damp|humide|B1|Bring me a damp towel.|Apporte-moi une serviette humide.
+deadly|mortel|B1||
+definite|précis, définitif|B1|Please give me a definite answer.|Veuillez me donner une réponse précise.
+delicate|délicat|B1|I'm now in a delicate position.|Je suis maintenant dans une position délicate.
+dependent|dépendant|B1|Don't be too dependent on others.|Ne soyez pas trop dépendant des autres.
+depressed|déprimé|B1|You seem a little depressed today.|Tu sembles un peu déprimée aujourd'hui.
+depressing|déprimant|B1|This is a depressing place.|C'est un endroit déprimant.
+desperate|désespéré|B1|I'm in desperate need of help.|J'ai désespérément besoin d'aide.
+diligent|appliqué, assidu|B1|Most of the students here are diligent.|La plupart des étudiants ici sont assidus.
+distant|lointain|B1|We heard a distant noise.|On a entendu un bruit lointain.
+divorced|divorcé|B1|He divorced his wife last month.|Il a divorcé de sa femme le mois dernier.
+dramatic|spectaculaire|B1|The difference is dramatic.|La différence est spectaculaire.
+dull|terne, ennuyeux|B1|My job is dull and boring.|Mon travail est ennuyeux.
+dusty|poussiéreux|B1|The house was very dusty.|La maison était très poussiéreuse.
+eager|désireux, impatient|B1|He is eager to go there.|Il désire ardemment s'y rendre.
+economic|économique|B1|The economic situation is very bleak.|La situation économique n'est pas du tout réjouissante.
+effective|efficace|B1|We need to find an effective method.|Nous devons trouver une méthode efficace.
+emotional|émotionnel, émotif|B1|I was a bit emotional.|J'ai été un peu émotionnel.
+encouraging|encourageant|B1|Thank you for the encouraging words.|Merci pour ces paroles encourageantes.
+endless|sans fin|B1|The universe is endless.|L'univers est sans limite.
+enjoyable|agréable|B1|We hope your stay was enjoyable.|Nous espérons que votre séjour a été agréable.
+enthusiastic|enthousiaste|B1|You don't seem very enthusiastic.|Tu n'as pas l'air très enthousiaste.
+equal|égal|B1|A yard is equal to three feet.|Un yard est égal à trois pieds.
+essential|essentiel|B1|It's essential that we find them.|Il est essentiel que nous les retrouvions.
+evident|évident|B1|It is evident that he did it.|Il est évident qu'il l'a fait.
+exact|exact|B1|I don't know the exact date.|Je ne connais pas la date exacte.
+experienced|expérimenté|B1|He is experienced in valuing antiques.|Il est expérimenté dans l'évaluation d'antiquités.
+extinct|disparu, éteint|B1|Unless whales are protected, they will become extinct.|Si les baleines ne sont pas protégées, elles disparaîtront.
+extraordinary|extraordinaire|B1|It was an extraordinary year.|C'était une année extraordinaire.
+faithful|fidèle|B1|He was always faithful to his wife.|Il a toujours été fidèle à sa femme.
+fake|faux|B1|I think that this is a fake.|Je pense que c'est un faux.
+favorable|favorable|B1|His comments about the book were favorable.|Ses commentaires sur le livre étaient favorables.
+financial|financier|B1|The company is in financial trouble.|L'entreprise connaît des difficultés financières.
+firm|ferme|B1|He has a good firm handshake.|Il a une poignée de main ferme.
+fond|qui aime beaucoup|B1|He is very fond of music.|Il aime beaucoup la musique.
+foolish|idiot, insensé|B1|We'd be foolish to do that.|Faire cela serait idiot de notre part.
+formal|formel|B1|Do we have to be so formal?|Faut-il que nous soyons si formels ?
+former|ancien, ex-|B1|He's a former student of mine.|C'est un de mes anciens élèves.
+fortunate|chanceux|B1|I was fortunate to get the job.|J'ai eu la chance d'obtenir le poste.
+frequent|fréquent|B1|Do you have frequent earaches?|As-tu fréquemment mal aux oreilles ?
+gorgeous|magnifique|B1|I think you're absolutely gorgeous.|Je te trouve absolument magnifique.
+handy|pratique|B1|That's very handy.|C'est très pratique.
+hasty|hâtif|B1|Don't make a hasty decision.|Ne prends pas de décision hâtive.
+helpless|impuissant|B1|I know that you feel helpless.|Je sais que vous vous sentez impuissant.
+historical|historique|B1|This city has many historical buildings.|Cette ville possède de nombreux bâtiments historiques.
+hopeful|plein d'espoir|B1|I feel hopeful about the future.|J'ai bon espoir pour l'avenir.
+hopeless|désespéré|B1|It's a hopeless case.|C’est un cas désespéré.
+horrible|horrible|B1|I had a horrible day at work.|J'ai eu une horrible journée, au travail.
+imaginary|imaginaire|B1|Children sometimes have imaginary friends.|Les enfants ont parfois des amis imaginaires.
+immediate|immédiat|B1|I can't give you an immediate answer.|Je ne peux pas te répondre dans l'immédiat.
+impressive|impressionnant|B1|You have a very impressive resume.|Vous avez un C.V. impressionnant.
+inconvenient|peu pratique|B1|If there were no telephones, it would be inconvenient.|S'il n'y avait pas de téléphones, ça ne serait pas pratique.
+incredible|incroyable|B1|At this hour, there is incredible traffic.|À cette heure il y a un trafic incroyable.
+independent|indépendant|B1|I want to be more independent.|Je veux être plus indépendant.
+individual|individuel|B1|This instant soup comes in individual packets.|Cette soupe instantanée est en portions individuelles.
+industrial|industriel|B1|Many people work in industrial towns.|Beaucoup de gens travaillent dans des cités industrielles.
+inevitable|inévitable|B1|These kinds of mistakes are inevitable.|Ces types d'erreurs sont inévitables.
+insane|fou, dément|B1|Do you think that I'm insane?|Tu penses que je suis fou ?
+intense|intense|B1|The heat was so intense that I fainted.|La chaleur était si intense que je me suis évanoui.
+irregular|irrégulier|B1|The surface of the moon is irregular.|La surface de la lune est irrégulière.
+leading|principal, de premier plan|B1|China is the world's leading producer of rice.|La Chine est le premier producteur mondial de riz.
+lean|maigre, svelte|B1||
+legal|légal|B1|I don't think that that's legal.|Je ne pense pas que cela soit légal.
+limited|limité|B1|The number of tickets was limited.|Le nombre de billets était limité.
+liquid|liquide|B1|Water and oil are both liquids.|L'eau et l'huile sont toutes deux des liquides.
+magical|magique|B1|That was without doubt a magical moment.|C'était sans aucun doute un moment magique.
+magnificent|magnifique|B1|It's a magnificent view, isn't it?|C'est une vue magnifique, n'est-ce pas ?
+main|principal|B1|The main tap is turned off.|Le robinet principal est fermé.
+massive|énorme, massif|B1|The bad harvest caused massive food shortages.|La mauvaise récolte a provoqué des pénuries alimentaires massives.
+mental|mental|B1|Van Gogh suffered from mental illness.|Van Gogh souffrait de maladie mentale.
+mere|simple|B1|You're no longer a mere child.|Tu n'es plus un simple enfant.
+minor|mineur|B1|He is nothing but a minor artist.|Il n'est qu'un artiste mineur.
+moderate|modéré|B1|I always drive at a moderate speed.|Je conduis toujours à une vitesse modérée.
+monthly|mensuel|B1|How much is the monthly rate?|À combien s'élève le tarif mensuel ?
+mutual|mutuel|B1|True friendship is based on mutual trust.|La véritable amitié repose sur la confiance mutuelle.
+nasty|méchant, mauvais|B1|His brother was nasty to me.|Son frère était méchant avec moi.
+neutral|neutre|B1|Switzerland is a neutral country.|La Suisse est un pays neutre.
+nuclear|nucléaire|B1|Civilization is now threatened by nuclear war.|De nos jours, la civilisation est menacée par la guerre nucléaire.
+numerous|nombreux|B1|Numerous stars were visible in the sky.|De nombreuses étoiles étaient visibles dans le ciel.
+nutritious|nutritif|B1|You should eat something a little more nutritious.|Tu devrais manger quelque chose d'un peu plus nutritif.
+old-fashioned|démodé|B1|Your mindset is somewhat old-fashioned.|Votre état d'esprit est un peu démodé.
+ordinary|ordinaire|B1|We lead a very ordinary life.|Nous menons une vie très ordinaire.
+organic|biologique, bio|B1|My friend only eats organic food.|Mon ami ne mange que de la nourriture bio.
+overjoyed|fou de joie|B1|Tom will be overjoyed.|Tom sera fou de joie.
+pale|pâle|B1|Do I look pale to you?|Est-ce que je vous parais pâle?
+passive|passif|B1|Watching TV is a passive activity.|Regarder la télé est une activité passive.
+peculiar|étrange, particulier|B1|This milk has a peculiar smell.|Ce lait a une odeur particulière.
+permanent|permanent|B1|I don't have a permanent job.|Je n'ai pas d'emploi permanent.
+plain|simple, uni|B1|I'm just a plain office worker.|Je suis un simple employé de bureau.
+poisonous|toxique, venimeux|B1|These plants are all poisonous.|Ces plantes sont toutes toxiques.
+positive|positif|B1|My blood type is A positive.|Mon groupe sanguin est A positif.
+practical|pratique|B1|She gave me some practical advice.|Elle m'a donné des conseils pratiques.
+precious|précieux|B1|Water is as precious as air.|L'eau est aussi précieuse que l'air.
+prepared|préparé, prêt|B1|I want you to be prepared.|Je veux que tu sois préparé.
+previous|précédent|B1|He made reference to the previous director.|Il a fait référence au directeur précédent.
+primitive|primitif|B1|He contends that primitive life once existed on Mars.|Il affirme qu'une vie primitive a existé sur Mars.
+prominent|éminent|B1||
+prosperous|prospère|B1|This year is going to be prosperous.|Cette année va être prospère.
+pure|pur|B1|I met him by pure chance.|Je l'ai rencontré par pure coïncidence.
+rapid|rapide|B1|I'm amazed at his rapid progress in English.|Je suis stupéfait de son rapide progrès en anglais.
+rational|rationnel|B1|There must be a rational explanation for this.|Il doit y avoir une explication rationnelle à cela.
+realistic|réaliste|B1|I don't think this is realistic.|Je ne pense pas que ceci soit réaliste.
+reasonable|raisonnable|B1|He is reasonable in his demands.|Il est raisonnable dans ses exigences.
+relaxing|relaxant, reposant|B1|It's not really that relaxing.|Ce n'est pas vraiment relaxant à ce point.
+religious|religieux|B1|The Inca were a religious people.|Les Incas étaient un peuple religieux.
+remarkable|remarquable|B1|He has made remarkable progress in English.|Il a fait de remarquables progrès en anglais.
+responsible|responsable|B1|They hold me responsible for it.|Ils m'ont tenu pour responsable.
+ridiculous|ridicule|B1|It would be ridiculous to do that.|Faire cela serait ridicule.
+sacred|sacré|B1|Cats were sacred animals in ancient Egypt.|Les chats étaient des animaux sacrés dans l'Égypte antique.
+satisfied|satisfait|B1|I am satisfied with my job.|Je suis satisfait de mon travail.
+scary|effrayant|B1|This is a very scary place.|C'est un endroit très effrayant.
+secure|sûr|B1|Is this place secure?|Est-ce que cet endroit est sûr ?
+serious|sérieux, grave|B1|This is a very serious issue.|C'est un très sérieux problème.
+severe|sévère, grave|B1|His criticisms were very severe.|Ses critiques étaient très sévères.
+shiny|brillant|B1|He bought a shiny new car.|Il a acheté une voiture neuve toute brillante.
+shocking|choquant|B1|It was pretty shocking.|C'était plutôt choquant.
+solid|solide|B1|The milk froze and became solid.|Le lait se gela et devint solide.
+spectacular|spectaculaire|B1|The celebrations culminated in a spectacular fireworks display.|Les festivités culminèrent dans une représentation spectaculaire de feux d'artifice.
+stable|stable|B1|The economy of Japan is still stable.|L'économie du Japon est encore stable.
+steady|stable, régulier|B1|I've never had a steady job.|Je n'ai jamais eu d'emploi stable.
+steep|raide, escarpé|B1|The path zigzagged up the steep slope.|Le chemin faisait des zigzags le long de la pente raide.
+sticky|collant|B1|Clerks with sticky fingers won't keep their jobs for long.|Les employés aux doigts collants ne vont pas garder leurs emplois très longtemps.
+stormy|orageux|B1|It was stormy the day before yesterday.|Avant-hier, le temps était à l'orage.
+stressful|stressant|B1|I have a very stressful job.|J'ai un boulot très stressant.
+stuck|coincé|B1|I'm stuck in a traffic jam.|Je suis coincé dans un embouteillage.
+stunning|superbe|B1|The view is stunning.|La vue est superbe.
+sufficient|suffisant|B1|My explanation was not sufficient.|Mon explication n'était pas suffisante.
+superior|supérieur|B1|He is superior to her in math.|Il est supérieur à elle en maths.
+talented|talentueux|B1|He was very gifted and talented.|Il était très doué et talentueux.
+talkative|bavard|B1|My friend is a talkative person.|Mon ami est une personne bavarde.
+temporary|temporaire|B1|I'm sure this is only temporary.|Je suis sûr que ce n'est que temporaire.
+tense|tendu|B1|Try not to be so tense.|Essaye de ne pas être si tendu.
+terrific|formidable|B1|You've done a terrific job.|Vous avez fait un travail formidable.
+terrified|terrifié|B1|I know you must be terrified.|Je sais que tu dois être terrifiée.
+thankful|reconnaissant|B1|I am thankful for my friends.|Je suis reconnaissant pour mes amis.
+tiring|fatigant|B1|I think this work is tiring.|Je pense que ce travail est fatigant.
+total|total|B1|That was a total waste of time.|C'était une totale perte de temps.
+tragic|tragique|B1|It was a tragic accident.|C'était un accident tragique.
+tremendous|énorme, formidable|B1|It's a tremendous deal.|C'est un contrat énorme.
+tropical|tropical|B1|That island has a tropical climate.|Cette île a un climat tropical.
+typical|typique|B1|He spoke with a typical Texan drawl.|Il parlait avec une voix traînante typique du Texas.
+unable|incapable|B1|He is unable to do it.|Il est incapable de le faire.
+unbelievable|incroyable|B1|It's unbelievable how fast time flies.|C'est incroyable, la vitesse à laquelle le temps file.
+unclear|pas clair|B1|The cause was unclear.|La cause n'était pas claire.
+unexpected|inattendu|B1|He met an unexpected obstacle.|Il a rencontré un obstacle inattendu.
+unfortunate|malheureux|B1|This is truly unfortunate.|C'est vraiment malheureux.
+unfriendly|inamical|B1|The waiter was a bit unfriendly.|Le serveur était un peu inamical.
+unique|unique|B1|We all think that we're unique.|Nous pensons tous être uniques.
+unlucky|malchanceux|B1|I was a bit unlucky.|J'étais un peu malchanceux.
+unpredictable|imprévisible|B1|My wife is very unpredictable.|Ma femme est très imprévisible.
+upper|supérieur|B1|He belongs to the upper class.|Il appartient à la classe supérieure.
+urgent|urgent|B1|You said that it was urgent.|Tu as dit que c'était urgent.
+vague|vague|B1|He gave me a vague answer.|Il m'a répondu vaguement.
+vain|vain|B1|I tried in vain to open it.|J'ai essayé en vain de l'ouvrir.
+valuable|précieux|B1|I learned a valuable lesson today.|J'ai pris une précieuse leçon, aujourd'hui.
+vast|vaste|B1|A vast desert lay before us.|Un vaste désert s'étendait devant nous.
+visible|visible|B1|There still weren't any visible signs of spring.|Il n'y avait encore aucun signe visible du printemps.
+vivid|vif|B1|I have a vivid memory of that day.|J'ai un vif souvenir de ce jour-là.
+worn|usé|B1|The soles of my shoes are worn.|Les semelles de mes chaussures sont usées.
+worthwhile|qui vaut la peine|B1|It is worthwhile to read this book.|Cela vaut la peine de lire ce livre.
+worthy|digne|B1|His behavior is worthy of praise.|Sa conduite est digne d'éloges.
+written|écrit|B1|Who was the book written by?|Par qui le livre fut-il écrit ?
+grateful for|reconnaissant de|B1|I am grateful for your help.|Je te suis reconnaissant pour ton aide.
+abandoned|abandonné|B2|They were abandoned by their mother.|Ils ont été abandonnés par leur mère.
+absurd|absurde|B2|The idea struck me as absurd.|L'idée m'a paru absurde.
+acute|aigu|B2|He felt an acute pain in his chest.|Il a ressenti une douleur aiguë dans la poitrine.
+addicted|accro, dépendant|B2|He's addicted to junk food.|Il est accro à la malbouffe.
+adequate|suffisant, adéquat|B2|I don't consider that adequate.|Je ne considère pas cela suffisant.
+adopted|adopté|B2|I didn't know I was adopted.|Je ne savais pas que j'avais été adopté.
+affordable|abordable|B2|We want to make it affordable.|Nous voulons le rendre abordable.
+anonymous|anonyme|B2|The author wanted to stay anonymous.|L'auteur a voulu rester anonyme.
+astonished|étonné|B2|I was too astonished to speak.|J'étais trop étonnée pour parler.
+astonishing|étonnant|B2|The answer was pretty astonishing.|La réponse était assez étonnante.
+attached|attaché|B2|He is deeply attached to her.|Il lui est très attaché.
+beneficial|bénéfique|B2|Properly used, certain poisons will prove beneficial.|Utilisés convenablement, certains poisons s’avéreront bénéfiques.
+boiling|bouillant|B2|They are boiling water for tea.|Ils sont en train de faire bouillir l'eau pour le thé.
+charming|charmant|B2|Let's drink to our charming hostess!|Buvons à notre charmante hôtesse !
+childish|puéril, enfantin|B2|His way of thinking is very childish.|Ses pensées sont vraiment puériles.
+compatible|compatible|B2|Tom and Mary aren't at all compatible.|Tom et Marie ne sont pas compatibles du tout.
+competent|compétent|B2|I believe he is competent.|Je pense qu'il est compétent.
+compulsory|obligatoire|B2|Some countries make voting compulsory.|Certains pays rendent le vote obligatoire.
+concrete|concret|B2|Our plans are not yet concrete.|Nos projets ne sont pas encore concrets.
+constant|constant|B2|Is the pain throbbing or constant?|La douleur est-elle lancinante ou constante ?
+contemporary|contemporain|B2|Scott was a contemporary of Byron.|Scott était contemporain de Byron.
+convinced|convaincu|B2|I am convinced of his honesty.|Je suis convaincu de son honnêteté.
+corrupt|corrompu|B2|That organization is corrupt to its core.|Cette organisation est corrompue jusqu'à l'os.
+costly|coûteux|B2|That was a costly mistake.|Ce fut une erreur coûteuse.
+creepy|flippant, sinistre|B2|It's kind of creepy.|C'est un peu flippant.
+decent|correct, convenable|B2|The food was decent.|La nourriture était correcte.
+deliberate|délibéré|B2|Do you think that was deliberate?|Penses-tu que c'était délibéré ?
+dense|dense|B2|The man was hiding in a dense forest.|L'homme se cachait dans une forêt dense.
+dependable|fiable|B2|I don't have a dependable car.|Je n'ai pas une voiture fiable.
+detailed|détaillé|B2|I need a more detailed map.|J'ai besoin d'une carte plus détaillée.
+determined|déterminé|B2|He was determined to go abroad.|Il était déterminé à partir à l'étranger.
+devoted|dévoué|B2|She is devoted to her husband.|Elle est totalement dévouée à son mari.
+dim|faible, tamisé|B2|This flashlight is getting dim.|Cette lampe-torche faiblit.
+disorganized|désorganisé|B2|I'm not disorganized.|Je ne suis pas désorganisé.
+dissatisfied|insatisfait|B2|Tom is always dissatisfied.|Tom est toujours insatisfait.
+domestic|domestique, intérieur|B2|The horse is a domestic animal.|Le cheval est un animal domestique.
+doubtful|douteux, sceptique|B2|I am doubtful whether he will come.|Je doute qu'il vienne.
+dumb|stupide, muet|B2|This is such a dumb idea.|C'est une idée si stupide.
+educated|instruit, cultivé|B2|Tom was highly educated and spoke several languages fluently.|Tom était très instruit et parlait plusieurs langues couramment.
+elegant|élégant|B2|Your handwriting is quite elegant.|Ton écriture est assez élégante.
+ethnic|ethnique|B2|Ethnic minorities struggle against prejudice and poverty.|Les minorités ethniques se battent contre les préjugés et la pauvreté.
+evil|maléfique, mauvais|B2|She seems to be possessed by an evil spirit.|Elle semble possédée par un esprit maléfique.
+exceptional|exceptionnel|B2|I think this watermelon is exceptional.|À mon avis, cette pastèque est exceptionnelle.
+excessive|excessif|B2|Excessive supply leads to a drop in prices.|Un excès d'offre entraîne une baisse des prix.
+exhausting|épuisant|B2|A marathon is pretty exhausting.|Un marathon est assez épuisant.
+fabulous|fabuleux|B2|This is going to be fabulous.|Ceci va être fabuleux.
+fascinated|fasciné|B2|He was fascinated with her beauty.|Il était fasciné par sa beauté.
+fatal|fatal, mortel|B2||
+federal|fédéral|B2|The Federal Reserve slashed interest rates.|La réserve fédérale a cassé les taux d'intérêts.
+fierce|féroce|B2|A fierce battle was fought here.|Une bataille féroce s'est déroulée ici.
+flexible|flexible, souple|B2|You have to be flexible.|Vous devez être flexibles.
+foul|infect, grossier|B2|He uses foul language whenever he gets angry.|Il devient grossier quand il s'énerve.
+fundamental|fondamental|B2|The government must make fundamental changes.|Le gouvernement doit faire des changements fondamentaux.
+genuine|authentique, sincère|B2|I think that these are genuine.|Je pense qu'elles sont authentiques.
+gloomy|sombre, morose|B2|The future looked very gloomy.|L'avenir semblait bien sombre.
+grim|sinistre|B2|It's a grim world.|C'est un monde sinistre.
+gross|dégoûtant, brut|B2|Do you want to see something gross?|Veux-tu voir un truc dégoûtant ?
+harmless|inoffensif|B2|Most snakes on this island are harmless.|La plupart des serpents, sur cette île, sont inoffensifs.
+hilarious|hilarant|B2|I thought it was hilarious.|Je pensai que c'était hilarant.
+hollow|creux|B2|The fox hid in the hollow tree.|Le renard s'est caché dans l'arbre creux.
+hospitable|hospitalier|B2|The locals are very hospitable.|Les autochtones sont très hospitaliers.
+humble|humble|B2|Welcome to my humble abode.|Bienvenue dans mon humble demeure.
+humiliating|humiliant|B2|You can't imagine how humiliating this is.|Tu ne peux pas t'imaginer à quel point c'est humiliant !
+identical|identique|B2|He is identical to his older brother.|Il est identique à son grand frère.
+idle|oisif, inactif|B2|He tends to be idle.|Il a tendance à être inactif.
+ignorant|ignorant|B2|He was ignorant of the fact.|Il ignorait le fait.
+immortal|immortel|B2|A person's soul is immortal.|L'esprit d'une personne est immortel.
+impolite|impoli|B2|It's impolite to stare at people.|C'est impoli de fixer les gens.
+impressed|impressionné|B2|Am I supposed to be impressed?|Ça devrait m'impressionner ?
+inaccurate|inexact|B2|The measurement is far too inaccurate.|La mesure est beaucoup trop inexacte.
+incurable|incurable|B2|He has an incurable disease.|Il a une maladie incurable.
+indebted|redevable|B2|I am indebted to him.|Je lui suis redevable.
+indispensable|indispensable|B2|Your help is indispensable to our success.|Ton aide est indispensable à notre succès.
+infectious|contagieux|B2|Laughter is infectious.|Le rire est contagieux.
+influential|influent|B2|He's very influential in the world of medicine.|Il est très influent dans le monde de la médecine.
+injured|blessé|B2|She was injured in a fall.|Elle s'est blessée en tombant.
+inseparable|inséparable|B2|Power and money are inseparable.|Le pouvoir et l'argent sont inséparables.
+insufficient|insuffisant|B2|His knowledge of geography is insufficient.|Ses connaissances en géographie sont insuffisantes.
+intellectual|intellectuel|B2|Wearing glasses makes you look more intellectual.|Porter des lunettes vous fait paraître plus intellectuel.
+invisible|invisible|B2|Air is a mixture of invisible gases.|L'air est un mélange de gaz invisibles.
+irrational|irrationnel|B2|Tom is an irrational person.|Tom est une personne irrationnelle.
+irresistible|irrésistible|B2|I find you irresistible.|Je te trouve irrésistible.
+irresponsible|irresponsable|B2|I am alarmed by your irresponsible attitude.|Je suis inquiet de votre attitude irresponsable.
+irritated|irrité|B2|Tom said that he's irritated.|Tom dit qu'il est irrité.
+irritating|irritant|B2|He has an irritating habit.|Il a une habitude irritante.
+keen|enthousiaste, vif|B2|She's a keen gardener.|C'est une jardinière enthousiaste.
+lame|boiteux, nul|B2|You guys are lame.|Vous êtes nuls, les gars.
+legitimate|légitime|B2|It's a legitimate question.|C'est une question légitime.
+long-term|à long terme|B2|Short-term thinking can create long-term problems.|Penser à court terme peut engendrer des problèmes à long terme.
+lousy|nul, minable|B2|I'm always lousy at starting conversations.|Je suis toujours nul pour engager la conversation.
+luxurious|luxueux|B2|A luxurious carpet covered the floor.|Un luxueux tapis recouvrait le sol.
+manual|manuel|B2|She was reading a gardening manual.|Elle était en train de lire un manuel de jardinage.
+mature|mûr|B2|His niece is attractive and mature for her age.|Sa nièce est séduisante et mûre pour son âge.
+medieval|médiéval|B2|There are many medieval castles in Europe.|Il y a de nombreux châteaux médiévaux en Europe.
+mediocre|médiocre|B2|That was a mediocre movie with mediocre actors.|C'était un film médiocre avec des acteurs médiocres.
+mighty|puissant|B2||
+motivated|motivé|B2|Tom doesn't feel motivated to do that.|Tom ne se sent pas motivé pour faire ça.
+moving|émouvant|B2|It was a moving speech.|C'était un discours émouvant.
+muddy|boueux|B2|The water became muddy because of the rain.|L'eau est devenue boueuse à cause de la pluie.
+multiple|multiple|B2|The driver sustained multiple injuries.|Le conducteur a subi de multiples lésions.
+naughty|vilain, pas sage|B2|You are naughty.|Tu es vilain.
+neat|soigné, net|B2|She is always neat and tidy.|Elle est toujours soignée et ordonnée.
+needy|nécessiteux|B2|The city supplied the needy with blankets.|La ville pourvut les nécessiteux de couvertures.
+obedient|obéissant|B2|This dog is very obedient.|Ce chien est très obéissant.
+odd|étrange, impair|B2|He is quite an odd man.|C'est un homme assez étrange.
+optimistic|optimiste|B2|How can you be so optimistic?|Comment pouvez-vous être si optimiste ?
+outrageous|scandaleux|B2|The price was outrageous.|Le prix était scandaleux.
+packed|bondé, plein|B2|The plaza is packed with people.|La place est bondée de monde.
+particular|particulier|B2|I have nothing particular to do.|Je n'ai rien de particulier à faire.
+passionate|passionné|B2|Most people are very passionate about something.|La plupart des gens sont très passionnés par quelque chose.
+persistent|persistant, tenace|B2|I have a persistent pain here.|J'ai une douleur persistante ici.
+pessimistic|pessimiste|B2|I don't want to sound pessimistic.|Je ne veux pas sembler pessimiste.
+picky|difficile, exigeant|B2|I think you're too picky.|Je pense que vous êtes trop difficile.
+pointless|inutile, vain|B2|It all seems pointless.|Tout cela semble vain.
+posh|chic, snob|B2|He has a posh accent.|Il a un accent snob.
+predictable|prévisible|B2|This story is too predictable.|Cette histoire est trop prévisible.
+preferable|préférable|B2|I think death is preferable to shame.|Je pense que la mort est préférable à la honte.
+priceless|inestimable|B2|These paintings are priceless.|Ces tableaux sont inestimables.
+primary|principal, primaire|B2|What's your primary reason for studying French?|C'est quoi ta motivation principale pour apprendre le français ?
+probable|probable|B2|It is probable that he will fail.|Il est probable qu'il échouera.
+profitable|rentable|B2|We'll be profitable this year.|Nous serons rentables cette année.
+prompt|rapide|B2|Thank you for your prompt reply.|Merci d'avoir répondu rapidement.
+proven|prouvé|B2|Nothing has been proven yet.|Rien n'a encore été prouvé.
+punctual|ponctuel|B2|I advise you to be punctual.|Je te conseille d'être ponctuel.
+puzzled|perplexe|B2|I was a bit puzzled.|J'était un peu perplexe.
+related|lié, apparenté|B2|Those two things aren't related.|Ces deux choses ne sont pas liées.
+respected|respecté|B2|His soldiers feared and respected him.|Ses soldats le craignaient et le respectaient.
+risky|risqué|B2|I don't want to do anything risky.|Je ne veux rien faire de risqué.
+rural|rural|B2|I live in a rural area.|Je vis dans une zone rurale.
+rusty|rouillé|B2|My French is a little rusty.|Mon français est un peu rouillé.
+satisfactory|satisfaisant|B2|His answer was far from satisfactory.|Sa réponse fut loin d'être satisfaisante.
+scheduled|prévu|B2|I have nothing scheduled for today.|Je n'ai rien de prévu aujourd'hui.
+shaken|secoué|B2|You look a little shaken.|Tu as l'air un peu secouée.
+sincere|sincère|B2|I don't think he is sincere.|Je ne pense pas qu'il soit sincère.
+skilled|qualifié, habile|B2|Industrial countries require a lot of skilled labor.|Les pays industriels requièrent beaucoup de main-d'œuvre qualifiée.
+sloppy|négligé, bâclé|B2|He's very sloppy in his dress.|Il a vraiment une tenue négligée.
+solar|solaire|B2|Solar panels don't work at night.|Les panneaux solaires ne fonctionnent pas la nuit.
+sophisticated|sophistiqué|B2|This is a very sophisticated device.|C'est un appareil très sophistiqué.
+spare|de rechange|B2|I don't have a spare shirt.|Je n'ai pas de chemise de rechange.
+starving|affamé|B2|I was starving when I got home.|J'étais affamé quand je suis rentré chez moi.
+stern|sévère|B2|He gave me a stern look.|Il me jeta un regard sévère.
+stiff|raide|B2|Shoes are stiff when they are new.|Les chaussures sont raides quand elles sont neuves.
+stingy|radin|B2|He is very stingy with his money.|Il est très radin avec son argent.
+suspicious|suspect, méfiant|B2|I thought that it looked suspicious.|J’ai pensé que ça avait l’air suspect.
+swift|rapide|B2||
+tame|apprivoisé|B2|You can't tame a wolf.|Vous ne pouvez pas apprivoiser un loup.
+technical|technique|B2|She advises me on technical matters.|Elle me conseille sur les questions techniques.
+tolerant|tolérant|B2|Let's try to be more tolerant.|Essayons d'être plus tolérants.
+twisted|tordu|B2|He twisted my arm.|Il m'a tordu le bras.
+ultimate|ultime|B2|What is your ultimate goal in your life?|Quel est votre but ultime dans la vie ?
+unacceptable|inacceptable|B2|That kind of behavior is unacceptable.|Ce genre de comportement est inacceptable.
+unaware|inconscient|B2|Tom was unaware Mary was staring at him.|Tom était inconscient que Mary le fixait des yeux.
+unbearable|insupportable|B2|The pain was almost unbearable.|La douleur était quasiment insupportable.
+uncommon|rare, peu commun|B2|Such a case is not uncommon today.|Un tel cas n'est pas rare aujourd'hui.
+unconscious|inconscient|B2|He was unconscious for three days.|Il resta inconscient durant trois jours.
+unfamiliar|peu familier|B2|The word is unfamiliar to me.|Ce mot ne m'est pas familier.
+unkind|méchant|B2|She was unkind to him.|Elle était méchante envers lui.
+unrealistic|irréaliste|B2|Do you think this plan is unrealistic?|Pensez-vous que ce plan est irréaliste?
+unreasonable|déraisonnable|B2|Do you think I'm being unreasonable?|Penses-tu que je suis déraisonnable ?
+unreliable|peu fiable|B2|Tom told me that you're unreliable.|Tom m'a dit que tu n'étais pas fiable.
+unsafe|dangereux|B2|This company sold unsafe products.|Cette société a vendu des produits dangereux.
+unsuccessful|infructueux|B2|All his endeavors proved unsuccessful.|Toutes ses tentatives se sont avérées infructueuses.
+unwilling|réticent|B2|The district attorney is unwilling to proceed due to insufficient evidence.|Le procureur du district est réticent à poursuivre à cause de l'insuffisance des preuves.
+urban|urbain|B2|The urban population of America is increasing.|La population urbaine des États-Unis est en augmentation.
+vacant|libre, vacant|B2|There were several rooms still vacant.|Il y avait plusieurs chambres encore libres.
+valid|valable, valide|B2|This offer is valid for five days.|Cette offre est valable pendant cinq jours.
+vital|vital, essentiel|B2|It's a matter of vital importance.|C'est une question d'importance vitale.
+waterproof|imperméable|B2|Is this watch waterproof?|Cette montre est-elle étanche ?
+weary|las, fatigué|B2||
+willing|prêt, disposé|B2|I'm willing to go with you.|Je suis prêt à aller avec vous.
+witty|spirituel, plein d'esprit|B2|He's always making such witty remarks!|Il fait toujours des remarques pleines d'esprit !
+workaholic|accro au travail|B2|I know Tom is a workaholic.|Je sais que Tom est un bourreau de travail.
+worrying|inquiétant|B2|What was I worrying about?|De quoi je m'inquiétais ?
+worthless|sans valeur|B2|Most souvenir shops are filled with worthless knick-knacks.|La plupart des magasins de souvenirs sont emplis de colifichets sans valeur.
+appalling|épouvantable|C1|This is simply appalling.|C'est tout simplement épouvantable.
+apt|enclin|C1||
+claustrophobic|claustrophobe|C1|I don't think Tom is claustrophobic.|Je ne crois pas que Tom soit claustrophobe.
+conscientious|consciencieux|C1|Tom is conscientious, isn't he?|Tom est consciencieux, n'est-ce pas ?
+creamy|crémeux|C1|I love thick, creamy mushroom soup.|J'aime bien la soupe de champignons épaisse et crémeuse.
+credible|crédible|C1|That sounds credible, doesn't it?|Ça semble crédible, n'est-ce pas ?
+crude|grossier, brut|C1|Crude oil has been falling in price.|Le prix du pétrole brut est en baisse.
+cynical|cynique|C1|How can you be so cynical?|Comment peux-tu être aussi cynique ?
+daunting|intimidant|C1|The task was daunting.|La tâche était intimidante.
+dismal|lamentable|C1|It was a dismal failure.|Ce fut un échec lamentable.
+durable|résistant|C1|We need a durable material.|Il nous faut un matériau résistant.
+ethical|éthique|C1|Cloning people raises serious ethical problems.|Le clonage humain pose de sérieux problèmes d'éthique.
+immense|immense|C1|That play was an immense success.|La pièce de théâtre a été un immense succès.
+inexcusable|inexcusable|C1|What you've done is absolutely inexcusable.|Ce que tu as fait est absolument inexcusable.
+ingenious|ingénieux|C1|Tom came up with an ingenious idea.|Tom a trouvé une idée ingénieuse.
+insecure|qui manque d'assurance|C1|He feels insecure about his English.|Il manque d'assurance en anglais.
+insensitive|insensible|C1|How can you be so insensitive?|Comment peux-tu être aussi insensible ?
+isolated|isolé|C1|He is always isolated from his fellow workers.|Il s'isole toujours de ses collègues de travail.
+knowledgeable|bien informé, calé|C1|You seem very knowledgeable about that.|Vous semblez être très bien informé sur le sujet.
+ludicrous|ridicule|C1|What a ludicrous idea!|Quelle idée ridicule !
+meaningless|dénué de sens|C1|It's a meaningless detail.|C'est un détail dénué de sens.
+naive|naïf|C1|I was young and naive then.|J'étais jeune et naïf à l'époque.
+nocturnal|nocturne|C1|Cats are nocturnal animals.|Les chats sont des animaux nocturnes.
+numb|engourdi|C1|An ice pack will numb the pain.|Un sac de glace engourdira la douleur.
+pertinent|pertinent|C1|He asked a few pertinent questions.|Il a posé quelques questions pertinentes.
+plausible|plausible|C1|This thing seems very plausible to me.|Cette chose me semble très plausible.
+refreshing|rafraîchissant|C1|A walk before breakfast is refreshing.|Une promenade avant le petit déjeuner est rafraîchissante.
+ruthless|impitoyable|C1|I had no idea you were so ruthless.|Je n'avais pas idée que vous étiez si impitoyable.
+sarcastic|sarcastique|C1|You don't have to be so sarcastic.|Tu n'es pas obligé d'être sarcastique.
+self-conscious|complexé|C1|I know Tom is self-conscious.|Je sais que Tom est complexé.
+spontaneous|spontané|C1|I wish I could be more spontaneous.|Si seulement j'étais plus spontané.
+staggering|stupéfiant|C1|The numbers are staggering.|Les chiffres sont stupéfiants.
+stuffy|mal aéré, guindé|C1|It's stuffy in here, open the window.|C'est mal aéré ici, ouvre la fenêtre.
+superficial|superficiel|C1|He has only a superficial knowledge of Japanese.|Il n'a du japonais qu'une connaissance superficielle.
+timid|timide|C1|Tom is a timid young man.|Thomas est un jeune homme timide.
+traumatic|traumatisant|C1|It was a traumatic experience.|Ce fut une expérience traumatisante.
+unsettling|troublant|C1|I find that very unsettling.|Je trouve cela très troublant.
+vicious|féroce, vicieux|C1|I was trapped in a vicious circle.|Je me suis retrouvé piégé dans un cercle vicieux.
+victorious|victorieux|C1|She emerged victorious in the struggle.|Elle est sortie victorieuse du conflit.
+wary|méfiant|C1|The villagers were wary of newcomers.|Les villageois se méfiaient des nouveaux venus.
+wicked|méchant, cruel|C1|Lies are the weapons of the wicked.|Le mensonge est l'arme des méchants.
+callous|insensible, sans cœur|C2|How can you be so callous?|Comment pouvez-vous être aussi insensible ?
+indignant|indigné|C2|She was indignant when I said she was lying.|Elle était indignée quand j'ai dit qu'elle mentait.
+materialistic|matérialiste|C2|Do you think I'm too materialistic?|Penses-tu que je sois trop matérialiste ?

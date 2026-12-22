@@ -1,0 +1,205 @@
+# conversation|Tenir une conversation|parler vrai
+Could you say that again?|Vous pourriez répéter ?|A1|Sorry, could you say that again?|Pardon, vous pourriez répéter ?
+What does it mean?|Qu'est-ce que ça veut dire ?|A1|I don't know this word. What does it mean?|Je ne connais pas ce mot. Qu'est-ce que ça veut dire ?
+How do you say|Comment dit-on|A1|How do you say "tournevis" in English?|Comment dit-on « tournevis » en anglais ?
+I didn't catch that|Je n'ai pas saisi|B1|Sorry, I didn't catch that.|Pardon, je n'ai pas saisi.
+Do you mean|Tu veux dire que|A2|Do you mean we have to start again?|Tu veux dire qu'il faut recommencer ?
+If I understand correctly|Si je comprends bien|B1|If I understand correctly, you want a refund.|Si je comprends bien, vous voulez un remboursement.
+Let me think|Laisse-moi réfléchir|A2|Good question. Let me think.|Bonne question. Laisse-moi réfléchir.
+How can I put it?|Comment dire ?|B1|It was, how can I put it, unusual.|C'était, comment dire, inhabituel.
+It's on the tip of my tongue|Je l'ai sur le bout de la langue|B2|Wait, it's on the tip of my tongue!|Attends, je l'ai sur le bout de la langue !
+It's a kind of|C'est une sorte de|A2|It's a kind of soup with noodles.|C'est une sorte de soupe avec des nouilles.
+the thing you use to|le truc qui sert à|B1|It's the thing you use to open bottles.|C'est le truc qui sert à ouvrir les bouteilles.
+What I mean is|Ce que je veux dire, c'est|B1|What I mean is, we should wait.|Ce que je veux dire, c'est qu'on devrait attendre.
+you know what I mean|tu vois ce que je veux dire|B1|It's just different, you know what I mean?|C'est juste différent, tu vois ce que je veux dire ?
+I'm not familiar with|Je ne connais pas bien|B1|I'm not familiar with that topic.|Je ne connais pas bien ce sujet.
+Tell me more|Dis-m'en plus|A2|That sounds interesting. Tell me more.|Ça a l'air intéressant. Dis-m'en plus.
+How come?|Comment ça se fait ?|B1|You're not coming? How come?|Tu ne viens pas ? Comment ça se fait ?
+What about you?|Et toi ?|A1|I'm from Nantes. What about you?|Je viens de Nantes. Et toi ?
+What was it like?|C'était comment ?|A2|You lived in Canada? What was it like?|Tu as vécu au Canada ? C'était comment ?
+That reminds me|Ça me fait penser|B1|That reminds me, I need to call Sam.|Ça me fait penser, je dois appeler Sam.
+Speaking of|En parlant de|B1|Speaking of holidays, where are you going?|En parlant de vacances, tu vas où ?
+You're right|Tu as raison|A1|You're right, I hadn't thought of that.|Tu as raison, je n'y avais pas pensé.
+That makes sense|C'est logique|B1|Okay, that makes sense.|D'accord, c'est logique.
+I see what you mean|Je vois ce que tu veux dire|A2|I see what you mean, but I disagree.|Je vois ce que tu veux dire, mais je ne suis pas d'accord.
+fair enough|soit, ça se tient|B2|Fair enough, we'll do it your way.|Soit, on fera à ta façon.
+I'd rather|je préférerais|B1|I'd rather stay at home.|Je préférerais rester à la maison.
+Would you mind|Est-ce que ça vous dérangerait de|B1|Would you mind closing the window?|Ça vous dérangerait de fermer la fenêtre ?
+I was wondering if|Je me demandais si|B1|I was wondering if you could help me.|Je me demandais si vous pourriez m'aider.
+It's up to you|C'est toi qui vois|B1|Pizza or sushi? It's up to you.|Pizza ou sushis ? C'est toi qui vois.
+I don't mind|Ça m'est égal, ça ne me dérange pas|A2|I don't mind waiting.|Ça ne me dérange pas d'attendre.
+No wonder|Pas étonnant|B2|You slept two hours? No wonder you're tired.|Tu as dormi deux heures ? Pas étonnant que tu sois fatigué.
+You bet!|Et comment !|B2|Are you hungry? You bet!|Tu as faim ? Et comment !
+Same here|Moi aussi, pareil|B1|I'm exhausted. Same here.|Je suis épuisé. Pareil.
+What's the point?|À quoi bon ?|B1|What's the point of arguing?|À quoi bon se disputer ?
+to be honest|pour être honnête|A2|To be honest, I forgot.|Pour être honnête, j'ai oublié.
+Long story short|Pour faire court|B2|Long story short, we missed the plane.|Pour faire court, on a raté l'avion.
+As I was saying|Comme je disais|B1|As I was saying, the plan has changed.|Comme je disais, le plan a changé.
+Don't get me wrong|Ne te méprends pas|B2|Don't get me wrong, I like her.|Ne te méprends pas, je l'aime bien.
+I couldn't agree more|Je suis on ne peut plus d'accord|B2|I couldn't agree more with you.|Je suis on ne peut plus d'accord avec toi.
+Let's agree to disagree|Restons-en là, chacun son avis|C1|Fine, let's agree to disagree.|Bon, chacun son avis.
+I'd better go|Je ferais mieux d'y aller|B1|It's getting late, I'd better go.|Il se fait tard, je ferais mieux d'y aller.
+It was nice talking to you|C'était sympa de discuter avec toi|A2|It was nice talking to you. See you soon!|C'était sympa de discuter avec toi. À bientôt !
+Off the top of my head|Comme ça, de tête|C1|Off the top of my head, I'd say fifty.|Comme ça, de tête, je dirais cinquante.
+# phrasal1|Verbes à particule : la base|parler vrai
+to find out|découvrir, apprendre|A2|I found out the truth.|J'ai découvert la vérité.
+to come back|revenir|A1|Come back soon!|Reviens vite !
+to go back|retourner|A2|I want to go back to Ireland.|Je veux retourner en Irlande.
+to give back|rendre|A2|Give me back my book.|Rends-moi mon livre.
+to sit down|s'asseoir|A1|Please sit down.|Asseyez-vous, je vous prie.
+to stand up|se lever|A1|Everyone stood up.|Tout le monde s'est levé.
+to look up|chercher (dans un dictionnaire, en ligne)|B1|Look it up online.|Cherche-le en ligne.
+to pick|choisir, cueillir|A2|Pick a number.|Choisis un nombre.
+to go on|continuer, se passer|A2|What's going on?|Que se passe-t-il ?
+to carry on|continuer|B1|Carry on, I'm listening.|Continue, je t'écoute.
+to run out of|être à court de|B1|We've run out of milk.|On n'a plus de lait.
+to put off|remettre à plus tard|B1|Don't put it off until tomorrow.|Ne remets pas ça à demain.
+to call off|annuler|B2|They called off the wedding.|Ils ont annulé le mariage.
+to turn down|refuser, baisser (le son)|B1|He turned down the offer.|Il a refusé l'offre.
+to turn up the volume|monter le son|B1|Turn up the volume, I love this one.|Monte le son, j'adore celle-ci.
+to fill in|remplir (un formulaire)|A2|Please fill in this form.|Veuillez remplir ce formulaire.
+to work out (solve)|trouver, résoudre|B1|We'll work out a solution.|On trouvera une solution.
+to go through|traverser (une épreuve), examiner|B1|She's going through a hard time.|Elle traverse une période difficile.
+to come across|tomber sur|B2|I came across an old letter.|Je suis tombé sur une vieille lettre.
+to bump into|croiser par hasard|B2|I bumped into Julie at the market.|J'ai croisé Julie au marché.
+to come up with|trouver, imaginer (une idée)|B2|Who came up with this idea?|Qui a eu cette idée ?
+to bring up (topic)|aborder (un sujet)|B2|Don't bring up politics.|N'aborde pas la politique.
+to end up|finir par, se retrouver|B1|We ended up in a karaoke bar.|On s'est retrouvés dans un karaoké.
+to hold on|patienter, tenir bon|B1|Hold on a second.|Attends une seconde.
+to throw away|jeter|A2|Don't throw away the box.|Ne jette pas la boîte.
+to cut down on|réduire (sa consommation)|B2|I'm cutting down on sugar.|Je réduis le sucre.
+to get rid of|se débarrasser de|B1|We got rid of the old couch.|On s'est débarrassés du vieux canapé.
+to look into|examiner, se pencher sur|B2|I'll look into it.|Je vais me pencher dessus.
+to look out|faire attention|B1|Look out, a car!|Attention, une voiture !
+to show up|venir, se présenter|B1|Nobody showed up.|Personne n'est venu.
+to stand out|se démarquer|B2|Her CV really stands out.|Son CV se démarque vraiment.
+to get by|se débrouiller|B2|I speak enough Spanish to get by.|Je parle assez espagnol pour me débrouiller.
+to go over budget|dépasser le budget|B2|We can't go over budget again.|On ne peut pas encore dépasser le budget.
+to back someone up|soutenir quelqu'un|B2|Will you back me up in the meeting?|Tu me soutiendras en réunion ?
+to put up with|supporter, tolérer|B2|I can't put up with this noise.|Je ne supporte plus ce bruit.
+to look down on|mépriser|B2|He looks down on everyone.|Il méprise tout le monde.
+to look up to|admirer|B2|I've always looked up to my uncle.|J'ai toujours admiré mon oncle.
+to turn out|s'avérer|B2|It turned out to be easy.|Ça s'est avéré facile.
+to point at|montrer du doigt|B1|It's rude to point at people.|C'est impoli de montrer les gens du doigt.
+to fall apart|tomber en morceaux|B2|My shoes are falling apart.|Mes chaussures tombent en morceaux.
+to fall behind|prendre du retard|B2|I've fallen behind with my work.|J'ai pris du retard dans mon travail.
+to get on with|avancer dans, s'entendre avec|B2|Let me get on with my work.|Laisse-moi avancer dans mon travail.
+to rule out|exclure (une possibilité)|C1|We can't rule out a mistake.|On ne peut pas exclure une erreur.
+to phase out|supprimer progressivement|C1|They're phasing out the old model.|Ils retirent progressivement l'ancien modèle.
+to boil down to|se résumer à|C1|It all boils down to money.|Tout se résume à l'argent.
+to live up to|être à la hauteur de|C1|The film lived up to my expectations.|Le film a été à la hauteur de mes attentes.
+# idiomes|Expressions idiomatiques|parler vrai
+a piece of cake|un jeu d'enfant|B1|The test was a piece of cake.|Le test était un jeu d'enfant.
+to cost an arm and a leg|coûter les yeux de la tête|B2|The repair cost an arm and a leg.|La réparation a coûté les yeux de la tête.
+once in a blue moon|tous les trente-six du mois|B2|I see him once in a blue moon.|Je le vois tous les trente-six du mois.
+to kill two birds with one stone|faire d'une pierre deux coups|B2|We'll kill two birds with one stone.|On fera d'une pierre deux coups.
+to be on cloud nine|être sur un petit nuage|B2|She's been on cloud nine since the wedding.|Elle est sur un petit nuage depuis le mariage.
+to hit the nail on the head|mettre le doigt dessus, viser juste|B2|You hit the nail on the head.|Tu as visé juste.
+to break the ice|briser la glace|B2|He told a joke to break the ice.|Il a raconté une blague pour briser la glace.
+to let the cat out of the bag|vendre la mèche|C1|Who let the cat out of the bag?|Qui a vendu la mèche ?
+the last straw|la goutte d'eau qui fait déborder le vase|B2|That comment was the last straw.|Cette remarque a été la goutte d'eau.
+better late than never|mieux vaut tard que jamais|B1|You're here! Better late than never.|Te voilà ! Mieux vaut tard que jamais.
+to pull someone's leg|faire marcher quelqu'un|B2|Relax, I'm just pulling your leg.|Du calme, je te fais marcher.
+to call it a day|s'arrêter là pour aujourd'hui|B2|Let's call it a day.|Arrêtons-nous là pour aujourd'hui.
+to go the extra mile|en faire plus que demandé|C1|She always goes the extra mile.|Elle en fait toujours plus que demandé.
+to think outside the box|sortir des sentiers battus (réflexion)|B2|We need to think outside the box.|Il faut qu'on pense autrement.
+to get cold feet|se dégonfler|B2|He got cold feet before the wedding.|Il s'est dégonflé avant le mariage.
+to bite the bullet|serrer les dents, se lancer|C1|I bit the bullet and called her.|J'ai pris mon courage à deux mains et je l'ai appelée.
+to sit on the fence|ne pas prendre parti|C1|You can't sit on the fence forever.|Tu ne peux pas rester neutre éternellement.
+a blessing in disguise|un mal pour un bien|C1|Losing that job was a blessing in disguise.|Perdre ce travail a été un mal pour un bien.
+to be over the moon|être aux anges|B2|They're over the moon about the baby.|Ils sont aux anges pour le bébé.
+to cut corners|bâcler, rogner sur la qualité|C1|Never cut corners on safety.|On ne rogne jamais sur la sécurité.
+when pigs fly|quand les poules auront des dents|B2|He'll apologise when pigs fly.|Il s'excusera quand les poules auront des dents.
+it's not rocket science|ce n'est pas sorcier|B2|Come on, it's not rocket science.|Allez, ce n'est pas sorcier.
+to add fuel to the fire|jeter de l'huile sur le feu|C1|His reply added fuel to the fire.|Sa réponse a jeté de l'huile sur le feu.
+actions speak louder than words|les actes valent mieux que les mots|B2|Show me: actions speak louder than words.|Montre-moi : les actes valent mieux que les mots.
+to play it by ear|improviser, aviser|C1|No plan yet, let's play it by ear.|Pas encore de plan, on avisera.
+to ring a bell|dire quelque chose (rappeler)|B2|That name rings a bell.|Ce nom me dit quelque chose.
+to be in the same boat|être dans le même bateau|B2|Don't worry, we're all in the same boat.|Ne t'inquiète pas, on est tous dans le même bateau.
+to learn the ropes|apprendre les ficelles du métier|C1|It took me a month to learn the ropes.|J'ai mis un mois à apprendre les ficelles du métier.
+out of the blue|sans crier gare|B2|She called me out of the blue.|Elle m'a appelé sans crier gare.
+Break a leg!|Merde ! (bonne chance)|B2|You're on stage in five minutes. Break a leg!|Tu montes sur scène dans cinq minutes. Merde !
+to get out of hand|dégénérer|B2|The party got out of hand.|La fête a dégénéré.
+the elephant in the room|le sujet que tout le monde évite|C1|Let's talk about the elephant in the room.|Parlons du sujet que tout le monde évite.
+to have a lot on your plate|avoir beaucoup à gérer|B2|She has a lot on her plate right now.|Elle a beaucoup à gérer en ce moment.
+so far, so good|jusqu'ici tout va bien|B1|How's the project? So far, so good.|Et le projet ? Jusqu'ici tout va bien.
+to go down the drain|partir en fumée|C1|All that work went down the drain.|Tout ce travail est parti en fumée.
+the ball is in your court|la balle est dans ton camp|B2|I made an offer, the ball is in your court.|J'ai fait une offre, la balle est dans ton camp.
+# fauxamis|Faux amis à désamorcer|parler vrai
+to rest|se reposer|A2|Sit down and rest for a while.|Assieds-toi et repose-toi un moment.
+to stay overnight|passer la nuit|B1|You can stay overnight if you like.|Tu peux passer la nuit ici si tu veux.
+to assist|aider (pas « assister à »)|B2|How may I assist you?|En quoi puis-je vous aider ?
+to demand|exiger (pas « demander »)|B2|They demanded an explanation.|Ils ont exigé une explication.
+to achieve a goal|atteindre un but (pas « achever »)|B1|You need discipline to achieve a goal.|Il faut de la discipline pour atteindre un but.
+college|université, fac (pas « collège »)|B1|She went to college in Boston.|Elle a fait ses études supérieures à Boston.
+comprehensive|complet, exhaustif (pas « compréhensif »)|B2|It's a comprehensive guide.|C'est un guide complet.
+understanding|compréhensif|B1|My boss was very understanding.|Mon chef a été très compréhensif.
+deception|tromperie (pas « déception »)|C1|The whole story was a deception.|Toute l'histoire était une tromperie.
+disappointment|déception|B1|He couldn't hide his disappointment.|Il n'a pas pu cacher sa déception.
+fabric|tissu (pas « fabrique »)|B2|This fabric is very soft.|Ce tissu est très doux.
+location|emplacement (pas « location »)|B1|The hotel has a great location.|L'hôtel est très bien situé.
+rental|location|B1|Car rental is expensive in August.|La location de voiture est chère en août.
+to resume|reprendre (pas « résumer »)|B2|We'll resume the meeting at two.|On reprendra la réunion à deux heures.
+patron|client régulier (pas « patron »)|C1|The bar has many loyal patrons.|Le bar a beaucoup de clients fidèles.
+preservative|conservateur (pas « préservatif »)|B2|This bread contains no preservatives.|Ce pain ne contient pas de conservateurs.
+to injure|blesser (pas « injurier »)|B1|Two people were injured.|Deux personnes ont été blessées.
+to insult|insulter, injurier|B2|He insulted the referee.|Il a insulté l'arbitre.
+actual|réel (pas « actuel »)|B1|The actual cost was much higher.|Le coût réel était bien plus élevé.
+current|actuel|B1|What's your current job?|Quel est ton travail actuel ?
+possibly|peut-être bien (pas « possiblement prévu »)|B1|Could you possibly help me?|Pourriez-vous éventuellement m'aider ?
+chips|frites (GB), chips (US)|A2|Fish and chips, please.|Un poisson-frites, s'il vous plaît.
+to charge a phone|charger un téléphone|A2|I need to charge my phone.|Je dois charger mon téléphone.
+grapes|raisin (pas « grappe »)|A2|He bought a kilo of grapes.|Il a acheté un kilo de raisin.
+journey (false friend)|trajet (pas « journée »)|B1|Have a safe journey!|Bon voyage, sois prudent !
+to ignore|ignorer volontairement|B1|She ignored my messages.|Elle a ignoré mes messages.
+to not know|ignorer, ne pas savoir|A1|I honestly don't know.|Honnêtement, je ne sais pas.
+to realise (false friend)|se rendre compte (pas « réaliser un projet »)|B1|He suddenly realised his mistake.|Il s'est soudain rendu compte de son erreur.
+sympathetic|compatissant (pas « sympathique »)|B2|The nurse was very sympathetic.|L'infirmière était très compatissante.
+nice|sympa, gentil|A1|Your friends are really nice.|Tes amis sont vraiment sympas.
+trivial|insignifiant (pas « grossier »)|B2|It's a trivial detail.|C'est un détail insignifiant.
+vulgar|vulgaire, grossier|B2|His jokes are a bit vulgar.|Ses blagues sont un peu vulgaires.
+to expose|exposer (à un danger), dévoiler|B2|Don't expose your skin to the sun.|N'expose pas ta peau au soleil.
+engaged (phone)|occupé (téléphone, GB)|B2|The line is engaged.|La ligne est occupée.
+lunatic|fou (pas « lunatique »)|C1|He drives like a lunatic.|Il conduit comme un fou.
+consistent|constant, cohérent (pas « consistant »)|B2|You have to be consistent.|Il faut être constant.
+# collocations|Mots qui vont ensemble|parler vrai
+to make a decision|prendre une décision|B1|I have to make a decision tonight.|Je dois prendre une décision ce soir.
+to make a mistake|faire une erreur|A2|I made a mistake in the email.|J'ai fait une erreur dans le mail.
+to make an effort|faire un effort|B1|You could make an effort.|Tu pourrais faire un effort.
+to make a difference|changer les choses|B1|Small habits make a difference.|Les petites habitudes changent tout.
+to make sure|s'assurer|A2|Make sure you lock the door.|Assure-toi de fermer la porte à clé.
+to make sense|avoir du sens|B1|This sentence doesn't make sense.|Cette phrase n'a pas de sens.
+to make money|gagner de l'argent|A2|He makes money selling old cars.|Il gagne de l'argent en vendant de vieilles voitures.
+to make fun of|se moquer de|B1|Don't make fun of my accent.|Ne te moque pas de mon accent.
+to do your best|faire de son mieux|A2|Just do your best.|Fais simplement de ton mieux.
+to do someone a favour|rendre service à quelqu'un|B1|Could you do me a favour?|Tu pourrais me rendre un service ?
+to do business|faire des affaires|B1|We do business with Germany.|On fait des affaires avec l'Allemagne.
+to do some research|faire des recherches|B1|I did some research before buying.|J'ai fait des recherches avant d'acheter.
+to have a look|jeter un œil|A2|Can I have a look?|Je peux jeter un œil ?
+to have a word with|dire deux mots à|B1|Can I have a word with you?|Je peux te dire deux mots ?
+to have trouble|avoir du mal à|B1|I have trouble sleeping.|J'ai du mal à dormir.
+to take a break|faire une pause|A2|You should take a break.|Tu devrais faire une pause.
+to take care of|s'occuper de|A2|I'll take care of dinner.|Je m'occupe du dîner.
+to take part in|participer à|B1|She took part in the race.|Elle a participé à la course.
+to take place|avoir lieu|B1|The conference takes place in May.|La conférence a lieu en mai.
+to take advantage of|profiter de|B2|Take advantage of the good weather.|Profite du beau temps.
+to take into account|prendre en compte|B2|We must take the cost into account.|Il faut prendre le coût en compte.
+to take for granted|considérer comme acquis|B2|Don't take her for granted.|Ne la considère pas comme acquise.
+to pay attention|faire attention, être attentif|A2|Pay attention to the road.|Fais attention à la route.
+to pay a visit|rendre visite|B1|We paid a visit to my aunt.|On a rendu visite à ma tante.
+to catch fire|prendre feu|B2|The kitchen caught fire.|La cuisine a pris feu.
+to keep a promise|tenir une promesse|B1|He never keeps his promises.|Il ne tient jamais ses promesses.
+to keep a secret|garder un secret|B1|Can you keep a secret?|Tu sais garder un secret ?
+to keep in mind|garder à l'esprit|B1|Keep in mind that it's expensive.|Garde à l'esprit que c'est cher.
+to get in touch with|contacter|B1|Get in touch with me next week.|Contacte-moi la semaine prochaine.
+to get ready|se préparer|A2|Get ready, we leave in ten minutes.|Prépare-toi, on part dans dix minutes.
+to be about to|être sur le point de|B1|I was about to call you.|J'étais sur le point de t'appeler.
+to be supposed to|être censé|B1|We're supposed to meet at eight.|On est censés se retrouver à huit heures.
+to be able to|être capable de, pouvoir|A2|I wasn't able to sleep.|Je n'ai pas pu dormir.
+heavy traffic|circulation dense|B1|We hit heavy traffic near Bordeaux.|On a eu beaucoup de circulation près de Bordeaux.
+strong coffee|café fort|A2|I need a strong coffee.|J'ai besoin d'un café fort.
+heavy smoker|gros fumeur|B1|My grandfather was a heavy smoker.|Mon grand-père était un gros fumeur.
+sound asleep|profondément endormi|B2|The baby is sound asleep.|Le bébé dort profondément.
+wide awake|bien réveillé|B2|At three a.m., I was wide awake.|À trois heures du matin, j'étais bien réveillé.
+highly recommended|vivement recommandé|B2|This restaurant is highly recommended.|Ce restaurant est vivement recommandé.
+the odds are|il y a de fortes chances que|C1|The odds are he won't come.|Il y a de fortes chances qu'il ne vienne pas.

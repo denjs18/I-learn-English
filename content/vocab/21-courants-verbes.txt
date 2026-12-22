@@ -1,0 +1,535 @@
+# c-verbes|Verbes courants|mots courants
+to arrive|arriver|A1|We hope to arrive on time.|On espère arriver à temps.
+to begin|commencer|A1|Is it OK if we begin?|Pouvons-nous commencer ?
+to blow|souffler|A1|The wind blew her hat off.|Le vent lui souffla son chapeau.
+to buy|acheter|A1|I want to buy a book.|Je veux acheter un livre.
+to cut|couper|A1|I must get my hair cut.|Je dois me faire couper les cheveux.
+to eat|manger|A1|Can I eat in my room?|Puis-je manger dans ma chambre ?
+to feel|sentir, ressentir|A1|Do you feel up to it?|Vous en sentez-vous à la hauteur ?
+to hear|entendre|A1|I am sad to hear it.|Ça me rend triste d'entendre ça.
+to jump|sauter|A1|Jump as high as you can.|Saute le plus haut possible.
+to like|aimer|A1|I love you like a son.|Je vous aime comme un fils.
+to read|lire|A1|I want a book to read.|Je veux un livre pour lire.
+to repeat|répéter|A1|Can you repeat what you said?|Pouvez-vous répéter ce que vous avez dit?
+to see|voir|A1|Go and see who it is.|Va voir qui c'est.
+to sell|vendre|A1|Who can I sell it to?|À qui puis-je le vendre ?
+to set|poser, régler|A1|We set a trap to catch a fox.|Nous avons posé un piège pour capturer un renard.
+to sit|s'asseoir, être assis|A1|Can I sit next to you?|Est-ce que je peux m'asseoir à côté de toi ?
+to sleep|dormir|A1|I have to go to sleep.|Je dois aller dormir.
+to solve|résoudre|A1|How can I solve this problem?|Comment puis-je résoudre ce problème ?
+to spend|dépenser, passer|A1|How much do you want to spend?|Combien voulez-vous dépenser ?
+to step|marcher, faire un pas|A1|Don't step in the flower bed.|Ne marche pas dans le parterre de fleurs.
+to talk|parler|A1|I came to talk to you.|Je suis venu pour te parler.
+to thank|remercier|A1|I want to say thank you.|Je veux vous remercier.
+to travel|voyager|A1|I travel a lot for work.|Je voyage beaucoup pour mon travail.
+to use|utiliser|A1|I know how to use this.|Je sais comment utiliser ça.
+to wait|attendre|A1|All we can do is wait.|Tout ce que nous pouvons faire, c'est attendre.
+to write|écrire|A1|I want to write a book.|Je veux écrire un livre.
+to walk|marcher|A1|Is it too far to walk?|Est-ce trop loin pour marcher ?
+to play|jouer|A1|Can I go out to play?|Puis-je aller jouer dehors ?
+to open|ouvrir|A1|I do want to open it.|Je veux vraiment l'ouvrir.
+to close|fermer|A1|At what time does it close?|À quelle heure ça ferme ?
+to live|vivre, habiter|A1|I can't live on my own.|Je ne peux pas vivre seul.
+to love|aimer, adorer|A1|I love you like a son.|Je t'aime comme un fils.
+to watch|regarder|A1|I watch TV off and on.|Je regarde la télévision de temps en temps.
+to wash|laver|A1|I wash my hands a lot.|Je me lave beaucoup les mains.
+to stop|arrêter|A1|I knew I had to stop.|Je savais que je devais arrêter.
+to start|commencer|A1|We have to start at once.|Nous devons commencer immédiatement.
+to pay|payer|A1|Do I have to pay you?|Me faut-il vous payer ?
+to drink|boire|A1|May I offer you a drink?|Puis-je vous offrir à boire ?
+to cook|cuisiner|A1|I want to cook for you.|Je veux cuisiner pour toi.
+to work|travailler|A1|I have to go to work.|Il faut que j'aille travailler.
+to turn|tourner|A1|I had no one to turn to.|Je n'avais personne vers qui me tourner.
+to finish|finir, terminer|A1|I have a book to finish.|J'ai un livre à finir.
+to visit|visiter|A1|I would like to visit you.|Je voudrais vous rendre visite.
+to change|changer|A1|I change my mind a lot.|Je change beaucoup d'avis.
+to fly|voler, prendre l'avion|A1|Can you teach me to fly?|Pouvez-vous m'apprendre à voler ?
+to kick|donner un coup de pied|A1|Kick as hard as you can.|Donne un coup de pied aussi fort que tu peux.
+to paint|peindre|A1|I had him paint my house.|Je lui ai fait peindre ma maison.
+to rain|pleuvoir|A1|It may rain at any time.|Il pourrait pleuvoir à tout moment.
+to judge|juger|A1|Let me be the judge of that.|Laisse-moi en être juge.
+to call|appeler|A2|I told you to call me.|Je vous ai dit de m'appeler.
+to move|bouger, déménager|A2|I told you not to move.|Je t'ai dit de ne pas bouger.
+to accept|accepter|A2|Accept me the way I am.|Accepte-moi comme je suis.
+to adjust|régler, s'adapter|A2|He adjusted the telescope to his sight.|Il régla le télescope à sa vue.
+to admire|admirer|A2|I admire him for his courage.|Je l'admire pour son courage.
+to annoy|agacer, énerver|A2|His way of speaking annoys me.|Sa façon de parler m’agace.
+to appear|apparaître|A2|The magician made birds appear and disappear.|Le magicien a fait apparaître puis disparaître des oiseaux.
+to appreciate|apprécier|A2|I appreciate anything you can do.|J'apprécie tout ce que tu peux faire.
+to beg|supplier, mendier|A2|I beg you to help me.|Je vous supplie de m'aider.
+to bend|plier, se pencher|A2|I can't bend my right arm.|Je n'arrive pas à plier mon bras droit.
+to blame|reprocher, blâmer|A2|You can't blame this on me.|Vous ne pouvez pas me reprocher cela.
+to bury|enterrer|A2|It's time to bury the hatchet.|Il est temps d'enterrer la hache de guerre.
+to cause|causer, provoquer|A2|What was the cause of death?|Quelle était la cause du décès ?
+to claim|affirmer, prétendre|A2|Can you justify your claim?|Pouvez-vous justifier votre affirmation ?
+to communicate|communiquer|A2|They can communicate using hand signs.|Ils peuvent communiquer en faisant des signes avec les mains.
+to concentrate|se concentrer|A2|I can't concentrate when I'm tired.|Je n'arrive pas à me concentrer quand je suis fatigué.
+to confuse|confondre, embrouiller|A2|I confused her with her sister.|Je l'ai confondue avec sa sœur.
+to consist|consister|A2|True happiness consists of desiring little.|Le vrai bonheur consiste à désirer peu.
+to continue|continuer|A2|I see no reason to continue.|Je ne vois aucune raison de continuer.
+to count|compter|A2|Can I count on your help?|Est-ce que je peux compter sur ton aide ?
+to create|créer|A2|If it doesn't exist, create it.|S'il n'existe pas, créez-le.
+to criticize|critiquer|A2|All you do is criticize others.|Tout ce que tu fais, c'est critiquer les autres.
+to depend|dépendre|A2|You can depend on his help.|Tu peux dépendre de son aide.
+to destroy|détruire|A2|We need to destroy this tape.|Nous devons détruire cette bande.
+to develop|développer|A2|Sports help to develop our muscles.|Le sport aide nos muscles à se développer.
+to disappear|disparaître|A2|The magician made birds appear and disappear.|La magicienne a fait apparaître puis disparaître des oiseaux.
+to disturb|déranger|A2|I didn't mean to disturb you.|Je n'avais pas l'intention de vous déranger.
+to divide|diviser|A2|Divide this line into twenty equal parts.|Divisez cette droite en vingt segments égaux.
+to earn|gagner (argent)|A2|I have to earn a living.|Je dois gagner ma vie.
+to encourage|encourager|A2|I encourage you to do so.|Je vous encourage à le faire.
+to enter|entrer|A2|I saw him enter the room.|Je l'ai vu entrer dans la pièce.
+to establish|établir|A2|Newton established the law of gravity.|Newton a établi la loi de la gravitation.
+to exist|exister|A2|I don't believe such things exist.|Je ne crois pas que de telles choses existent.
+to explore|explorer|A2|He likes to explore underground caves.|Il aime explorer les cavernes souterraines.
+to follow|suivre|A2|I am ready to follow you.|Je suis prêt à te suivre.
+to forbid|interdire|A2|I forbid you to do that.|Je t'interdis de faire ça.
+to freeze|geler|A2|I was frozen to the bone.|J'étais gelé jusqu'aux os.
+to frighten|effrayer|A2|I didn't mean to frighten you.|Je n'avais pas l'intention de vous effrayer.
+to harm|nuire à, faire du mal|A2|I don't want to harm you.|Je ne veux pas te faire de mal.
+to hate|détester, haïr|A2|I hate the way I look.|Je déteste l'air que j'ai.
+to hit|frapper, heurter|A2|He hit me in the face.|Il me frappa au visage.
+to hug|serrer dans ses bras|A2|He gave me a big hug.|Il me serra très fort.
+to impress|impressionner|A2|Do you want to impress me?|Tu veux m'impressionner ?
+to include|inclure, comprendre|A2|Does that price include soup and salad?|Est-ce que ce prix inclut la soupe et la salade ?
+to indicate|indiquer|A2|The arrow indicates the way to go.|La flèche indique la voie à suivre.
+to invade|envahir|A2|England was invaded by the Danes.|L'Angleterre a été envahie par les Danois.
+to manage|gérer, réussir à|A2|I guess we can manage that.|J'imagine que nous pouvons gérer cela.
+to marry|épouser|A2|I want you to marry me.|Je veux que tu m'épouses.
+to oppose|s'opposer|A2|I am quite opposed to the plan.|Je suis passablement opposé à ce projet.
+to organize|organiser|A2|They want me to organize the party.|Ils veulent que j'organise une fête.
+to perform|jouer, exécuter|A2|Where is this play being performed?|Où est-ce joué ?
+to predict|prédire|A2|No one can predict the future.|Personne ne peut prédire l'avenir.
+to prefer|préférer|A2|I prefer to do it alone.|Je préfère le faire seul.
+to prepare|préparer|A2|I need more time to prepare.|J'ai besoin de plus de temps pour me préparer.
+to print|imprimer|A2|The papers didn't print this story.|Les journaux n'ont pas imprimé cette histoire.
+to produce|produire|A2|This product is expensive to produce.|Ce produit est cher à fabriquer.
+to publish|publier|A2|The book was published in 1689.|Le livre fut publié en 1689.
+to pursue|poursuivre|A2|Do you intend to pursue your education?|Comptes-tu poursuivre tes études ?
+to receive|recevoir|A2|Each child will receive a gift.|Chaque enfant recevra un cadeau.
+to record|enregistrer|A2|He has quite a few records.|Il a pas mal d'enregistrements.
+to refer|faire référence, renvoyer|A2|I often refer to the dictionary.|Je me réfère souvent au dictionnaire.
+to reflect|refléter, réfléchir|A2|Reflect on what you have done.|Réfléchis à ce que tu as fait.
+to regret|regretter|A2|I hope I don't regret it.|J'espère que je ne le regretterai pas.
+to remain|rester|A2|I want everyone to remain calm.|Je veux que tout le monde reste calme.
+to represent|représenter|A2|He represented his class at the meeting.|Il représentait sa classe à la réunion.
+to reveal|révéler|A2|I was going to reveal my secret.|J'allais révéler mon secret.
+to ruin|ruiner, gâcher|A2|Don't let this ruin your friendship.|Ne laisse pas ceci ruiner votre amitié.
+to satisfy|satisfaire|A2|I did it just to satisfy you.|Je ne l'ai fait que pour te satisfaire.
+to serve|servir|A2|I want to serve my country.|Je veux servir mon pays.
+to sew|coudre|A2|Do you know how to sew?|Est-ce que tu sais coudre ?
+to shine|briller|A2|The sun doesn't shine at night.|Le soleil ne brille pas la nuit.
+to shut|fermer|A2|Shut up, the both of you.|Fermez-la, tous les deux.
+to spill|renverser|A2|All of the milk was spilled.|Tout le lait s'est renversé.
+to survive|survivre|A2|How are we going to survive?|Comment allons-nous survivre ?
+to wander|errer|A2|For three days I had to wander in the desert.|Pendant trois jours, j'ai dû errer dans le désert.
+to weigh|peser|A2|How many pounds do you weigh?|Combien de livres pesez-vous ?
+to attack|attaquer|A2|Our only option was to attack.|Nous n'avions pas d'autre choix que de passer à l'attaque.
+to cost|coûter|A2|How much did it cost us?|Combien cela nous a-t-il coûté ?
+to cover|couvrir|A2|I have to cover his loss.|Je dois couvrir sa perte.
+to dream|rêver|A2|I just had a bad dream.|Je viens de faire un mauvais rêve.
+to dress|s'habiller|A2|I like to dress this way.|J'aime m'habiller de cette manière.
+to offer|offrir, proposer|A2|I have an offer to make.|J'ai une offre à faire.
+to order|commander|A2|Your order is on its way.|Votre commande est en cours d'acheminement.
+to pass|passer|A2|I will not let you pass.|Je ne vous laisserai pas passer.
+to smoke|fumer|A2|Do you mind if I smoke?|Ça te dérange si je fume ?
+to trap|piéger|A2|It turned out to be a trap.|Cela s'est avéré être un piège.
+to face|affronter, faire face|A2|I don't want to face that alone.|Je ne veux pas affronter cela tout seule.
+to hurry|se dépêcher|A2|Hurry up or you'll be late.|Dépêche-toi ou tu seras en retard !
+to suggest|suggérer|A2|I suggest you go by train.|Je suggère que tu y ailles en train.
+to trust|faire confiance|A2|I know I can trust you.|Je sais que je peux te faire confiance.
+to hope|espérer|B1|I hope I can do it.|J'espère que je peux le faire.
+to move on|passer à autre chose|B1|I may need to move on.|Il se peut qu'il faille que je passe à autre chose.
+to search|chercher, fouiller|B1|I searched all over for you.|Je t'ai cherché partout.
+to act|agir|B1|I had to act at once.|J'ai dû agir immédiatement.
+to control|contrôler|B1|The robot went out of control.|Ce robot est devenu hors de contrôle.
+to escape|s'échapper|B1|I had no chance to escape.|Je n'avais aucune chance de m'échapper.
+to fight|se battre|B1|Can you teach me to fight?|Pouvez-vous m'apprendre à me battre ?
+to knock|frapper (à la porte)|B1|I heard a knock at the door.|J'ai entendu frapper à la porte.
+to lead|mener, diriger|B1|Where does this street lead to?|Où mène cette rue ?
+to plan|prévoir|B1|What do you plan to do?|Que prévois-tu de faire ?
+to press|appuyer|B1|I need to press the button.|Il me faut appuyer sur le bouton.
+to rush|se précipiter|B1|There's no need to rush things.|Il n'est point besoin de précipiter les choses.
+to scream|hurler|B1|I want to hear you scream.|Je veux vous entendre hurler.
+to shake|secouer, trembler|B1|I shook my head and said no.|Je secouai la tête et dis non.
+to view|voir, considérer|B1|Try to see it from their point of view.|Essaye de voir ça de leur point de vue.
+to abandon|abandonner|B1|We had to abandon our plan.|Il nous fallait abandonner notre plan.
+to absorb|absorber|B1|She was absorbed in her work.|Elle était absorbée par son travail.
+to accompany|accompagner|B1|I'd like you to accompany me.|J'aimerais que tu m'accompagnes.
+to accomplish|accomplir|B1|I have a mission to accomplish.|J'ai une mission à accomplir.
+to accuse|accuser|B1|How dare you accuse me of that!|Comment oses-tu m'en accuser !
+to acknowledge|reconnaître|B1|We have to acknowledge that.|Nous devons reconnaître cela.
+to acquire|acquérir|B1|I managed to acquire the book after a long search.|Je me suis débrouillé pour acquérir l'ouvrage après une longue recherche.
+to adapt|s'adapter|B1|You have to be able to adapt.|Il faut savoir s'adapter.
+to advertise|faire de la publicité|B1|We advertise our products on TV.|Nous faisons la publicité de nos produits à la télévision.
+to analyze|analyser|B1|I want you to analyze this.|Je veux que tu analyses ceci.
+to applaud|applaudir|B1|I couldn't resist the urge to applaud.|Je n'ai pas pu résister au besoin d'applaudir.
+to appoint|nommer|B1|They appointed him as a director.|Ils le nommèrent directeur.
+to approve|approuver|B1|I don't approve of his conduct.|Je n'approuve pas sa conduite.
+to arise|survenir|B1|Problems may arise.|Des problèmes peuvent survenir.
+to arrange|organiser, arranger|B1|I think I can arrange that.|Je pense que je peux arranger ça.
+to assign|attribuer, assigner|B1|She was assigned a new project.|On lui a attribué un nouveau projet.
+to associate|associer|B1|I associate this smell with my childhood.|J'associe cette odeur à mon enfance.
+to attract|attirer|B1|We want to attract top talent.|Nous voulons attirer les meilleurs talents.
+to babysit|garder (des enfants)|B1|I'll babysit your kids for you.|Je garderai tes enfants.
+to bathe|se baigner|B1|I bathe in the river.|Je me baigne dans la rivière.
+to bet|parier|B1|I bet I can prove it.|Je parie que je peux le prouver.
+to blend|mélanger, se fondre|B1|Blend the red paint with the blue paint.|Mélange la peinture rouge à la peinture bleue.
+to bless|bénir|B1|I feel blessed.|Je me sens béni.
+to boast|se vanter|B1|Don't boast too much about that.|Ne te vante pas trop de ça.
+to bore|ennuyer|B1|I won't bore you with the details.|Je ne vais pas t'ennuyer avec les détails.
+to bounce|rebondir|B1|The ball bounced over the wall.|La balle rebondit sur le mur.
+to breed|élever, se reproduire|B1|Bacteria will not breed in alcohol.|Les bactéries ne se reproduisent pas dans l'alcool.
+to bump|cogner, heurter|B1|He bumped his head against the ceiling.|Il s'est cogné la tête contre le plafond.
+to burst|éclater|B1|The young girl burst into tears.|La fillette a éclaté en sanglots.
+to calculate|calculer|B1|Calculate the area of this polygon.|Calculez l'aire de ce polygone.
+to choke|s'étouffer|B1|I was choked by smoke.|La fumée m'étouffait.
+to combine|combiner|B1|They combined forces to fight the enemy.|Ils combinèrent leurs forces pour combattre l'ennemi.
+to comfort|consoler|B1|No one comforted me when I was sad.|Personne ne m'a consolé quand j'étais triste.
+to commit|commettre, s'engager|B1|They incited him to commit the crime.|Ils l'ont incité à commettre un crime.
+to compete|rivaliser, concourir|B1|I can't compete with you.|Je ne peux pas rivaliser avec vous.
+to complicate|compliquer|B1|It's a bit too complicated for me.|C'est un peu trop compliqué pour moi.
+to conclude|conclure|B1|They concluded that he had told a lie.|Ils ont conclu qu'il avait dit un mensonge.
+to confirm|confirmer|B1|I can neither confirm nor deny that.|Je ne peux ni le confirmer ni l'infirmer.
+to congratulate|féliciter|B1|I would like to congratulate you.|Je voudrais te féliciter.
+to connect|relier, connecter|B1|The Tomei Expressway connects Tokyo with Nagoya.|La voie rapide « Tomei » relie Tokyo à Nagoya.
+to conquer|conquérir|B1|Armies invaded and conquered the enemy territory.|Les armées envahissaient et conquéraient le territoire ennemi.
+to construct|construire|B1|A railroad was constructed in this town.|Un chemin de fer fut construit dans cette ville.
+to consume|consommer|B1|This air conditioner consumes a lot of electricity.|Cette climatisation consomme beaucoup d'électricité.
+to contain|contenir|B1|I could barely contain my excitement.|Je pus à peine contenir mon excitation.
+to contribute|contribuer|B1|How can you contribute to our organisation?|Comment pouvez-vous contribuer à notre organisation ?
+to convey|transmettre|B1|Photos convey emotions better than words.|Les photos transmettent mieux les émotions que les mots.
+to crush|écraser|B1|Crush the can before you throw it away.|Écrase la canette avant de la jeter.
+to cultivate|cultiver|B1|They cultivated the land.|Ils ont cultivé la terre.
+to damage|abîmer, endommager|B1|The plants were damaged by the frost.|Les plantes furent abîmées par le gel.
+to dare|oser|B1|Who would dare do such a thing?|Qui oserait faire une telle chose?
+to declare|déclarer|B1|I don't have anything to declare.|Je n'ai rien à déclarer.
+to dedicate|dédier, consacrer|B1|He dedicated his life to peace.|Il a dédié sa vie à la paix.
+to defeat|vaincre, battre|B1|I will not be defeated.|Je ne serai pas vaincu.
+to defend|défendre|B1|I wasn't able to defend myself.|Je n'ai pas pu me défendre.
+to define|définir|B1|Some words are hard to define.|Certains mots sont durs à définir.
+to delay|retarder|B1|We can't delay this any longer.|Nous ne pouvons plus retarder cela.
+to demonstrate|démontrer|B1|The teacher demonstrated the idea with an experiment.|L'enseignant démontra l'idée par une expérience.
+to deprive|priver|B1|He was deprived of his civil rights.|Il a été privé de ses droits civils.
+to determine|déterminer|B1|We've been unable to determine the cause.|Nous avons été incapables d'en déterminer la cause.
+to devastate|dévaster|B1|A devastating earthquake hit the state capital.|Un tremblement de terre dévastateur a frappé la capitale de l'État.
+to differ|différer|B1|I beg to differ with you.|Permettez-moi d'être d'un avis différent.
+to disappoint|décevoir|B1|I don't want to disappoint you.|Je ne veux pas vous décevoir.
+to discourage|décourager|B1|They tried to discourage him from going.|Ils ont essayé de le décourager d'y aller.
+to dissolve|dissoudre|B1|Dissolve the tablet in a glass of water.|Dissoudre le comprimé dans un verre d'eau.
+to distinguish|distinguer|B1|Can you distinguish silver from tin?|Peux-tu distinguer l'argent de l'étain ?
+to distribute|distribuer|B1|New blankets were distributed to the poor.|De nouvelles couvertures furent distribuées aux pauvres.
+to drag|traîner, tirer|B1|Tom dragged himself out of bed.|Tom se traîna hors de son lit.
+to drown|se noyer|B1|A number of people were drowned.|Nombre de gens furent noyés.
+to dump|jeter, larguer|B1|Is Tom going to dump Mary?|Tom va-t-il larguer Marie ?
+to educate|éduquer, instruire|B1|He was educated by her grandfather.|Il a été éduqué par son grand-père.
+to eliminate|éliminer|B1|We've already eliminated half the possibilities.|Nous avons déjà éliminé la moitié des possibilités.
+to embarrass|embarrasser, gêner|B1|I don't want to embarrass you.|Je ne veux pas t'embarrasser.
+to emerge|émerger|B1|The moon emerged from behind the clouds.|La lune émergea de derrière les nuages.
+to emphasize|souligner, insister sur|B1|She emphasized the importance of education.|Elle a souligné l'importance de l'éducation.
+to enable|permettre|B1|His wealth enables him to do anything.|Sa fortune lui permet de tout faire.
+to endanger|mettre en danger|B1||
+to endure|endurer, supporter|B1|I could hardly endure the pain.|Je pouvais à peine endurer la douleur.
+to engage|engager, participer|B1|She was engaged as an interpreter.|Elle a été engagée en tant qu'interprète.
+to entertain|divertir|B1|This is a very entertaining story.|C'est une histoire très divertissante.
+to examine|examiner|B1|I wasn't able to examine anything.|Je n'ai pas pu examiner quoi que ce soit.
+to expand|s'étendre, se développer|B1|That market has been rapidly expanding.|Ce marché s'est rapidement développé.
+to extend|prolonger, étendre|B1|The city wants to extend the road.|La ville veut prolonger la route.
+to fade|s'estomper|B1|The light faded out.|La lumière s'estompa.
+to fascinate|fasciner|B1|I was fascinated by her beauty.|J'étais fasciné par sa beauté.
+to fasten|attacher|B1|Fasten the rope to the tree.|Attache la corde à l'arbre.
+to fetch|aller chercher|B1|Fetch me that book on the table.|Va me chercher ce livre sur la table.
+to finance|financer|B1|His finances have changed for the better.|Ses finances se sont améliorées.
+to fold|plier|B1|Fold the paper in the middle.|Pliez la feuille par le milieu.
+to forgive|pardonner|B1|I beg you to forgive me.|Je te supplie de me pardonner.
+to furnish|meubler|B1|How have you furnished your apartment?|Comment avez-vous meublé votre appartement ?
+to generate|générer|B1|An electric current can generate magnetism.|Un courant électrique peut générer du magnétisme.
+to giggle|glousser|B1|The girls giggled.|Les filles gloussèrent.
+to govern|gouverner|B1|The president governs for four years.|Le président gouverne pour quatre ans.
+to grab|saisir, attraper|B1|Grab a broom and help us clean.|Saisis un balai et aide-nous à nettoyer !
+to grant|accorder|B1|Thank you for granting me permission.|Merci de m'accorder la permission.
+to hang|suspendre, accrocher|B1|He hung his coat on a hook.|Il a suspendu son manteau à une patère.
+to hunt|chasser|B1|Do you know how to hunt?|Est-ce que tu sais chasser ?
+to imitate|imiter|B1|This bird can imitate the human voice.|Cet oiseau peut imiter la voix humaine.
+to inform|informer|B1|I informed her of his arrival.|Je l'ai informée de son arrivée.
+to insist|insister|B1|I insist we do this now.|J'insiste pour que nous le fassions maintenant.
+to inspire|inspirer|B1|His speech inspired all the boys.|Son discours a inspiré tous les garçons.
+to install|installer|B1|Can you help me install this program?|Peux-tu m'aider à installer ce programme ?
+to intend|avoir l'intention de|B1|What do you intend to do?|Qu'as-tu l'intention de faire ?
+to irritate|irriter|B1|He is a very irritating critic of others.|Il est un critique des autres très irritant.
+to knit|tricoter|B1|My grandmother knit that by hand.|Ma grand-mère l'a tricoté à la main.
+to lay|poser, pondre|B1|Lay the napkin across your lap.|Pose la serviette sur tes genoux.
+to lift|soulever|B1|I can't lift the sack either.|Je ne peux pas soulever le sac non plus.
+to limit|limiter|B1|Don't go over the speed limit.|Ne dépasse pas la limite de vitesse.
+to locate|localiser|B1|It took us a week to locate their hideaway.|Il nous a fallu une semaine pour localiser leur planque.
+to maintain|maintenir, entretenir|B1|He maintained that he was innocent.|Il maintenait qu'il était innocent.
+to memorize|mémoriser|B1|An actor has to memorize his lines.|Un acteur doit mémoriser son texte.
+to mend|réparer, raccommoder|B1|I must get it mended.|Il faut que je le fasse réparer.
+to minimize|minimiser|B1|The surgeon's suture technique minimizes scarring.|La technique de suture du chirurgien minimise les cicatrices.
+to mislead|induire en erreur|B1|Don't mislead me.|Ne m'induisez pas en erreur.
+to motivate|motiver|B1|I was very motivated to learn French.|J'étais très motivé pour apprendre le français.
+to observe|observer|B1|Get a good start by observing carefully.|Assure un bon départ en observant soigneusement.
+to obtain|obtenir|B1|How did you obtain this painting?|Comment avez-vous obtenu ce tableau ?
+to occur|se produire|B1|What time did that occur?|À quelle heure cela s'est-il produit ?
+to overcome|surmonter|B1|How will we overcome these problems?|Comment allons-nous surmonter ces problèmes ?
+to paralyze|paralyser|B1|She is paralyzed in both legs.|Elle est paralysée des deux jambes.
+to participate|participer|B1|I encourage you both to participate.|Je vous encourage tous les deux à y participer.
+to permit|permettre|B1|I won't permit you to do that.|Je ne vous permettrai pas de faire ça.
+to persuade|persuader|B1|I tried in vain to persuade them.|J'ai essayé en vain de les persuader.
+to possess|posséder|B1|The old man possesses great wealth.|Le vieil homme possède une grande fortune.
+to preserve|préserver|B1|Salt helps to preserve food from decay.|Le sel aide à préserver les aliments de la pourriture.
+to proceed|poursuivre, procéder|B1|I don't know how to proceed.|Je ne sais pas comment procéder.
+to promote|promouvoir|B1|His job is to promote sales.|Son travail consiste à promouvoir les ventes.
+to propose|proposer, demander en mariage|B1|How do you propose to do that?|Comment proposez-vous de le faire ?
+to protect|protéger|B1|I was trying to protect you.|J'essayais de te protéger.
+to punish|punir|B1|If you lie, I'll punish you.|Si tu mens, je te punirai.
+to react|réagir|B1|I didn't know how to react.|Je ne savais pas comment réagir.
+to recall|se rappeler|B1|I can't recall who said that.|Je ne me rappelle pas qui a dit ça.
+to recite|réciter|B1|I could recite the story by heart.|Je pourrais réciter l'histoire par cœur.
+to recognize|reconnaître|B1|I'm sorry, I don't recognize you.|Je suis désolé, je ne vous reconnais pas.
+to recommend|recommander|B1|I can recommend a good hotel.|Je peux recommander un bon hôtel.
+to refuse|refuser|B1|I had to refuse her offer.|J'ai dû refuser son offre.
+to regain|retrouver, regagner|B1|It looks like you've regained your confidence.|Il semble que tu aies retrouvé ta confiance en toi-même.
+to regard|considérer|B1|Scientists regard the discovery as important.|Les scientifiques considèrent la découverte comme importante.
+to reject|rejeter|B1|Chances are the bill will be rejected.|La probabilité est que le projet de loi sera rejeté.
+to relate|se rapporter, raconter|B1|How does this relate to our problem?|En quoi cela se rapporte-t-il à notre problème ?
+to release|libérer, sortir|B1|We can't release the prisoners today.|Nous ne pouvons pas libérer les prisonniers aujourd'hui.
+to rely|compter sur|B1|I hope I can rely on you.|J'espère pouvoir compter sur toi.
+to remark|faire remarquer|B1|The remark was aimed at you.|La remarque t'était destinée.
+to renew|renouveler|B1|I need to renew my ID card.|Je dois faire renouveler ma carte d'identité.
+to repay|rembourser|B1|That's a debt I want to repay.|C'est une dette que je veux rembourser.
+to rescue|secourir, sauver|B1|They were rescued by a passing ship.|Ils ont été secourus par un navire de passage.
+to resemble|ressembler|B1|The twins do resemble each other.|Les jumeaux se ressemblent.
+to reserve|réserver|B1|I'd like to reserve a seat.|J'aimerais réserver une place assise.
+to resist|résister|B1|It's useless to try and resist.|La résistance est inutile.
+to resolve|résoudre|B1|It is impossible to resolve the conflict.|Il est impossible de résoudre le conflit.
+to respect|respecter|B1|I've lost all respect for you.|J'ai perdu tout respect pour toi.
+to respond|répondre, réagir|B1|How do you respond to that?|Comment tu réponds à ça ?
+to restore|restaurer, rétablir|B1|I buy and restore furniture.|J'achète et restaure des meubles.
+to restrict|restreindre|B1|He feels this new law will restrict his freedom.|Il estime que cette nouvelle loi restreindra sa liberté.
+to scare|faire peur|B1|Are you trying to scare me?|Essayez-vous de me faire peur ?
+to scatter|éparpiller, disperser|B1|The wind scattered the leaves about.|Le vent a éparpillé les feuilles.
+to scold|gronder|B1|I saw his mother scold him.|J'ai vu sa mère le gronder.
+to seize|saisir|B1|I must seize this opportunity.|Je dois saisir cette opportunité.
+to settle|régler, s'installer|B1|I know how to settle this.|Je sais comment régler ça.
+to shiver|frissonner|B1|A shiver ran down my spine.|Un frisson parcourut ma colonne vertébrale.
+to slip|glisser|B1|She walked slowly so she wouldn't slip.|Elle marcha lentement de telle sorte qu'elle ne glissât pas.
+to soothe|apaiser|B1|Music really can soothe the soul.|La musique peut vraiment apaiser l'âme.
+to specialize|se spécialiser|B1|I specialize in medieval history.|Je suis spécialisé dans l'histoire médiévale.
+to spoil|gâter, gâcher|B1|You really are a spoiled brat.|Tu es vraiment une enfant gâtée.
+to stick|coller|B1|The stickers don't stick.|Les autocollants ne collent pas.
+to strengthen|renforcer|B1|I'm working on strengthening my arms.|Je travaille à renforcer mes bras.
+to stumble|trébucher|B1|The kid stumbled and fell to his knees.|Le gamin a trébuché et est tombé sur les genoux.
+to suffer|souffrir|B1|It is man's lot to suffer.|Souffrir est le destin de l'homme.
+to suppose|supposer|B1|I suppose it's time to go.|Je suppose qu'il est temps d'y aller.
+to surround|entourer|B1|He sat surrounded by young girls.|Il s'assît entouré par des jeunes filles.
+to swear|jurer|B1|I swear I'll wait for you.|Je te jure que je t'attendrai.
+to switch|changer, échanger|B1|We're the ones who need to switch lanes.|C'est nous qui devons changer de couloir.
+to tempt|tenter|B1|I was tempted to call in sick.|J'ai eu la tentation de me faire porter pâle.
+to tend|avoir tendance à|B1|I do tend to babble at times.|J'ai parfois tendance à bafouiller.
+to toss|lancer|B1|Tom tossed the ball to Mary.|Tom lança la balle vers Marie.
+to transfer|transférer|B1|I'll transfer you to the right person.|Je vous transfère à la bonne personne.
+to transform|transformer|B1|The castle was transformed into a marvelous museum.|Le château a été transformé en un merveilleux musée.
+to tremble|trembler|B1|When the lion roars, the zebras tremble.|Lorsque le lion rugit, les zèbres tremblent.
+to twist|tordre|B1|I slipped and twisted my ankle.|J'ai glissé et je me suis tordu la cheville.
+to uncover|découvrir, dévoiler|B1|I'm just trying to uncover the truth.|J'essaye seulement de découvrir la vérité.
+to undergo|subir|B1|He underwent a risky operation.|Il a subi une opération risquée.
+to undress|se déshabiller|B1|Do I have to undress?|Dois-je me déshabiller ?
+to unite|unir|B1|Music unites people.|La musique unit les gens.
+to unpack|défaire (ses valises)|B1|I opened my suitcase and started unpacking it.|J'ai ouvert ma valise et commencé à la défaire.
+to vary|varier|B1|Opinions vary from person to person.|Les opinions varient d'une personne à l'autre.
+to wither|se faner|B1|All the flowers in the garden withered.|Toutes les fleurs du jardin ont fané.
+to withdraw from|se retirer de|B1|The Soviet troops started to withdraw from Afghanistan.|Les troupes soviétiques ont commencé à se retirer d'Afghanistan.
+to trick|duper|B2|It's wrong to trick people like that.|C'est mal de duper les gens comme ça.
+to approach|approcher|B2|Let's approach this from a different angle.|Approchons ceci d'un angle différent.
+to bow|s'incliner|B2|Every child bowed to the teacher.|Tous les enfants s'inclinèrent devant l'instituteur.
+to chase|poursuivre|B2|The cat chased the mouse.|Le chat a poursuivi la souris.
+to cure|guérir|B2|A good sweat will cure a cold.|Une bonne suée guérira un rhume.
+to decline|décliner, refuser|B2|I had to decline his offer.|J'ai dû refuser son offre.
+to doubt|douter|B2|I doubt if he is honest.|Je doute qu'il soit honnête.
+to glow|briller, luire|B2|The candles glow in the dark.|Les bougies luisent dans le noir.
+to guarantee|garantir|B2|I guarantee you won't regret it.|Je vous garantis que vous ne le regretterez pas.
+to object|s'opposer|B2|Do you object to my idea?|Es-tu opposé à mon idée ?
+to praise|féliciter, louer|B2|I cannot praise her enough.|Je ne saurais assez la louer.
+to reward|récompenser|B2|I could sure use that reward money.|Je pourrais certainement faire usage de cette récompense.
+to scratch|gratter, rayer|B2|I want to scratch my nose.|J'ai envie de me gratter le nez.
+to sigh|soupirer|B2|His mother sighed with relief.|Sa mère soupira de soulagement.
+to tease|taquiner|B2|All the guys teased me about it.|Tous les mecs m'ont taquinée avec ça.
+to threaten|menacer|B2|Don't threaten me. I won't say anything.|Ne me menacez pas. Je ne dirai rien.
+to treat|traiter, soigner|B2|Don't treat me like a dog.|Ne me traite pas comme un chien.
+to urge|exhorter|B2|She urged him to study harder.|Elle l'a exhorté à travailler plus fort.
+to whistle|siffler|B2|The wind whistled through the trees.|Le vent sifflait dans les arbres.
+to yell|hurler, crier|B2|You don't have to yell at me.|Tu n'as pas besoin de me hurler dessus.
+to abolish|abolir|B2|We must abolish the death penalty.|Nous devons abolir la peine de mort.
+to accumulate|accumuler|B2|Dust had accumulated on the desk.|La poussière s'était accumulée sur le bureau.
+to adore|adorer|B2|The students adore the new English teacher.|Les élèves adorent la nouvelle professeure d'anglais.
+to alert|alerter|B2|The tsunami alert was cancelled.|L'alerte au tsunami a été levée.
+to alter|modifier|B2|She altered her plans.|Elle a modifié ses plans.
+to amaze|stupéfier|B2|She was amazed to hear the news.|Elle était stupéfaite d'entendre la nouvelle.
+to amuse|amuser|B2|She is amusing to be with.|On s'amuse, avec elle.
+to anticipate|anticiper, prévoir|B2|My job is to anticipate problems.|Mon travail est d'anticiper les problèmes.
+to arouse|éveiller, susciter|B2|Everything he sees arouses his curiosity.|Tout ce qu'il voit éveille sa curiosité.
+to assert|affirmer|B2||
+to assure|assurer|B2|I assure you it's safe.|Je t'assure que c'est sans danger.
+to astonish|étonner|B2|His memory never ceases to astonish me.|Sa mémoire ne cesse jamais de m'étonner.
+to authorize|autoriser|B2|I can't authorize that.|Je ne peux pas autoriser ça.
+to await|attendre|B2|Dozens of letters are awaiting you.|Des douzaines de lettres vous attendent.
+to ban|interdire|B2|We should ban advertising aimed towards children.|Nous devrions interdire la publicité à destination des enfants.
+to betray|trahir|B2|I'm not going to betray you.|Je ne vais pas te trahir.
+to bind|lier, relier|B2|He knows how to bind books.|Il sait comment relier les livres.
+to bully|harceler, intimider|B2|She's been severely traumatized by bullying at school.|Elle a été sévèrement traumatisée par le harcèlement à l'école.
+to carve|sculpter, tailler|B2|He carved me a wooden doll.|Il m'a sculpté une poupée de bois.
+to cease|cesser|B2|You never cease to amaze me.|Tu ne cesses de m'émerveiller.
+to chew|mâcher|B2|Does it hurt when you chew?|Cela fait-il mal lorsque vous mâchez ?
+to clap|applaudir, taper des mains|B2|They did not clap for us.|Ce n'est pas nous qu'ils ont applaudis.
+to compensate|compenser, dédommager|B2|Who will compensate for the loss?|Qui compensera la perte ?
+to conceal|dissimuler, cacher|B2|She tried in vain to conceal her fear.|Elle essaya en vain de dissimuler sa peur.
+to concede|concéder|B2|The accountant would not concede the mistake.|Le comptable ne voulait pas concéder l'erreur.
+to condemn|condamner|B2|He condemned those who opposed his policies.|Il a condamné ceux qui s'opposaient à sa politique.
+to confess|avouer|B2|I confess that I am guilty.|J'avoue être coupable.
+to confront|confronter, affronter|B2|A soldier often has to confront danger.|Un soldat doit souvent confronter le danger.
+to consult|consulter|B2|Why don't you consult a lawyer?|Pourquoi ne consultes-tu pas un avocat ?
+to contradict|contredire|B2|He gets angry if he's contradicted.|Il se met en colère lorsqu'on le contredit.
+to convert|convertir|B2|They converted the barn into a house.|Ils ont converti la grange en maison.
+to cooperate|coopérer|B2|We will be happy to cooperate.|Nous serons heureux de coopérer.
+to cope|faire face, s'en sortir|B2|She is unable to cope with stress.|Elle est incapable de faire face à la tension.
+to crawl|ramper|B2|I had to crawl under the fence.|J'ai dû ramper sous la barrière.
+to deceive|tromper|B2|She was deceived by a friend.|Elle a été trompée par un ami.
+to decorate|décorer|B2|She decorated her room with roses.|Elle a décoré sa chambre avec des roses.
+to demolish|démolir|B2|They're going to demolish that old building.|Ils vont démolir ce vieux bâtiment.
+to descend|descendre|B2|Most Americans are descended from immigrants.|La plupart des Américains sont des descendants d'immigrants.
+to despise|mépriser|B2|The rich sometimes despise the poor.|Les riches méprisent parfois les pauvres.
+to detect|détecter|B2|The sensors aren't detecting anything unusual.|Les capteurs ne détectent rien d'anormal.
+to devote|consacrer|B2|She devoted her life to music.|Elle a consacré sa vie à la musique.
+to disapprove|désapprouver|B2|She disapproved of my trip to Vienna.|Elle a désapprouvé mon voyage à Vienne.
+to disguise|déguiser|B2|He disguised himself as a woman.|Il s'est déguisé en femme.
+to dismiss|renvoyer, rejeter|B2|His employer dismissed him yesterday.|Son employeur l'a renvoyé hier.
+to distract|distraire|B2|Don't let anything else distract us.|Ne laissez pas quoi que ce soit d'autre nous distraire !
+to donate|donner, faire un don|B2|I went to donate blood today.|Je suis allé donner mon sang aujourd'hui.
+to dread|redouter|B2|I'm dreading the exam.|Je redoute l'examen.
+to elect|élire|B2|They agreed to elect him as president.|Ils s'accordèrent pour l'élire président.
+to employ|employer|B2|The company wants to employ 20 people.|L'entreprise veut employer vingt personnes.
+to enforce|faire respecter|B2|We need to enforce the law.|Nous devons faire respecter la loi.
+to enhance|améliorer, rehausser|B2|Can't you enhance the image?|Ne pouvez-vous pas améliorer l'image ?
+to erupt|entrer en éruption|B2|Extinct volcanoes will likely never erupt again.|Les volcans éteints n'entreront probablement plus jamais en éruption.
+to evacuate|évacuer|B2|We have to evacuate the building.|Nous devons évacuer le bâtiment.
+to evolve|évoluer|B2|Birds evolved from dinosaurs.|Les oiseaux ont évolué à partir des dinosaures.
+to exaggerate|exagérer|B2|The old man tends to exaggerate.|Le vieux exagère volontiers.
+to exceed|dépasser|B2|My annual income exceeds five million yen.|Mon revenu annuel dépasse les 5 millions de yens.
+to exclude|exclure|B2|I can't exclude it.|Je ne peux pas l'exclure.
+to execute|exécuter|B2|We must execute his orders.|Nous devons exécuter ses ordres.
+to exhibit|exposer, montrer|B2|Is the exhibit open to the public?|L'exposition est-elle ouverte au public ?
+to explode|exploser|B2|I thought my head would explode.|Je pensais que ma tête allait exploser.
+to exploit|exploiter|B2|Employers sometimes exploit their workers.|Les employeurs exploitent parfois leurs travailleurs.
+to flip|retourner, basculer|B2|The train flipped over.|Le train s'est retourné.
+to flutter|voleter, battre|B2|Butterflies were fluttering around us.|Les papillons voletaient autour de nous.
+to foresee|prévoir|B2|Nobody can foresee what'll happen.|Nul ne peut prévoir ce qui va arriver.
+to freak|paniquer, flipper|B2|I tried not to freak out.|J'ai essayé de ne pas paniquer.
+to fulfill|réaliser, remplir|B2|My teacher encouraged me to fulfill my ambitions.|Mon professeur m'a encouragé à réaliser mes ambitions.
+to humiliate|humilier|B2|I didn't want to humiliate you.|Je ne voulais pas t'humilier.
+to identify|identifier|B2|Deer tracks are easy to identify.|Les traces de cerfs sont faciles à identifier.
+to illustrate|illustrer|B2|This diagram will illustrate what I mean.|Ce schéma illustrera ce que je veux dire.
+to import|importer|B2|I can only import GIF files.|Je ne peux importer que des fichiers GIF.
+to impose|imposer|B2|A curfew was imposed on the city.|Un couvre-feu a été imposé dans la ville.
+to infect|infecter|B2|It seems that the computer was infected by a virus.|On dirait que l’ordinateur a été infecté par un virus.
+to inherit|hériter|B2|He inherited an old wooden chest.|Il a hérité d'un vieux coffre en bois.
+to inquire|se renseigner|B2|I inquired about the book in many stores.|Je me suis renseigné sur le livre dans plusieurs magasins.
+to inspect|inspecter|B2|The customs official inspected the boxes.|Le douanier a inspecté les cartons.
+to interfere|se mêler, gêner|B2|Don't interfere in other people's affairs.|Ne vous mêlez pas des affaires des autres.
+to interpret|interpréter|B2|How do you interpret this poem?|Comment interprétez-vous ce poème ?
+to investigate|enquêter|B2|They are going to investigate the affair.|Ils vont enquêter sur l'affaire.
+to itch|démanger, gratter|B2|Why do mosquito bites itch?|Pourquoi les piqûres de moustiques provoquent-elles des démangeaisons ?
+to justify|justifier|B2|Does the end justify the means?|La fin justifie-t-elle les moyens ?
+to lick|lécher|B2|If you can't lick 'em, join 'em.|Si tu ne peux pas les lécher, joins-toi à elles.
+to lower|baisser|B2|We hope to lower the tariff.|Nous espérons baisser le tarif.
+to manipulate|manipuler|B2|Are you trying to manipulate me?|Est-ce que tu essayes de me manipuler ?
+to neglect|négliger|B2|I regret having neglected my health.|Je regrette d'avoir négligé ma santé.
+to obey|obéir|B2|We ought to obey the law.|Nous nous devons d'obéir à la loi.
+to obsess|obséder|B2|My wife is obsessed with cleaning.|Ma femme est obsédée par le nettoyage.
+to offend|offenser, vexer|B2|I don't want to offend you.|Je ne veux pas t'offenser.
+to overestimate|surestimer|B2|We cannot overestimate the value of health.|Nous ne pouvons pas surestimer la valeur de la santé.
+to overlook|négliger, donner sur|B2|This is too important to overlook.|C'est trop important pour le négliger.
+to overturn|renverser|B2|The wind overturned the table.|Le vent a renversé la table.
+to penetrate|pénétrer|B2|He gave me a penetrating gaze.|Il me lança un regard pénétrant.
+to plead|supplier, plaider|B2|She pleaded with him to stay.|Elle le supplia de rester.
+to prescribe|prescrire|B2|Did you complete the prescribed treatment?|Avez-vous achevé le traitement prescrit ?
+to prevail|prévaloir, l'emporter|B2|Let's hope that decency will prevail.|Espérons que la décence l'emportera.
+to prohibit|interdire|B2|The export of arms was prohibited.|L'exportation d'armes était interdite.
+to prosper|prospérer|B2|My business is prospering.|Mes affaires prospèrent.
+to punch|donner un coup de poing|B2|I want to know who threw the first punch.|Je veux savoir qui a donné le premier coup.
+to reckon|penser, estimer|B2|I reckon it will take an hour.|Je pense que ça prendra une heure.
+to reconsider|reconsidérer|B2|I think you should reconsider this.|Je pense que vous devriez reconsidérer ceci.
+to regulate|réguler|B2|Traffic lights are used to regulate traffic.|Les feux de circulation sont utilisés pour réguler le trafic.
+to reinforce|renforcer|B2|We need to reinforce the roof.|Nous devons renforcer le toit.
+to relieve|soulager|B2|I've been sent to relieve you.|J'ai été envoyé pour vous soulager.
+to retrieve|récupérer|B2|The dog retrieved the ball.|Le chien a récupéré la balle.
+to reverse|inverser, faire marche arrière|B2|He did the reverse of what I asked.|Il a fait l'inverse de ce que j'ai demandé.
+to rhyme|rimer|B2|These two words rhyme.|Ces deux mots riment.
+to rip|déchirer|B2|She ripped her dress on a branch.|Elle a déchiré sa robe à une branche.
+to roar|rugir|B2|The lions roared in their cages.|Les lions rugissaient dans leurs cages.
+to rub|frotter|B2|Would you mind rubbing my feet?|Ça ne te ferait rien de me frotter les pieds ?
+to sail|naviguer|B2|I'd like to sail around the world.|J'aimerais naviguer autour du monde.
+to scramble|se bousculer, brouiller|B2|I'm making scrambled eggs.|Je fais des œufs brouillés.
+to shatter|briser|B2|The bowl fell and shattered into pieces.|Le bol est tombé et s'est brisé en morceaux.
+to skip|sauter, passer|B2|I suggest we skip this part.|Je suggère qu'on saute cette partie.
+to slam|claquer|B2|I heard a car door slam.|J'ai entendu une porte de voiture claquer.
+to smash|fracasser|B2|He smashed a plate by accident.|Il a fracassé une assiette par accident.
+to snap|casser net, claquer|B2|The cable snapped.|Le câble s'est cassé net.
+to sneak|se faufiler|B2|Don't sneak up on me like that.|Ne te faufile pas derrière moi comme ça.
+to sniff|renifler|B2|The dog was sniffing a stick.|Le chien reniflait un bâton.
+to snore|ronfler|B2|I don't think that I snore.|Je ne pense pas ronfler.
+to soak|tremper|B2|All of us were soaking wet.|On était tous trempés.
+to spin|tourner, tournoyer|B2|Can you spin a basketball on your fingertip?|Peux-tu faire tourner un ballon de basket sur le bout de ton doigt ?
+to squeeze|presser, serrer|B2|She squeezed a lemon for tea.|Elle a pressé un citron pour le thé.
+to starve|mourir de faim|B2|The old man starved to death.|Le vieil homme mourut de faim.
+to steer|diriger, barrer|B2|She steered our efforts in the right direction.|Elle a dirigé nos efforts dans la bonne direction.
+to stink|puer|B2|Your socks stink!|Tes chaussettes puent !
+to strangle|étrangler|B2|Tom strangled Mary with a rope.|Tom a étranglé Marie avec une corde.
+to strive|s'efforcer|B2|We all strive for success.|Nous nous efforçons tous de réussir.
+to suck|sucer, être nul|B2|The baby is in his crib, sucking on his pacifier.|Le bébé est dans son berceau, à sucer sa tétine.
+to suppress|réprimer|B2|The riot was suppressed without difficulty.|L'émeute a été réprimée sans difficulté.
+to surrender|se rendre|B2|The garrison was forced to surrender.|La garnison fut contrainte de se rendre.
+to suspend|suspendre|B2|I got suspended for doing that.|J'ai été suspendu pour avoir fait ça.
+to sympathize|compatir|B2|She sympathized with those unfortunate people.|Elle a éprouvé de la compassion pour ces malheureux.
+to testify|témoigner|B2|I'd never testify against my wife.|Je ne témoignerai jamais contre ma femme.
+to tickle|chatouiller|B2|The blades of grass tickled her feet.|Les brins d'herbe chatouillaient ses pieds.
+to tolerate|tolérer|B2|I can't tolerate that kind of behavior.|Je ne peux pas tolérer ce genre de comportement.
+to torture|torturer|B2|Confessions obtained by torture are generally worthless.|Les confessions obtenues par la torture sont en général sans valeur.
+to transmit|transmettre|B2|We have to transmit our culture to the next generation.|Nous devons transmettre notre culture à la prochaine génération.
+to underestimate|sous-estimer|B2|Never underestimate your opponent.|Ne sous-estime jamais ton adversaire.
+to unlock|déverrouiller|B2|I need to unlock this door.|Je dois déverrouiller cette porte.
+to untie|détacher, dénouer|B2|Untie the dog.|Détache le chien.
+to utter|prononcer|B2||
+to vanish|disparaître|B2|My keys have vanished.|Mes clés ont disparu.
+to violate|violer, enfreindre|B2|Those who violate the rules will be punished.|Ceux qui violent les lois seront punis.
+to wipe|essuyer|B2|Wipe your shoes on the mat.|Essuyez vos chaussures sur le paillasson.
+to worsen|empirer|B2|From year to year, pollution is worsening.|D'année en année, la pollution empire.
+to yield|céder, produire|B2|You must not yield to temptation.|Tu ne dois pas céder à la tentation.
+to stagger|tituber|C1|I staggered and fell.|J'ai titubé et je suis tombé.
+to bribe|soudoyer, corrompre|C1|Are you attempting to bribe me?|Essayez-vous de me soudoyer ?
+to circulate|circuler|C1|Blood circulates through the body.|Le sang circule dans le corps.
+to confide|se confier|C1|He didn't trust his brother enough to confide in him.|Il ne faisait pas assez confiance à son frère pour se confier à lui.
+to conform|se conformer|C1|You should conform to the rules.|Tu devrais te conformer aux règles.
+to convict|condamner|C1|Tom committed crimes, but was never convicted.|Tom a commis des crimes, mais n'a jamais été condamné.
+to daunt|intimider|C1|It's a pretty daunting task.|C'est une tâche plutôt intimidante.
+to depict|dépeindre|C1|Aliens are often depicted with dark, almond-shaped eyes.|Les extra-terrestres sont souvent dépeints avec des yeux noirs en amandes.
+to detest|détester|C1|They absolutely detest each other.|Ils se détestent absolument.
+to discard|se débarrasser de, jeter|C1|I'll discard my old jacket.|Je vais me débarrasser de ma vieille veste.
+to exert|exercer|C1|Several politicians exerted strong pressure on the committee.|Plusieurs politiciens exercèrent une forte pression sur le comité.
+to expire|expirer|C1|My passport will expire in October.|Mon passeport expirera en octobre.
+to flatter|flatter|C1|You don't need to flatter your boss.|Tu n'as pas besoin de flatter ton patron.
+to harass|harceler|C1|Stop harassing me.|Arrête de me harceler.
+to hibernate|hiberner|C1|Bears hibernate during the winter.|Les ours hibernent durant l'hiver.
+to honk|klaxonner|C1|Don't honk the horn.|Ne klaxonne pas.
+to isolate|isoler|C1|We have isolated one patient from the rest.|Nous avons isolé un patient des autres.
+to misplace|égarer|C1|I seem to have misplaced my keys.|Je semble avoir égaré mes clés.
+to oblige|obliger|C1|I was obliged to go out yesterday.|J'ai été obligé de sortir, hier.
+to preach|prêcher|C1|You're preaching to the choir.|Tu prêches des convaincus.
+to provoke|provoquer|C1|This provoked a flurry of criticism.|Cela a provoqué un déluge de critiques.
+to reassure|rassurer|C1|The doctor's remarks reassured the patient.|Les remarques du docteur rassurent le patient.
+to resent|en vouloir à, mal vivre|C1|He resents his brother's success.|Il vit mal le succès de son frère.
+to squander|dilapider|C1||
+to suffice|suffire|C1|That will suffice for now.|Cela suffira pour l'instant.
+to swap|échanger|C1|Do you want to swap places?|Tu veux qu'on échange nos places ?
+to collide|entrer en collision|C2|His car collided with a train.|Sa voiture entra en collision avec un train.
+to condone|cautionner|C2|How can they condone this?|Comment peuvent-ils cautionner ça ?

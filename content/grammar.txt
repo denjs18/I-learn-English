@@ -1,0 +1,282 @@
+@ g01|A1|Be et have au présent
+> **be** (être) : I am, you are, he/she/it is, we/they are. **have** (avoir) : I have, he **has**.
+> Piège français : l'âge, la faim, la peur, le froid se disent avec **be**, pas avec have. *I'm thirty. I'm hungry. I'm cold.*
+> Négation : *isn't, aren't, don't have, doesn't have*.
+q I ___ thirty-two years old.|am|have|is|has
+q She ___ a new car.|has|have|is|are
+q Are you ___ ? There's pizza.|hungry|hunger|have hunger|angry
+q They ___ at home today.|aren't|don't|isn't|haven't
+o Il a peur des chiens.|He is afraid of dogs
+f J'ai raison.|I'm right;I am right
+@ g02|A1|Présent simple ou présent en -ing ?
+> **Présent simple** : habitudes, vérités, goûts. *I work in Toulouse. She likes tea.* N'oublie pas le **-s** à he/she/it.
+> **Présent en be + -ing** : en ce moment, ou en cours ces temps-ci. *I'm working from home today.*
+> Verbes d'état (know, want, need, like, believe) : presque jamais en -ing. *I want*, jamais *I'm wanting*.
+q Listen! Someone ___ at the door.|is knocking|knocks|knock|knocking
+q He ___ to work by bike every day.|goes|go|is going|going
+q I ___ what you mean.|understand|am understanding|understands|understanding
+q What ___ right now?|are you doing|do you do|you do|are you do
+o Elle ne mange pas de viande.|She doesn't eat meat
+f Je cherche mes clés (en ce moment).|I'm looking for my keys;I am looking for my keys
+@ g03|A1|Poser une question
+> Ordre : (mot interrogatif) + **auxiliaire** + sujet + verbe. *Where do you live? Did she call?*
+> Avec be ou un modal, on inverse simplement : *Are you ready? Can you help?*
+> Quand who/what est le sujet, pas d'auxiliaire : *Who called? What happened?*
+q Where ___ ?|do you work|you work|work you|does you work
+q ___ she speak German?|Does|Do|Is|Has
+q Who ___ the window?|broke|did break|did broke|breaking
+q How long ___ to get there?|does it take|it takes|takes it|do it take
+o À quelle heure commence la réunion ?|What time does the meeting start
+f Pourquoi es-tu en retard ?|Why are you late
+@ g04|A1|A, an, the… ou rien
+> **a / an** : un parmi d'autres, et toujours devant un métier. *She's **an** engineer.*
+> **the** : celui qu'on connaît tous les deux.
+> **Rien** quand on parle en général : *I love cheese* (le fromage), *Life is short* (la vie). C'est l'erreur française la plus fréquente.
+q My brother is ___ nurse.|a|the|(rien)|an
+q ___ dogs are loyal.|(rien)|The|A|An
+q Could you close ___ door, please?|the|a|(rien)|an
+q It took ___ hour.|an|a|(rien)|the
+o J'adore la musique.|I love music
+f Mon père est médecin.|My father is a doctor;My dad is a doctor
+@ g05|A1|There is, there are, et les quantités
+> *Il y a* = **there is** (singulier) / **there are** (pluriel).
+> **some** en affirmatif, **any** en question ou négation. **much** + indénombrable, **many** + pluriel, **a lot of** partout.
+> Toujours singuliers en anglais : information, advice, furniture, luggage, news, work.
+q There ___ a lot of people here.|are|is|has|have
+q How ___ money do you need?|much|many|lot|few
+q I need some ___.|information|informations|an information|informs
+q We don't have ___ milk.|any|some|no|a
+o Y a-t-il une pharmacie près d'ici ?|Is there a pharmacy near here
+f Il n'y a pas de problème.|There is no problem;There's no problem;There isn't a problem;There isn't any problem
+@ g06|A2|Le passé simple (preterit)
+> Action **terminée**, moment **passé** : *I saw him yesterday. We moved in 2020.*
+> Réguliers en -ed, irréguliers à connaître (go → went, buy → bought). Question et négation avec **did** + verbe de base : *Did you see? I didn't go.*
+> Notre passé composé se traduit le plus souvent par ce temps-là.
+q We ___ a great film last night.|saw|have seen|see|seen
+q She ___ to work yesterday.|didn't go|didn't went|hasn't go|doesn't went
+q When ___ you arrive?|did|have|do|were
+q I ___ my phone on the train.|left|leaved|have leave|leaving
+o Il a acheté une maison en 2019.|He bought a house in 2019
+f Qu'as-tu fait hier ?|What did you do yesterday
+@ g07|A2|Past continuous : le décor
+> **was/were + -ing** : une action en cours dans le passé, souvent interrompue. *I **was cooking** when she **called**.*
+> Deux actions en parallèle : *While he was reading, I was working.*
+> C'est notre imparfait « j'étais en train de ». Pour une habitude passée, on dit plutôt **used to**.
+q I ___ a shower when the phone rang.|was having|had|have|am having
+q What ___ at ten last night?|were you doing|did you do|you were doing|are you doing
+q They were driving home when it ___ to snow.|started|was starting|starts|start
+q When I was young, I ___ in Paris.|used to live|was living use|use to living|used living
+o Je dormais quand tu as appelé.|I was sleeping when you called
+f Il pleuvait.|It was raining
+@ g08|A2|Le futur : will, going to, -ing
+> **will** : décision immédiate, promesse, prédiction. *I'll help you.*
+> **be going to** : intention déjà décidée, ou signe visible. *It's going to rain.*
+> **be + -ing** : rendez-vous fixé. *I'm seeing the dentist tomorrow.*
+> Après when, if, as soon as : **présent**, jamais will. *I'll call you when I arrive.*
+q The phone's ringing. I ___ it.|'ll get|'m getting|get|'m going to getting
+q Look at those clouds! It ___.|'s going to rain|will rains|rains|is rain
+q I'll text you when I ___ home.|get|will get|got|am going to get
+q We ___ my parents this Saturday, it's all planned.|'re visiting|visit will|visits|will to visit
+o Qu'est-ce que tu vas faire demain ?|What are you going to do tomorrow
+f Je t'aiderai.|I'll help you;I will help you
+@ g09|A2|Comparer
+> Court : **-er than / the -est** (*cheaper, the cheapest*). Long : **more … than / the most …** (*more expensive*).
+> Irréguliers : good → better → the best ; bad → worse → the worst ; far → further.
+> Égalité : **as … as**. *She's as tall as me.* Et *de plus en plus* : *better and better*.
+q This hotel is ___ than the other one.|cheaper|more cheap|cheapest|the cheaper
+q It's the ___ film I've ever seen.|worst|worse|baddest|most bad
+q English isn't as difficult ___ Chinese.|as|than|that|like
+q My English is getting ___.|better and better|more and more good|gooder|best and best
+o Il est plus grand que son père.|He is taller than his father
+f C'est la meilleure solution.|It's the best solution;It is the best solution
+@ g10|A2|Can, could, must, have to, should
+> **can / could** : capacité, permission, demande polie. **should** : conseil. **must** : obligation ressentie. **have to** : obligation imposée.
+> Attention : **mustn't** = interdiction ; **don't have to** = pas obligé.
+> Après un modal, verbe nu : *She can swim*, jamais *can to swim*.
+q You ___ see a doctor, that looks bad.|should|have|ought|shall to
+q It's free, you ___ pay.|don't have to|mustn't|haven't to|shouldn't to
+q You ___ touch that! It's dangerous.|mustn't|don't have to|haven't to|needn't
+q ___ you speak more slowly, please?|Could|Should|Must|May
+o Je dois travailler ce samedi.|I have to work this Saturday
+f Tu devrais te reposer.|You should rest;You should get some rest;You should take a rest
+@ g11|A2|Les prépositions de temps et de lieu
+> Temps : **at** (heure, at night), **on** (jour, date), **in** (mois, année, matin). *At 6, on Monday, in June.*
+> Lieu : **at** (point), **on** (surface), **in** (intérieur). *At the station, on the table, in the box.*
+> Mouvement : **to**. *I'm going **to** London*, mais *I arrived **in** London / **at** the airport*. Et *go home*, sans to.
+q The meeting is ___ Tuesday.|on|in|at|the
+q I was born ___ 1992.|in|on|at|the
+q She's going ___ Berlin next week.|to|at|in|on
+q Let's meet ___ the station.|at|on|to|by
+o Je rentre à la maison à six heures.|I go home at six
+f On se voit lundi matin.|See you on Monday morning;See you Monday morning;We'll meet on Monday morning
+@ g12|B1|Present perfect ou past simple ?
+> **have + participe** : lien avec le présent. Expérience (*I've been to Rome*), résultat (*I've lost my keys*), pas encore fini (*this week*).
+> **Past simple** dès qu'un moment passé est donné ou sous-entendu : *I went to Rome in 2018.*
+> Mots-signaux : ever, never, already, yet, just, so far → perfect ; yesterday, ago, last, in 2018 → past.
+q I ___ to Canada three times.|have been|went been|was|have being
+q We ___ him two days ago.|met|have met|meet|had meet
+q Have you finished ___ ?|yet|already yet|ago|since
+q She ___ just left.|has|did|was|is
+o Je n'ai jamais mangé d'huîtres.|I have never eaten oysters
+f J'ai perdu mon portefeuille (je ne l'ai plus).|I've lost my wallet;I have lost my wallet
+@ g13|B1|For, since, et « depuis »
+> *Je travaille ici **depuis** 5 ans* = *I **have worked / have been working** here **for** five years.* Jamais le présent simple !
+> **for** + durée (for ten minutes) ; **since** + point de départ (since Monday, since I was a kid).
+> **have been + -ing** insiste sur la durée ou l'activité : *I've been waiting for an hour!*
+q I ___ here since 2020.|have lived|live|am living|lived
+q She's been working ___ ten hours.|for|since|during|from
+q How long ___ English?|have you been learning|do you learn|are you learning|did you learned
+q We've known each other ___ school.|since|for|from|during
+o Il pleut depuis ce matin.|It has been raining since this morning
+f J'attends depuis une heure.|I've been waiting for an hour;I have been waiting for an hour;I've been waiting for one hour
+@ g14|B1|Si… : les conditionnelles
+> **Réel** : *If it **rains**, we**'ll stay** home.*
+> **Imaginaire** : *If I **had** more time, I **would travel**.* (jamais would après if)
+> **Regret passé** : *If I **had known**, I **would have come**.*
+> *If I were you* = à ta place.
+q If you ___ now, you'll catch the train.|leave|will leave|left|would leave
+q If I ___ rich, I'd buy a boat.|were|would be|am|will be
+q What ___ you do if you lost your job?|would|will|did|do
+q If she had called, I ___ her.|would have helped|would help have|had helped|will have help
+o Si j'étais toi, je refuserais.|If I were you I would refuse
+f Si j'avais su, je serais venu.|If I had known, I would have come;If I'd known, I would have come;If I'd known, I'd have come;If I had known, I'd have come
+@ g15|B1|Verbe + to ou + -ing ?
+> **-ing** après : enjoy, avoid, finish, keep, mind, suggest, can't stand, look forward **to**, et après toute préposition (*good at cooking*).
+> **to** après : want, need, decide, hope, plan, manage, afford, promise.
+> Deux sens : *stop smoking* (arrêter de fumer) ≠ *stop to smoke* (s'arrêter pour fumer).
+q I really enjoy ___ for friends.|cooking|to cook|cook|cooked
+q We decided ___ at home.|to stay|staying|stay|stayed
+q I'm looking forward to ___ you.|seeing|see|saw|seen
+q Do you mind ___ the window?|opening|to open|open|opened
+o Il a réussi à trouver un travail.|He managed to find a job
+f Arrête de parler.|Stop talking
+@ g16|B1|Vouloir que quelqu'un fasse…
+> Pas de « that » après want : *Je veux **que tu viennes*** = *I want **you to come**.*
+> Même modèle : ask, tell, expect, would like, help. *She asked **me to wait**.*
+> **make** et **let** : verbe sans to. *It makes me laugh. Let me go.*
+q I want ___ happy.|you to be|that you are|you be|that you be
+q She told me ___ worry.|not to|to don't|don't|not
+q This film made me ___.|cry|to cry|crying|cried
+q Let him ___.|speak|to speak|speaking|speaks
+o Tu veux que je t'aide ?|Do you want me to help you
+f Je veux que tu saches la vérité.|I want you to know the truth
+@ g17|B1|Le passif
+> **be + participe passé**, quand l'action compte plus que l'auteur : *The bridge **was built** in 1900.*
+> C'est souvent la bonne traduction de « on » : *On m'a dit que* = *I **was told** that*. *On parle anglais ici* = *English **is spoken** here.*
+> Tous les temps marchent : *is being repaired, has been cancelled, will be sent.*
+q The windows ___ every month.|are cleaned|clean|are cleaning|is cleaned
+q My bike ___ yesterday.|was stolen|stole|has stolen|was stole
+q The meeting has ___ cancelled.|been|be|being|was
+q I ___ that the office was closed.|was told|told|am telling|have tell
+o Ce livre a été écrit par sa mère.|This book was written by her mother
+f On m'a invité.|I was invited;I've been invited;I have been invited
+@ g18|B1|Who, which, that, whose
+> **who** pour les gens, **which** pour les choses, **that** pour les deux.
+> On peut l'enlever quand il est complément : *the film (that) I saw*.
+> **whose** = dont (possession) : *a man **whose** car was stolen*. **What** = ce que : *I know **what** you did.*
+q The woman ___ lives next door is a pilot.|who|which|whose|what
+q That's the restaurant ___ I told you about.|(rien)|who|whose|what
+q I don't understand ___ you're saying.|what|that|which|who
+q He's the guy ___ sister works with me.|whose|who|that|which
+o C'est le livre que je lis.|It's the book that I'm reading
+f C'est exactement ce que je veux.|That's exactly what I want;It's exactly what I want;This is exactly what I want;That is exactly what I want
+@ g19|B1|So, such, too, enough
+> **so** + adjectif ; **such (a)** + (adjectif) + nom. *It's so cold! It's such a nice day!*
+> **too** = trop ; **enough** se place **après** l'adjectif, **avant** le nom. *warm enough, enough time*.
+> **too much** + indénombrable, **too many** + pluriel.
+q It was ___ a good film!|such|so|too|very
+q He isn't old ___ to drive.|enough|too|so|such
+q There are too ___ cars in this city.|many|much|lot|enough
+q I'm ___ tired that I can't think.|so|such|too|very
+o Il y a trop de bruit ici.|There is too much noise here
+f Ce n'est pas assez grand.|It's not big enough;It isn't big enough;It is not big enough
+@ g20|B1|Demander et refuser poliment
+> L'anglais adoucit beaucoup plus que le français. Direct = brusque.
+> *Could you…? · Would you mind + -ing? · I was wondering if you could… · I'd like…*
+> Refuser : *I'm afraid I can't. · I'd love to, but… · That's not quite what I had in mind.*
+q Would you mind ___ a moment?|waiting|to wait|wait|waited
+q I was wondering if you ___ help me.|could|can to|will|are
+q ___ like a coffee, please.|I'd|I|I'll|I'm
+q I'm ___ we're fully booked.|afraid|fear|scared|sad
+o Pourriez-vous me rappeler demain ?|Could you call me back tomorrow
+f Je crains de ne pas pouvoir venir.|I'm afraid I can't come;I'm afraid I can't make it;I am afraid I can't come;I'm afraid I cannot come
+@ g21|B2|Past perfect : le passé du passé
+> **had + participe** : ce qui était déjà fait avant un autre moment passé. *When I arrived, they **had left**.*
+> C'est notre plus-que-parfait. Avec la durée : **had been + -ing**.
+> Inutile si l'ordre est évident (after, before).
+q The film ___ when we got there.|had already started|has already started|already starts|was already start
+q I realised I ___ my keys.|had forgotten|have forgotten|forget|was forgotten
+q She was tired because she ___ all day.|had been working|has been working|is working|works
+q He said he ___ her before.|had met|has meet|meets|had meet
+o Je n'avais jamais vu la mer.|I had never seen the sea
+f Le train était déjà parti.|The train had already left;The train had already gone
+@ g22|B2|Déduire : must have, might have, can't have
+> **must be** : c'est sûrement ; **might / could be** : c'est peut-être ; **can't be** : ce n'est pas possible.
+> Au passé : modal + **have + participe**. *He must have forgotten* (il a dû oublier). *She might have missed the bus.*
+> Reproche ou regret : **should have**. *You should have told me!*
+q He's not answering. He ___ be asleep.|must|can|has|shall
+q You ___ told me earlier!|should have|must have to|should|would
+q It ___ be Paul, he's in Japan.|can't|mustn't|doesn't|shouldn't have
+q I ___ left my bag on the bus. I'm not sure.|might have|must|can|should
+o Elle a dû oublier.|She must have forgotten
+f J'aurais dû t'écouter.|I should have listened to you
+@ g23|B2|Rapporter des paroles
+> Quand le verbe est au passé, on recule d'un temps : *"I'm tired" → He said he **was** tired.*
+> will → would, can → could, have done → had done.
+> Question indirecte : **pas d'inversion**. *She asked me where I **lived**.* Oui/non → **if / whether**.
+q He said he ___ late.|would be|will be|is|be
+q She asked me what ___.|I wanted|did I want|I want did|do I want
+q They wanted to know ___ I was ready.|if|that|what|do
+q He ___ me that he was leaving.|told|said|asked|spoke
+o Elle m'a demandé où j'habitais.|She asked me where I lived
+f Il a dit qu'il était occupé.|He said he was busy;He said that he was busy
+@ g24|B2|Have something done, get something done
+> Quand quelqu'un d'autre le fait pour toi : **have / get + objet + participe**. *I **had my car repaired**.* (j'ai fait réparer ma voiture)
+> Faire faire à quelqu'un : *I'll **have him call** you* · *I'll **get him to call** you*.
+> **get** + participe : *get married, get lost, get fired*.
+q I need to have my hair ___.|cut|cutted|to cut|cutting
+q We ___ the house painted last year.|had|did|made|have been
+q I'll get him ___ you back.|to call|call|calling|called
+q They got ___ in the old town.|lost|lose|losing|to lose
+o J'ai fait réparer mon téléphone.|I had my phone repaired
+f Je dois faire vérifier mes yeux.|I need to have my eyes checked;I have to have my eyes checked;I need to get my eyes checked;I must have my eyes checked;I have to get my eyes checked
+@ g25|B2|Wish, if only, I'd rather
+> Souhait sur le présent : **wish + past**. *I wish I **spoke** better English.*
+> Regret sur le passé : **wish + past perfect**. *I wish I **had studied** more.*
+> Agacement : **wish + would**. *I wish he would stop.* · Préférence : *I'd rather stay*, *I'd rather you stayed*.
+q I wish I ___ taller.|were|am|will be|would
+q I wish I ___ that yesterday.|hadn't said|didn't said|don't say|haven't said
+q I'd rather ___ at home tonight.|stay|to stay|staying|stayed to
+q If only we ___ more time!|had|have|would|will have
+o J'aimerais que tu sois là.|I wish you were here
+f J'aurais aimé savoir.|I wish I had known;I wish I'd known
+@ g26|B2|Nuancer et structurer son propos
+> Opposer : *although + phrase, despite + nom / -ing, however + virgule, whereas*.
+> Cause et effet : *due to, as a result, therefore*. But : *in order to, so that*.
+> Nuancer : *It tends to… · It's likely to… · to some extent · as far as I know*.
+q ___ the rain, we had a great time.|Despite|Although|However|Whereas
+q ___ it was late, nobody was tired.|Although|Despite|Due to|However
+q The flight was cancelled ___ fog.|due to|because|as a result|therefore
+q Prices ___ to rise in summer.|tend|are tend|likely|tending
+o Bien qu'il soit riche, il n'est pas heureux.|Although he is rich he isn't happy
+f Pour autant que je sache, il est d'accord.|As far as I know, he agrees;As far as I know, he's okay with it;As far as I know, he is in agreement
+@ g27|C1|L'inversion pour insister
+> Après un début négatif ou restrictif, on inverse comme dans une question : *Never **have I seen** such a mess. Not only **did he** lie, but… Hardly **had we** arrived when…*
+> Style soutenu, discours, écrit.
+> Même logique : **Had I known**, I would have come (= if I had known).
+q Never ___ such a beautiful place.|have I seen|I have seen|I saw|did I saw
+q Not only ___ late, but he also forgot the documents.|was he|he was|he is|did he
+q ___ I known, I would have stayed.|Had|Have|If|Did
+q Only then ___ realise my mistake.|did I|I did|I|have I
+o Rarement ai-je été aussi surpris.|Rarely have I been so surprised
+f Si j'avais su (sans « if »).|Had I known
+@ g28|C1|Mettre en relief : what, it's… that, do
+> **What I need** is a holiday. · **It was Paul who** told me. · **All I want** is some peace.
+> **do / does / did** d'insistance : *I **do** like it! She **did** warn you.*
+> À l'oral, c'est ce qui donne du relief et sonne naturel.
+q ___ I need is a good night's sleep.|What|That|Which|It
+q It was my sister ___ called you.|who|what|whose|she
+q I ___ understand your point, but I disagree.|do|am|did to|make
+q ___ I'm saying is that we need time.|All|It|That|Which
+o Ce que j'aime ici, c'est le calme.|What I like here is the quiet
+f Je l'ai prévenu, pourtant ! (avec did)|I did warn him;But I did warn him

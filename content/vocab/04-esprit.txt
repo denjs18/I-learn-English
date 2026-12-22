@@ -1,0 +1,169 @@
+# emotions|Émotions et sentiments|esprit
+happy|heureux|A1|I'm so happy for you!|Je suis tellement heureux pour toi !
+sad|triste|A1|Why do you look so sad?|Pourquoi as-tu l'air si triste ?
+angry|en colère|A1|He's angry with me.|Il est en colère contre moi.
+upset|contrarié, bouleversé|B1|She was upset about the news.|Elle était bouleversée par la nouvelle.
+annoyed|agacé|B1|I'm a bit annoyed with him.|Je suis un peu agacé par lui.
+furious|furieux|B1|My boss was furious.|Mon chef était furieux.
+excited|enthousiaste, impatient|A2|The kids are excited about the trip.|Les enfants sont tout excités à l'idée du voyage.
+scared|effrayé|A2|I'm scared of spiders.|J'ai peur des araignées.
+afraid|qui a peur|A2|Don't be afraid to make mistakes.|N'aie pas peur de faire des erreurs.
+worried|inquiet|A2|I'm worried about my exam.|Je suis inquiet pour mon examen.
+anxious|anxieux|B1|Flying makes me anxious.|Prendre l'avion me rend anxieux.
+nervous|nerveux, stressé|A2|I'm nervous about the interview.|Je suis stressé par l'entretien.
+surprised|surpris|A2|I was surprised by his answer.|J'ai été surpris par sa réponse.
+shocked|choqué|B1|Everyone was shocked by the accident.|Tout le monde a été choqué par l'accident.
+disappointed|déçu|B1|I'm disappointed with the result.|Je suis déçu du résultat.
+proud|fier|A2|I'm proud of you.|Je suis fier de toi.
+ashamed|honteux|B1|He was ashamed of his behaviour.|Il avait honte de son comportement.
+embarrassed|gêné, embarrassé|B1|I was so embarrassed I went red.|J'étais tellement gêné que j'ai rougi.
+jealous|jaloux|B1|She's jealous of her sister.|Elle est jalouse de sa sœur.
+guilty|coupable|B1|I feel guilty about leaving early.|Je culpabilise de partir tôt.
+lonely|seul (sentiment)|B1|He felt lonely in the big city.|Il se sentait seul dans la grande ville.
+bored|qui s'ennuie|A2|I'm bored, let's go out.|Je m'ennuie, sortons.
+confused|perdu, embrouillé|B1|I'm confused, can you explain again?|Je suis perdu, tu peux réexpliquer ?
+relieved|soulagé|B1|I was relieved to hear your voice.|J'ai été soulagé d'entendre ta voix.
+grateful|reconnaissant|B1|I'm grateful for your help.|Je suis reconnaissant de ton aide.
+overwhelmed|dépassé, submergé|B2|I feel overwhelmed with work.|Je me sens submergé par le travail.
+frustrated|frustré|B1|Learners get frustrated when progress is slow.|Les apprenants sont frustrés quand les progrès sont lents.
+homesick|qui a le mal du pays|B2|She felt homesick during her first month abroad.|Elle a eu le mal du pays pendant son premier mois à l'étranger.
+delighted|ravi|B1|We'd be delighted to come.|Nous serions ravis de venir.
+thrilled|enchanté, aux anges|B2|She was thrilled with her present.|Elle était aux anges avec son cadeau.
+miserable|malheureux, déprimé|B2|I felt miserable all winter.|J'ai été déprimé tout l'hiver.
+fed up|qui en a marre|B1|I'm fed up with this weather.|J'en ai marre de ce temps.
+mood|humeur|B1|He's in a bad mood today.|Il est de mauvaise humeur aujourd'hui.
+feeling|sentiment|A2|I have a good feeling about this.|J'ai un bon pressentiment.
+joy|joie|B1|Her eyes were full of joy.|Ses yeux étaient pleins de joie.
+fear|peur|A2|He has a fear of heights.|Il a peur du vide.
+anger|colère|B1|She couldn't hide her anger.|Elle n'a pas pu cacher sa colère.
+to cry|pleurer|A1|The film made me cry.|Le film m'a fait pleurer.
+to laugh|rire|A1|We laughed all evening.|On a ri toute la soirée.
+to smile|sourire|A1|Smile for the camera!|Souris pour la photo !
+to miss|manquer à, regretter l'absence de|A2|I miss you.|Tu me manques.
+to care about|se soucier de|B1|He really cares about his team.|Il se soucie vraiment de son équipe.
+to calm down|se calmer|A2|Calm down and tell me what happened.|Calme-toi et raconte-moi ce qui s'est passé.
+to cheer up|remonter le moral|B1|This song always cheers me up.|Cette chanson me remonte toujours le moral.
+to cope with|faire face à, gérer|B2|How do you cope with stress?|Comment tu gères le stress ?
+to get over|se remettre de|B2|It took her a year to get over the breakup.|Elle a mis un an à se remettre de la rupture.
+# personnalite|Personnalité et caractère|esprit
+kind|gentil|A1|That's very kind of you.|C'est très gentil de ta part.
+friendly|amical, sympathique|A1|The locals are friendly.|Les gens du coin sont sympathiques.
+rude|impoli|A2|Don't be rude to the staff.|Ne sois pas impoli avec le personnel.
+polite|poli|A2|It's polite to say thank you.|C'est poli de dire merci.
+shy|timide|A2|He's shy at first.|Il est timide au début.
+funny|drôle|A1|Your brother is so funny.|Ton frère est tellement drôle.
+clever|intelligent, malin|A2|That's a clever idea.|C'est une idée maligne.
+stupid|stupide|A2|That was a stupid mistake.|C'était une erreur stupide.
+lazy|paresseux|A2|I'm too lazy to cook tonight.|J'ai la flemme de cuisiner ce soir.
+hard-working|travailleur|B1|She's hard-working and ambitious.|Elle est travailleuse et ambitieuse.
+honest|honnête|A2|To be honest, I don't like it.|Pour être honnête, je n'aime pas ça.
+reliable|fiable|B1|We need a reliable partner.|Il nous faut un partenaire fiable.
+patient|patient|A2|Be patient, it takes time.|Sois patient, ça prend du temps.
+generous|généreux|B1|He's generous with his time.|Il est généreux de son temps.
+selfish|égoïste|B1|It would be selfish to say no.|Ce serait égoïste de dire non.
+stubborn|têtu|B2|He's as stubborn as a mule.|Il est têtu comme une mule.
+confident|sûr de soi|B1|You sound more confident now.|Tu as l'air plus sûr de toi maintenant.
+arrogant|arrogant|B2|He comes across as arrogant.|Il donne l'impression d'être arrogant.
+modest|modeste|B1|Don't be so modest!|Ne sois pas si modeste !
+sensitive|sensible (faux ami)|B1|She's sensitive to criticism.|Elle est sensible à la critique.
+sensible|raisonnable (faux ami)|B1|Wear sensible shoes for the visit.|Mets des chaussures raisonnables pour la visite.
+moody|lunatique|B2|Teenagers can be moody.|Les adolescents peuvent être lunatiques.
+easy-going|facile à vivre|B1|Our manager is quite easy-going.|Notre manager est plutôt facile à vivre.
+bossy|autoritaire|B2|My older sister was very bossy.|Ma grande sœur était très autoritaire.
+brave|courageux|A2|It was brave of you to speak up.|C'était courageux de ta part de prendre la parole.
+curious|curieux|B1|Children are naturally curious.|Les enfants sont naturellement curieux.
+creative|créatif|B1|We're looking for creative solutions.|On cherche des solutions créatives.
+ambitious|ambitieux|B1|It's an ambitious project.|C'est un projet ambitieux.
+clumsy|maladroit|B2|I'm so clumsy, I drop everything.|Je suis tellement maladroit, je fais tout tomber.
+thoughtful|attentionné|B2|What a thoughtful gift!|Quel cadeau attentionné !
+down-to-earth|les pieds sur terre, simple|B2|She's famous but very down-to-earth.|Elle est célèbre mais très simple.
+open-minded|ouvert d'esprit|B2|You need to be open-minded when you travel.|Il faut être ouvert d'esprit quand on voyage.
+strict|strict|B1|Our teacher was strict but fair.|Notre prof était strict mais juste.
+fair|juste, équitable|B1|That's not fair!|Ce n'est pas juste !
+mean|méchant|A2|Don't be mean to your brother.|Ne sois pas méchant avec ton frère.
+loyal|loyal, fidèle|B1|He's a loyal friend.|C'est un ami fidèle.
+trustworthy|digne de confiance|B2|Is this website trustworthy?|Ce site est-il digne de confiance ?
+sense of humour|sens de l'humour|B1|He has a great sense of humour.|Il a un super sens de l'humour.
+behaviour|comportement|B1|This behaviour is unacceptable.|Ce comportement est inacceptable.
+to behave|se comporter|B1|The children behaved very well.|Les enfants se sont très bien comportés.
+to show off|frimer|B2|He's just showing off.|Il fait juste le malin.
+# opinions|Penser, donner son avis|esprit
+to think|penser|A1|What do you think about it?|Qu'est-ce que tu en penses ?
+to believe|croire|A2|I don't believe a word of it.|Je n'en crois pas un mot.
+opinion|avis|A2|In my opinion, it's a mistake.|À mon avis, c'est une erreur.
+point of view|point de vue|B1|I understand your point of view.|Je comprends ton point de vue.
+to agree|être d'accord|A2|I totally agree with you.|Je suis tout à fait d'accord avec toi.
+to disagree|ne pas être d'accord|A2|I'm afraid I disagree.|Je crains de ne pas être d'accord.
+as far as I'm concerned|en ce qui me concerne|B2|As far as I'm concerned, the decision is made.|En ce qui me concerne, la décision est prise.
+to consider|envisager, considérer|B1|Have you considered moving abroad?|As-tu envisagé de t'installer à l'étranger ?
+to realise|se rendre compte|B1|I didn't realise it was so late.|Je ne m'étais pas rendu compte qu'il était si tard.
+to guess|deviner|A2|Guess who I met today!|Devine qui j'ai rencontré aujourd'hui !
+to assume|supposer|B2|I assumed you knew.|Je supposais que tu étais au courant.
+to doubt|douter|B1|I doubt he'll come.|Je doute qu'il vienne.
+to expect|s'attendre à|B1|I didn't expect so many people.|Je ne m'attendais pas à autant de monde.
+to remember|se souvenir|A1|I don't remember his name.|Je ne me souviens pas de son nom.
+to remind|rappeler|B1|Remind me to call the bank.|Rappelle-moi d'appeler la banque.
+to forget|oublier|A1|I forgot my umbrella.|J'ai oublié mon parapluie.
+to understand|comprendre|A1|I don't understand the question.|Je ne comprends pas la question.
+to figure out|comprendre, trouver|B1|I can't figure out how it works.|Je n'arrive pas à comprendre comment ça marche.
+to make up your mind|se décider|B1|Make up your mind, we have to order.|Décide-toi, il faut commander.
+to change your mind|changer d'avis|B1|She changed her mind at the last minute.|Elle a changé d'avis à la dernière minute.
+decision|décision|A2|We need to make a decision today.|Il faut prendre une décision aujourd'hui.
+choice|choix|A2|You made the right choice.|Tu as fait le bon choix.
+to hesitate|hésiter|B1|Don't hesitate to contact me.|N'hésitez pas à me contacter.
+to imagine|imaginer|A2|Imagine living on an island.|Imagine vivre sur une île.
+idea|idée|A1|That's a great idea!|C'est une super idée !
+thought|pensée|B1|The thought never crossed my mind.|L'idée ne m'a jamais traversé l'esprit.
+knowledge|connaissances, savoir|B1|He has a good knowledge of the market.|Il a une bonne connaissance du marché.
+to be aware of|être conscient de|B1|Are you aware of the risks?|Es-tu conscient des risques ?
+to focus|se concentrer|B1|I can't focus with this noise.|Je n'arrive pas à me concentrer avec ce bruit.
+to overthink|trop réfléchir|B2|Don't overthink it, just start.|N'y réfléchis pas trop, lance-toi.
+reason|raison|A2|There's no reason to panic.|Il n'y a pas de raison de paniquer.
+issue|problème, sujet|B1|We have an issue with the printer.|On a un problème avec l'imprimante.
+drawback|inconvénient|B2|The main drawback is the price.|Le principal inconvénient, c'est le prix.
+advantage|avantage|A2|Speaking English is a big advantage.|Parler anglais est un gros avantage.
+to point out|faire remarquer|B2|She pointed out a mistake in the report.|Elle a fait remarquer une erreur dans le rapport.
+to weigh up the pros and cons|peser le pour et le contre|B2|Let's weigh up the pros and cons first.|Pesons d'abord le pour et le contre.
+biased|partial, biaisé|B2|I may be biased, but it's the best.|Je suis peut-être partial, mais c'est le meilleur.
+to jump to conclusions|tirer des conclusions hâtives|B2|Let's not jump to conclusions.|Ne tirons pas de conclusions hâtives.
+food for thought|matière à réflexion|C1|Her talk gave us food for thought.|Son exposé nous a donné matière à réflexion.
+common sense|bon sens|B2|Just use your common sense.|Fais simplement preuve de bon sens.
+# parler|Parler et communiquer|esprit
+to say|dire|A1|What did you say?|Qu'est-ce que tu as dit ?
+to tell|raconter, dire à|A1|Tell me the truth.|Dis-moi la vérité.
+to speak|parler|A1|Could you speak more slowly?|Pourriez-vous parler plus lentement ?
+to explain|expliquer|A2|Let me explain the problem.|Laisse-moi expliquer le problème.
+to describe|décrire|A2|Can you describe the man?|Pouvez-vous décrire l'homme ?
+to answer|répondre|A1|Nobody answered the phone.|Personne n'a répondu au téléphone.
+to ask|demander|A1|Can I ask you a question?|Je peux te poser une question ?
+to suggest|suggérer|B1|I suggest we take a break.|Je suggère qu'on fasse une pause.
+to advise|conseiller|B1|The doctor advised me to rest.|Le médecin m'a conseillé de me reposer.
+advice|conseil(s) (indénombrable)|A2|Let me give you some advice.|Laisse-moi te donner un conseil.
+to warn|avertir|B1|I warned you about him.|Je t'avais prévenu à son sujet.
+to promise|promettre|A2|I promise I won't tell anyone.|Je promets de ne le dire à personne.
+to admit|admettre|B1|He admitted he was wrong.|Il a admis qu'il avait tort.
+to deny|nier|B1|She denied everything.|Elle a tout nié.
+to complain|se plaindre|B1|He's always complaining.|Il se plaint toujours.
+to apologise|s'excuser|B1|I apologise for the delay.|Je m'excuse pour le retard.
+to convince|convaincre|B1|You've convinced me.|Tu m'as convaincu.
+to mention|mentionner|B1|Did he mention my name?|A-t-il mentionné mon nom ?
+to interrupt|interrompre|B1|Sorry to interrupt you.|Désolé de vous interrompre.
+to discuss|discuter de|A2|Let's discuss it tomorrow.|Discutons-en demain.
+to lie|mentir|A2|Don't lie to me.|Ne me mens pas.
+lie|mensonge|A2|That's a lie!|C'est un mensonge !
+truth|vérité|A2|I want the truth.|Je veux la vérité.
+joke|blague|A2|It was only a joke.|C'était juste une blague.
+to be kidding|plaisanter|B1|You must be kidding!|Tu plaisantes !
+to gossip|faire des commérages|B2|They spend their breaks gossiping.|Ils passent leurs pauses à faire des commérages.
+rumour|rumeur|B2|There's a rumour going around.|Il y a une rumeur qui circule.
+to misunderstand|mal comprendre|B1|I think you misunderstood me.|Je crois que tu m'as mal compris.
+to pronounce|prononcer|B1|How do you pronounce this word?|Comment prononces-tu ce mot ?
+to spell|épeler|A2|Could you spell your name, please?|Pourriez-vous épeler votre nom, s'il vous plaît ?
+to translate|traduire|A2|I don't translate in my head anymore.|Je ne traduis plus dans ma tête.
+fluent|qui parle couramment|B1|She's fluent in three languages.|Elle parle couramment trois langues.
+mother tongue|langue maternelle|B1|French is my mother tongue.|Le français est ma langue maternelle.
+accent|accent|A2|I love your accent.|J'adore ton accent.
+to mumble|marmonner|C1|Stop mumbling, I can't hear you.|Arrête de marmonner, je ne t'entends pas.
+speech|discours|B1|He gave a speech at the wedding.|Il a fait un discours au mariage.
+to get to the point|en venir au fait|B2|Please get to the point.|Venez-en au fait, s'il vous plaît.
+to beat around the bush|tourner autour du pot|C1|Stop beating around the bush.|Arrête de tourner autour du pot.

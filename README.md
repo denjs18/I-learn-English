@@ -1,0 +1,44 @@
+# Aisance
+
+Application pour apprendre l'anglais quand on est francophone, du tout début jusqu'à l'aisance. Elle s'installe sur l'écran d'accueil du téléphone, fonctionne hors ligne, et ne demande ni compte ni serveur.
+
+- **4 840 mots et expressions** en 57 thèmes, avec traduction, phrase d'exemple et voix
+- **28 leçons de grammaire**, 18 dialogues, 10 textes à écouter, 12 leçons de prononciation, 15 sujets de conversation, 102 verbes irréguliers
+- **Test de niveau adaptatif**, séances composées chaque jour, bilan environ une fois par semaine qui réajuste le niveau et le rythme
+- **Claude en coach** : l'app prépare un bilan de conversation ; la réponse de Claude contient un code qui règle l'app et ajoute les mots qui ont manqué
+
+Les choix pédagogiques et leurs sources sont dans [docs/METHODE.md](docs/METHODE.md).
+
+## L'installer sur un téléphone
+
+Il faut que le dossier `app/` soit en ligne. Avec GitHub Pages : *Settings → Pages → Source : GitHub Actions*, puis relancer l'action « Mise en ligne ». Ensuite, ouvrir l'adresse obtenue :
+
+- **iPhone** : dans Safari, bouton Partager, puis « Sur l'écran d'accueil »
+- **Android** : dans Chrome, menu ⋮, puis « Ajouter à l'écran d'accueil »
+
+La progression reste dans le téléphone. *Progrès → Réglages* permet de la copier, de la restaurer, d'ajouter une personne et de télécharger toutes les voix.
+
+## Travailler dessus
+
+Aucune dépendance pour l'app : du JavaScript lu directement par le navigateur.
+
+```sh
+npm run build     # vérifie content/ et fabrique app/data/content.json
+npm test          # tests du moteur
+npm start         # sert app/ en local
+```
+
+| Dossier | Rôle |
+|---|---|
+| `content/` | Tout le contenu, en fichiers texte faciles à modifier |
+| `app/js/engine.js` | Mémoire, niveau, composition des séances, bilans (sans affichage, testé) |
+| `app/js/exercises.js`, `flows.js`, `screens.js` | Exercices, enchaînements, écrans |
+| `tools/` | Fabrication du contenu et des voix |
+
+**Ajouter un mot** : une ligne `anglais|français|niveau|exemple|traduction` dans `content/vocab/`, puis `npm run build`.
+
+**Changer les voix** : chaque texte est un MP3 dans un dossier de travail, nommé selon `tools/voicelib.py` (voix + texte). `tools/voices.py` fabrique ceux qui manquent avec Kokoro ; on peut y déposer des MP3 venant d'un autre outil sous les mêmes noms. `tools/pack.py` assemble ensuite les paquets de `app/audio/`. Un texte sans fichier est lu par la voix du téléphone.
+
+## Licences des ressources
+
+Voir [docs/ATTRIBUTIONS.md](docs/ATTRIBUTIONS.md).

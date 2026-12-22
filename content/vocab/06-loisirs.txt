@@ -1,0 +1,153 @@
+# sport|Sport et forme|loisirs
+to play football|jouer au football|A1|We play football on Tuesdays.|On joue au foot le mardi.
+to go running|aller courir|A2|I go running before work.|Je vais courir avant le travail.
+to work out|faire du sport, s'entraîner|B1|I work out three times a week.|Je m'entraîne trois fois par semaine.
+gym|salle de sport|A2|The gym is open all night.|La salle de sport est ouverte toute la nuit.
+to train|s'entraîner|B1|She's training for a marathon.|Elle s'entraîne pour un marathon.
+team|équipe|A1|Our team lost again.|Notre équipe a encore perdu.
+player|joueur|A1|He's the best player on the team.|C'est le meilleur joueur de l'équipe.
+referee|arbitre|B1|The referee made a bad decision.|L'arbitre a pris une mauvaise décision.
+match|match|A1|Did you watch the match?|Tu as regardé le match ?
+score|score|A2|What's the score?|Quel est le score ?
+to win|gagner|A1|We won three nil.|On a gagné trois à zéro.
+to lose|perdre|A1|They lost in the final.|Ils ont perdu en finale.
+to beat|battre|B1|She beat me at tennis.|Elle m'a battu au tennis.
+draw|match nul|B1|The match ended in a draw.|Le match s'est terminé par un nul.
+to tie the score|égaliser|B2|They tied the score in the last minute.|Ils ont égalisé à la dernière minute.
+goal|but|A2|He scored a brilliant goal.|Il a marqué un but magnifique.
+to score|marquer|B1|Who scored?|Qui a marqué ?
+race|course|A2|He finished the race in second place.|Il a fini la course à la deuxième place.
+swimming pool|piscine|A1|The hotel has a swimming pool.|L'hôtel a une piscine.
+to swim|nager|A1|I learned to swim at six.|J'ai appris à nager à six ans.
+to dive|plonger|B1|He dived into the lake.|Il a plongé dans le lac.
+to ski|skier|A2|We ski every winter.|On skie tous les hivers.
+hiking|randonnée|B1|We went hiking in the Pyrenees.|On a fait de la randonnée dans les Pyrénées.
+climbing|escalade|A2|Climbing is great for your back.|L'escalade est excellente pour le dos.
+cycling|cyclisme|A2|Cycling is very popular here.|Le cyclisme est très populaire ici.
+to ride a bike|faire du vélo|A1|She's learning to ride a bike.|Elle apprend à faire du vélo.
+surfing|surf|A2|He goes surfing in Biarritz.|Il fait du surf à Biarritz.
+sailing|voile|B1|Sailing depends on the wind.|La voile dépend du vent.
+martial arts|arts martiaux|B1|He teaches martial arts.|Il enseigne les arts martiaux.
+to lift weights|soulever des poids|B1|She lifts weights at the gym.|Elle soulève des poids à la salle.
+warm-up|échauffement|B1|Never skip the warm-up.|Ne saute jamais l'échauffement.
+sit-up|abdominal (exercice)|B2|I do fifty sit-ups a day.|Je fais cinquante abdos par jour.
+push-up|pompe|B1|Can you do twenty push-ups?|Tu peux faire vingt pompes ?
+to be in shape|être en forme|B1|I'm not in shape at all.|Je ne suis pas du tout en forme.
+endurance|endurance|B2|Running builds endurance.|La course développe l'endurance.
+supporter|supporter|A2|The supporters sang all night.|Les supporters ont chanté toute la nuit.
+stadium|stade|A2|The stadium was full.|Le stade était plein.
+championship|championnat|B1|They won the championship twice.|Ils ont remporté le championnat deux fois.
+to give up|abandonner|B1|Never give up!|N'abandonne jamais !
+to cheat|tricher|B1|You're cheating!|Tu triches !
+extreme sport|sport extrême|B1|Skydiving is an extreme sport.|Le parachutisme est un sport extrême.
+injury time|temps additionnel|B2|They scored in injury time.|Ils ont marqué dans le temps additionnel.
+# culture|Musique, cinéma et spectacles|loisirs
+film|film|A1|What's your favourite film?|Quel est ton film préféré ?
+plot|intrigue|B1|The plot is hard to follow.|L'intrigue est difficile à suivre.
+character|personnage|B1|The main character dies at the end.|Le personnage principal meurt à la fin.
+actor|acteur|A1|He's a brilliant actor.|C'est un acteur génial.
+director|réalisateur|B1|Who's the director of this film?|Qui est le réalisateur de ce film ?
+scene|scène|A2|I cried during the last scene.|J'ai pleuré pendant la dernière scène.
+subtitles|sous-titres|B1|I watch series with English subtitles.|Je regarde les séries avec des sous-titres anglais.
+dubbed|doublé|B2|I can't stand dubbed films.|Je ne supporte pas les films doublés.
+series|série|A2|This series has five seasons.|Cette série a cinq saisons.
+episode|épisode|A2|Just one more episode!|Encore un épisode !
+to binge-watch|regarder d'une traite (série)|B2|We binge-watched the whole season.|On a regardé toute la saison d'une traite.
+spoiler|révélation de l'intrigue|B1|No spoilers, please!|Ne raconte pas la suite, s'il te plaît !
+ending|fin (d'une histoire)|B1|I didn't like the ending.|Je n'ai pas aimé la fin.
+trailer|bande-annonce|B1|The trailer looks amazing.|La bande-annonce a l'air géniale.
+comedy|comédie|A2|I feel like watching a comedy.|J'ai envie de regarder une comédie.
+thriller|thriller|A2|It's a very dark thriller.|C'est un thriller très sombre.
+horror film|film d'horreur|A2|I hate horror films.|Je déteste les films d'horreur.
+review|critique, avis|B1|The reviews are excellent.|Les critiques sont excellentes.
+song|chanson|A1|I can't get this song out of my head.|Je n'arrive pas à me sortir cette chanson de la tête.
+lyrics|paroles|B1|I don't understand the lyrics.|Je ne comprends pas les paroles.
+band|groupe de musique|A2|He plays in a rock band.|Il joue dans un groupe de rock.
+concert|concert|A1|The concert starts at eight.|Le concert commence à huit heures.
+stage|scène (plateau)|B1|The singer walked onto the stage.|Le chanteur est monté sur scène.
+audience|public|B1|The audience loved it.|Le public a adoré.
+to play the guitar|jouer de la guitare|A1|He taught himself to play the guitar.|Il a appris la guitare tout seul.
+drums|batterie|A2|Our neighbour plays the drums.|Notre voisin joue de la batterie.
+violin|violon|A2|She has played the violin for years.|Elle joue du violon depuis des années.
+to sing|chanter|A1|I only sing in the shower.|Je ne chante que sous la douche.
+to dance|danser|A1|I can't dance at all.|Je ne sais pas du tout danser.
+catchy|entraînant, qui reste en tête|B2|It's a really catchy tune.|C'est un air très entraînant.
+to be out of tune|être faux (musique)|B2|The piano is out of tune.|Le piano est désaccordé.
+play|pièce de théâtre|B1|We saw a play by Shakespeare.|On a vu une pièce de Shakespeare.
+painting|tableau|A2|This painting is worth millions.|Ce tableau vaut des millions.
+exhibition|exposition|B1|There's a photo exhibition downtown.|Il y a une exposition photo en ville.
+masterpiece|chef-d'œuvre|B2|It's considered a masterpiece.|C'est considéré comme un chef-d'œuvre.
+famous|célèbre|A1|She became famous overnight.|Elle est devenue célèbre du jour au lendemain.
+entertaining|divertissant|B1|It's not deep, but it's entertaining.|Ce n'est pas profond, mais c'est divertissant.
+overrated|surcoté|B2|I think that film is overrated.|Je trouve ce film surcoté.
+# hobbies|Loisirs, lecture et jeux|loisirs
+hobby|passe-temps|A1|What are your hobbies?|Quels sont tes passe-temps ?
+free time|temps libre|A1|What do you do in your free time?|Que fais-tu pendant ton temps libre ?
+book|livre|A1|I read a book a month.|Je lis un livre par mois.
+novel|roman|A2|She's writing her first novel.|Elle écrit son premier roman.
+short story|nouvelle (récit)|B1|I prefer short stories to novels.|Je préfère les nouvelles aux romans.
+chapter|chapitre|A2|I'm on the last chapter.|J'en suis au dernier chapitre.
+author|auteur|A2|He's my favourite author.|C'est mon auteur préféré.
+page-turner|livre qu'on ne lâche pas|C1|This thriller is a real page-turner.|Ce thriller, impossible de le lâcher.
+magazine|magazine|A1|I read an old magazine in the waiting room.|J'ai lu un vieux magazine dans la salle d'attente.
+drawing|dessin|A2|Her drawings are incredible.|Ses dessins sont incroyables.
+photography|photographie|A2|Photography is more than a hobby for him.|La photographie est plus qu'un passe-temps pour lui.
+gardening|jardinage|A2|Gardening helps me relax.|Le jardinage m'aide à me détendre.
+fishing|pêche|A2|He goes fishing with his grandfather.|Il va à la pêche avec son grand-père.
+sewing|couture|B1|I've started sewing my own clothes.|J'ai commencé à coudre mes vêtements.
+knitting|tricot|B1|Knitting is fashionable again.|Le tricot est redevenu à la mode.
+DIY|bricolage|B1|He spends his weekends doing DIY.|Il passe ses week-ends à bricoler.
+to collect|collectionner|A2|She collects old postcards.|Elle collectionne les vieilles cartes postales.
+board game|jeu de société|B1|We play board games on rainy days.|On joue à des jeux de société les jours de pluie.
+to play cards|jouer aux cartes|A1|They play cards every Friday.|Ils jouent aux cartes tous les vendredis.
+dice|dé(s)|B1|Roll the dice.|Lance les dés.
+chess|échecs|A2|My grandfather taught me chess.|Mon grand-père m'a appris les échecs.
+puzzle|puzzle, énigme|A2|One piece of the puzzle is missing.|Il manque une pièce du puzzle.
+video game|jeu vidéo|A1|He plays video games all night.|Il joue aux jeux vidéo toute la nuit.
+It's your turn|C'est ton tour|A2|Hurry up, it's your turn.|Dépêche-toi, c'est ton tour.
+rule|règle|A2|Can you explain the rules?|Tu peux expliquer les règles ?
+to have fun|s'amuser|A1|Did you have fun?|Tu t'es bien amusé ?
+to enjoy|apprécier, prendre plaisir à|A1|I enjoy cooking for friends.|J'aime cuisiner pour des amis.
+to be keen on|être passionné par|B1|He's keen on astronomy.|Il est passionné d'astronomie.
+to take up|se mettre à (une activité)|B2|I took up yoga last year.|Je me suis mis au yoga l'année dernière.
+to be good at|être bon en|A2|She's good at drawing.|Elle est douée en dessin.
+to try out|essayer, tester|B1|I want to try out that new café.|Je veux tester ce nouveau café.
+to learn|apprendre|A1|I'm learning to play the piano.|J'apprends à jouer du piano.
+workshop|atelier|B1|I signed up for a pottery workshop.|Je me suis inscrit à un atelier de poterie.
+to sign up for|s'inscrire à|B1|I signed up for a cooking class.|Je me suis inscrit à un cours de cuisine.
+to unwind|décompresser|B2|I read to unwind after work.|Je lis pour décompresser après le travail.
+time-consuming|chronophage|B2|It's a fun but time-consuming hobby.|C'est un loisir amusant mais chronophage.
+couch potato|personne avachie devant la télé|B2|I turned into a couch potato last winter.|Je suis devenu une vraie larve de canapé l'hiver dernier.
+# fetes|Fêtes et sorties|loisirs
+party|fête|A1|Are you coming to the party?|Tu viens à la fête ?
+birthday|anniversaire|A1|Happy birthday!|Joyeux anniversaire !
+to celebrate|fêter|A2|We're celebrating her promotion.|On fête sa promotion.
+to invite|inviter|A1|They invited fifty people.|Ils ont invité cinquante personnes.
+guest|invité|A2|The guests arrive at seven.|Les invités arrivent à sept heures.
+host|hôte|B1|Thank the host before you leave.|Remercie l'hôte avant de partir.
+gift|cadeau|A2|It's a gift for my mother.|C'est un cadeau pour ma mère.
+to give|donner, offrir|A1|She gave me a watch.|Elle m'a offert une montre.
+to wrap|emballer|B1|Could you wrap it, please?|Vous pourriez l'emballer, s'il vous plaît ?
+candle|bougie|A2|Blow out the candles!|Souffle les bougies !
+Christmas|Noël|A1|What are you doing for Christmas?|Que fais-tu pour Noël ?
+New Year's Eve|réveillon du Nouvel An|A2|We're staying home on New Year's Eve.|On reste à la maison pour le réveillon.
+Easter|Pâques|A2|The kids look for eggs at Easter.|Les enfants cherchent des œufs à Pâques.
+fireworks|feu d'artifice|B1|The fireworks start at eleven.|Le feu d'artifice commence à onze heures.
+to go out|sortir|A1|Do you want to go out tonight?|Tu veux sortir ce soir ?
+to go clubbing|aller en boîte|B1|We used to go clubbing every Saturday.|On allait en boîte tous les samedis.
+to have a drink|prendre un verre|A2|Let's have a drink after work.|Allons prendre un verre après le travail.
+drunk|ivre|B1|He was too drunk to drive.|Il était trop ivre pour conduire.
+sober|sobre|B2|I'm staying sober, I'm driving.|Je reste sobre, je conduis.
+housewarming|pendaison de crémaillère|B2|We're having a housewarming on Saturday.|On pend la crémaillère samedi.
+to throw a party|organiser une fête|B1|They're throwing a party for his thirtieth.|Ils organisent une fête pour ses trente ans.
+to dress up|se mettre sur son trente-et-un, se déguiser|B1|We dressed up for the ceremony.|On s'est mis sur notre trente-et-un pour la cérémonie.
+costume|déguisement (faux ami)|B1|What costume are you wearing for Halloween?|Tu portes quel déguisement pour Halloween ?
+to have a great time|passer un super moment|A2|We had a great time last night.|On a passé un super moment hier soir.
+to feel like|avoir envie de|B1|I don't feel like going out.|Je n'ai pas envie de sortir.
+to make plans|prévoir quelque chose|B1|Have you made plans for tonight?|Tu as prévu quelque chose ce soir ?
+to turn up|arriver, se pointer|B1|He turned up two hours late.|Il s'est pointé avec deux heures de retard.
+to let someone down|laisser tomber, décevoir|B2|I don't want to let you down.|Je ne veux pas te décevoir.
+rain check|partie remise|C1|Can I take a rain check on dinner?|On peut remettre le dîner à une autre fois ?
+surprise|surprise|A2|It's a surprise, don't tell her!|C'est une surprise, ne lui dis rien !
+barbecue|barbecue|A2|We're having a barbecue on Sunday.|On fait un barbecue dimanche.
+congratulations|félicitations|A2|Congratulations on your new job!|Félicitations pour ton nouveau travail !

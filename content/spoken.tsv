@@ -1,0 +1,533 @@
+bf_emma	He is afraid of dogs
+af_heart	I'm right
+bf_emma	She doesn't eat meat
+af_heart	I'm looking for my keys
+bf_emma	What time does the meeting start
+af_heart	Why are you late
+bf_emma	I love music
+af_heart	My father is a doctor
+bf_emma	Is there a pharmacy near here
+af_heart	There is no problem
+bf_emma	He bought a house in 2019
+af_heart	What did you do yesterday
+bf_emma	I was sleeping when you called
+af_heart	It was raining
+bf_emma	What are you going to do tomorrow
+af_heart	I'll help you
+bf_emma	He is taller than his father
+af_heart	It's the best solution
+bf_emma	I have to work this Saturday
+af_heart	You should rest
+bf_emma	I go home at six
+af_heart	See you on Monday morning
+bf_emma	I have never eaten oysters
+af_heart	I've lost my wallet
+bf_emma	It has been raining since this morning
+af_heart	I've been waiting for an hour
+bf_emma	If I were you I would refuse
+af_heart	If I had known, I would have come
+bf_emma	He managed to find a job
+af_heart	Stop talking
+bf_emma	Do you want me to help you
+af_heart	I want you to know the truth
+bf_emma	This book was written by her mother
+af_heart	I was invited
+bf_emma	It's the book that I'm reading
+af_heart	That's exactly what I want
+bf_emma	There is too much noise here
+af_heart	It's not big enough
+bf_emma	Could you call me back tomorrow
+af_heart	I'm afraid I can't come
+bf_emma	I had never seen the sea
+af_heart	The train had already left
+bf_emma	She must have forgotten
+af_heart	I should have listened to you
+bf_emma	She asked me where I lived
+af_heart	He said he was busy
+bf_emma	I had my phone repaired
+af_heart	I need to have my eyes checked
+bf_emma	I wish you were here
+af_heart	I wish I had known
+bf_emma	Although he is rich he isn't happy
+af_heart	As far as I know, he agrees
+bf_emma	Rarely have I been so surprised
+af_heart	Had I known
+bf_emma	What I like here is the quiet
+af_heart	I did warn him
+bm_george	Hi there! What can I get you?
+af_heart	Hi. Could I have a large coffee, please?
+bm_george	Sure. Milk and sugar?
+af_heart	Just milk, thanks. And a blueberry muffin.
+bm_george	To have here or to take away?
+af_heart	To take away, please. How much is that?
+bm_george	That's five pounds forty. Are you paying by card?
+af_heart	Yes, please. Have a nice day!
+am_michael	Hi, I don't think we've met. I'm Daniel.
+bf_emma	Nice to meet you, Daniel. I'm Claire.
+am_michael	Where are you from, Claire?
+bf_emma	I'm from France, from a small town near Lyon. What about you?
+am_michael	I'm from Chicago, but I've lived here for six years.
+bf_emma	Do you like it here?
+am_michael	I love it, except for the weather!
+bf_emma	Yes, I forgot my umbrella today!
+bm_fable	Good morning. May I see your passport, please?
+af_bella	Here you are. I'd like an aisle seat if possible.
+bm_fable	Let me check. Yes, I have one in row twelve. Any bags to check in?
+af_bella	Just this suitcase. This one is my hand luggage.
+bm_fable	I'm afraid your suitcase is two kilos overweight.
+af_bella	Oh no. Can I take a few things out?
+bm_fable	Of course, take your time. Boarding starts at ten fifteen at gate twenty-two.
+af_bella	Thank you. Is the flight on time?
+bm_fable	It's delayed by about twenty minutes.
+am_michael	Excuse me, I'm a bit lost. How do I get to the science museum?
+bf_isabella	It's not far. Go straight ahead until you reach the bridge.
+am_michael	Okay, straight ahead to the bridge.
+bf_isabella	Cross it, then take the second street on the left.
+am_michael	The second on the left. Is it within walking distance?
+bf_isabella	Yes, it's about ten minutes on foot. You can't miss it.
+am_michael	Great, thanks a lot for your help.
+bf_isabella	You're welcome. By the way, it closes at five.
+bm_george	Come in, take a seat. What seems to be the problem?
+bf_emma	I've had a sore throat and a headache since Sunday.
+bm_george	Do you have a fever?
+bf_emma	I did yesterday, but it's gone down.
+bm_george	Let me have a look. Open your mouth, please. Yes, it's quite red.
+bf_emma	Is it serious?
+bm_george	No, it's just a virus. Get some rest and drink plenty of water.
+bf_emma	Should I stay home from work?
+bm_george	For a day or two, yes. Come back if you're not better by Friday.
+af_heart	Hi, I'd like to return this jacket, please.
+am_fenrir	No problem. Is there anything wrong with it?
+af_heart	The zip is broken. I only wore it once.
+am_fenrir	Sorry about that. Do you have the receipt?
+af_heart	Yes, here it is. I bought it last week.
+am_fenrir	Would you like to exchange it or get a refund?
+af_heart	I'd rather have a refund, if that's okay.
+am_fenrir	Of course. It'll be on your card in three to five days.
+bf_emma	Good morning everyone. Can you all hear me?
+am_michael	Yes, loud and clear. Sorry I'm late, my last call ran over.
+bf_emma	No worries, we've just started. Let's go over the agenda.
+am_michael	Before we do, could I raise a quick point about the deadline?
+bf_emma	Sure, go ahead.
+am_michael	One of our suppliers is running late, so we may need an extra week.
+bf_emma	I see. What impact would that have on testing?
+am_michael	If we start with the other parts, very little.
+bf_emma	That makes sense. Could you send me an updated timeline by Thursday?
+am_michael	Will do. I'll cc the whole team.
+bm_fable	Good afternoon, customer service. How can I help you?
+bf_isabella	Hello, I'm calling about an order I placed two weeks ago.
+bm_fable	Certainly. Could you give me the order number?
+bf_isabella	Yes, it's B as in Bravo, four, seven, zero, nine.
+bm_fable	Thank you. It looks like it was shipped to the wrong address.
+bf_isabella	I see. How soon can you send it again?
+bm_fable	It should reach you by Tuesday. I do apologise for the inconvenience.
+bf_isabella	That's fine. Could you confirm that by email?
+bm_fable	Of course. Is there anything else I can do for you?
+bf_isabella	No, that's all. Thank you for your help.
+bm_george	Thanks for coming in. Tell me a little about yourself.
+af_heart	I've worked in logistics for eight years, mostly in international teams.
+bm_george	Why do you want to leave your current job?
+af_heart	I've learned a lot there, but I'm ready for a new challenge.
+bm_george	What would you say is your greatest strength?
+af_heart	I stay calm under pressure, and I'm good at finding solutions quickly.
+bm_george	Can you give me an example?
+af_heart	Last winter our warehouse was flooded. We moved everything in two days without losing a single order.
+bm_george	Impressive. Do you have any questions for me?
+af_heart	Yes. What does success look like in this role after six months?
+bf_emma	Hey, have you got a minute? I wanted to talk about the kitchen.
+am_fenrir	Uh-oh. What did I do?
+bf_emma	It's just that the dishes have been in the sink since Monday.
+am_fenrir	You're right, sorry. I've been swamped at work.
+bf_emma	I get it, but I end up doing everything.
+am_fenrir	Fair enough. How about we make a schedule?
+bf_emma	That would help. I don't mind cooking if you clean up.
+am_fenrir	Deal. I'll start right now.
+bf_isabella	So, this is the living room. It gets the sun all afternoon.
+am_michael	It's lovely. Is the furniture included?
+bf_isabella	Yes, everything you see, except the paintings.
+am_michael	How much is the rent, and are bills included?
+bf_isabella	It's nine hundred a month. Water is included, but not electricity.
+am_michael	And how much is the deposit?
+bf_isabella	One month's rent. When would you like to move in?
+am_michael	Ideally at the beginning of March. Are pets allowed?
+bf_isabella	Cats are fine, but no dogs, I'm afraid.
+bm_fable	I've just got back from a beekeeping course. It was fascinating.
+bf_emma	Beekeeping? I don't know the first thing about it. How did you get into that?
+bm_fable	My neighbour has two hives, and he let me help him last summer.
+bf_emma	Sorry, what's a hive exactly?
+bm_fable	It's the box where the bees live and make honey.
+bf_emma	Oh, I see. And have you ever been stung?
+bm_fable	Plenty of times! You get used to it.
+bf_emma	Rather you than me! What do you like most about it?
+bm_fable	The silence, I think. You have to move slowly. It's almost like meditation.
+bf_emma	That reminds me of fishing with my grandfather. Same feeling.
+bm_george	Thanks for the quote. I have to be honest, it's higher than we expected.
+af_bella	I understand. What did you have in mind?
+bm_george	Your main competitor is about ten percent cheaper.
+af_bella	That may be true, but do they include maintenance for two years?
+bm_george	Fair point. Still, we'd need you to meet us halfway.
+af_bella	If you commit to a two-year contract, I could take six percent off.
+bm_george	Six percent and free delivery, and you've got a deal.
+af_bella	Let me check with my manager, but I think we can work something out.
+bm_george	Great. Could you get back to me by the end of the week?
+bf_emma	What's the status on the test bench?
+am_michael	It's down. The pressure drops as soon as we start the pump.
+bf_emma	Have you ruled out a leak?
+am_michael	We checked every connection. It turns out the sensor is giving wrong readings.
+bf_emma	So the pressure might actually be fine?
+am_michael	Exactly. We're replacing the sensor this afternoon to make sure.
+bf_emma	And if that doesn't fix it?
+am_michael	Then we'll have to take the pump apart, which would take two more days.
+bf_emma	Okay. Keep me posted, and let the customer know there's a risk of delay.
+am_fenrir	I really think we should launch in September.
+bf_isabella	I see where you're coming from, but I'm not convinced we'll be ready.
+am_fenrir	If we wait, someone else will get there first.
+bf_isabella	That's a risk, I agree. On the other hand, a bad launch could cost us more.
+am_fenrir	So what do you suggest?
+bf_isabella	What if we released a smaller version in September and the rest in January?
+am_fenrir	Hmm. I hadn't thought of that. It could work.
+bf_isabella	It would also give us real feedback from customers.
+am_fenrir	All right, you've convinced me. Let's put it to the team.
+am_michael	What are you up to this weekend?
+af_heart	Nothing special so far. Why, do you have something in mind?
+am_michael	A few of us are going hiking on Saturday. Fancy joining us?
+af_heart	I'd love to, but I'm terribly out of shape!
+am_michael	Don't worry, it's an easy trail, and there's a pub at the end.
+af_heart	Well, in that case, count me in. What time are you leaving?
+am_michael	Around nine. I can give you a lift if you like.
+af_heart	That would be great. Should I bring anything?
+am_michael	Just water and a decent pair of shoes.
+bm_fable	Frankly, I think working from home has killed team spirit.
+bf_emma	That's a bit of a sweeping statement, isn't it?
+bm_fable	Maybe, but when did you last have a spontaneous conversation with someone from another department?
+bf_emma	Point taken. Then again, I get twice as much done without interruptions.
+bm_fable	You do, because you already know everybody. What about someone who's just joined?
+bf_emma	I'll grant you that. New people probably do miss out.
+bm_fable	So shouldn't we at least agree on two days a week together?
+bf_emma	I could live with that, as long as those days are actually worth the commute.
+am_fenrir	Good evening. I'm sorry to bother you, but the shower in my room doesn't work.
+bf_isabella	I'm so sorry about that, sir. Which room are you in?
+am_fenrir	Room three hundred and five. There's no hot water at all.
+bf_isabella	I'll send someone up straight away.
+am_fenrir	Thanks. And could I have an extra pillow?
+bf_isabella	Of course. If we can't fix it tonight, we'll move you to another room.
+am_fenrir	That's very kind. What time is breakfast?
+bf_isabella	From seven to ten, on the ground floor.
+af_heart	Yesterday was a terrible morning.
+af_heart	My alarm didn't go off, so I woke up at eight instead of six thirty.
+af_heart	I had no time for breakfast.
+af_heart	I ran to the station, but the train left just before I arrived.
+af_heart	Then it started to rain, and of course my umbrella was at home.
+af_heart	When I finally got to the office, it was empty and the lights were off.
+af_heart	I looked at my phone.
+af_heart	It was Saturday.
+bm_george	Mrs Bell is eighty-four and lives upstairs.
+bm_george	She has lived in the building since 1968.
+bm_george	Every Sunday she bakes a cake and leaves a piece in front of each door.
+bm_george	She never rings the bell.
+bm_george	Last month she was ill for two weeks, and there was no cake.
+bm_george	The neighbours were worried, so they started cooking for her.
+bm_george	One brought soup, another brought bread.
+bm_george	Now she is better, but nobody has stopped.
+bm_george	On Sundays, the whole building eats together.
+bf_emma	In the 1880s, a German psychologist called Hermann Ebbinghaus learned long lists of meaningless syllables and tested himself again and again.
+bf_emma	He discovered that we forget most new information within a few days, but that each time we review it, we forget more slowly.
+bf_emma	This is why studying for ten minutes every day works better than studying for two hours once a week.
+bf_emma	The best moment to review something is just before you forget it.
+bf_emma	It feels harder, and that is exactly the point: the effort of remembering is what makes the memory stronger.
+am_michael	When our company moved to a new building, we discovered that it already had a tenant: a large grey cat.
+am_michael	Nobody knew where he came from.
+am_michael	The manager wanted to call a shelter, but by the end of the first week, everyone was bringing food.
+am_michael	We called him Budget, because he was always getting bigger.
+am_michael	Budget attends most of our meetings.
+am_michael	He sleeps on the warmest laptop he can find, and he has already deleted one important file.
+am_michael	Even so, sick leave has gone down this year, and nobody complains about Mondays any more.
+bm_fable	In the Dutch town of Drachten, engineers tried something that sounded crazy: they removed almost all the traffic lights and road signs from a busy crossroads.
+bm_fable	The idea, developed by Hans Monderman, was simple.
+bm_fable	When everything is controlled by signs, drivers stop paying attention.
+bm_fable	When there are no signs, they have to slow down and look at each other.
+bm_fable	Traffic began to flow more smoothly, and other European towns copied the idea.
+bm_fable	Not everyone is happy, though.
+bm_fable	Groups representing blind people say that such places can be frightening for those who cannot make eye contact.
+bf_isabella	Many of us are proud of our ability to multitask.
+bf_isabella	We answer emails during meetings and read messages while we cook.
+bf_isabella	According to psychologists, however, the brain doesn't really do two demanding things at once.
+bf_isabella	Instead, it switches rapidly from one to the other, and every switch has a cost.
+bf_isabella	We lose a little time, we make more mistakes, and we feel more tired at the end of the day.
+bf_isabella	There are exceptions, of course: most people can walk and talk without difficulty, because walking is automatic.
+bf_isabella	But when both tasks require thought, doing them one after the other is almost always faster.
+bm_george	A modern airliner is less a product than a conversation between countries.
+bm_george	The wings may be made in one place, the tail in another, and the cockpit in a third.
+bm_george	Enormous sections are then flown, shipped or driven to a final assembly line, where they have to fit together with a precision of less than a millimetre.
+bm_george	For that to work, thousands of people must agree on the same drawings, the same units and, very often, the same words.
+bm_george	English is the shared language of the industry, but it is rarely anyone's mother tongue on the shop floor.
+bm_george	Clear, simple sentences matter more there than a perfect accent.
+af_bella	"Sleep on it" is one of the oldest pieces of advice we have, and science suggests there is something to it.
+af_bella	During the night, the brain sorts through what we have learned during the day.
+af_bella	Some memories are strengthened, while others are allowed to fade.
+af_bella	Students who sleep after studying generally remember more than those who stay up all night.
+af_bella	Sleep also seems to help us see a problem from a different angle.
+af_bella	So if you are stuck on a difficult decision, the most productive thing you can do might be to close your laptop and go to bed.
+bf_emma	Nothing is quite as persuasive as the word "free".
+bf_emma	Offer people a choice between an excellent chocolate at a low price and an ordinary one for nothing, and a surprising number will take the latter, even though the former is arguably the better deal.
+bf_emma	Economists used to assume that we weigh up costs and benefits rationally.
+bf_emma	Yet zero, it seems, is not just another price: it removes the fear of making a bad decision.
+bf_emma	Companies have been quick to exploit this.
+bf_emma	We happily add an item we don't need to our basket in order to get free delivery, and we sign up for free trials we will inevitably forget to cancel.
+bf_emma	The bill always arrives; it just isn't called a bill.
+am_michael	Learners often dream of losing their accent altogether, as if sounding foreign were a fault to be corrected.
+am_michael	The evidence points elsewhere.
+am_michael	Listeners can find a speaker heavily accented and still understand every word; what gets in the way is not the accent itself but a handful of specific features, such as misplaced stress or vowels that blur into one another.
+am_michael	In other words, being understood and sounding native are two different goals, and only the first is worth losing sleep over.
+am_michael	Most of the English spoken in the world today is exchanged between people for whom it is a second language.
+am_michael	If anything, an accent tells your listener something rather impressive: that you speak at least one language more than they might have assumed.
+bf_emma	ship
+bf_emma	sheep
+bm_george	live
+bm_george	leave
+bf_emma	bit
+bf_emma	beat
+bm_george	fill
+bm_george	feel
+bf_emma	sit
+bf_emma	seat
+bm_george	chip
+bm_george	cheap
+bf_emma	These sheep are on the ship.
+af_heart	I live here, but I leave on Friday.
+bf_emma	think
+bf_emma	sink
+bm_george	three
+bm_george	free
+bf_emma	thick
+bf_emma	sick
+bm_george	then
+bm_george	zen
+bf_emma	mouth
+bf_emma	mouse
+bm_george	thin
+bm_george	tin
+bf_emma	I think these three things are worth the price.
+af_heart	My brother is taller than my father.
+bf_emma	hear
+bf_emma	ear
+bm_george	hat
+bm_george	at
+bf_emma	heat
+bf_emma	eat
+bm_george	hair
+bm_george	air
+bf_emma	hold
+bf_emma	old
+bm_george	hill
+bm_george	ill
+bf_emma	He is happy to help her at home.
+af_heart	It's an honest answer, an hour late.
+bf_emma	bad
+bf_emma	bed
+bm_george	man
+bm_george	men
+bf_emma	cat
+bf_emma	cut
+bm_george	sat
+bm_george	set
+bf_emma	hat
+bf_emma	hut
+bm_george	ran
+bm_george	run
+bf_emma	The man had a bad cut on his hand.
+af_heart	Ten men ran to catch the bus.
+bf_emma	I'd like a cup of tea and some chocolate.
+af_heart	It's a comfortable sofa for a couple of friends.
+bm_george	Can you wait for a second?
+bf_emma	walked
+bf_emma	walk
+bm_george	played
+bm_george	play
+bf_emma	wanted
+bf_emma	want
+bm_george	needed
+bm_george	need
+bf_emma	She worked, cooked and washed all day.
+af_heart	I needed it, so I called and waited.
+bf_emma	They want to record a new record.
+af_heart	Let me present the present I bought you.
+bm_george	Photography is his job: he's a photographer.
+bf_emma	Turn it off and put it on the table.
+af_heart	What are you going to do about it?
+bm_george	Did you want to come in?
+bf_emma	low
+bf_emma	law
+bm_george	coat
+bm_george	caught
+bf_emma	boat
+bf_emma	bought
+bm_george	won't
+bm_george	want
+bf_emma	I bought a coat, but I don't like the colour.
+af_heart	He won't tell me what he wants.
+bf_emma	right
+bf_emma	light
+bm_george	read
+bm_george	lead
+bf_emma	road
+bf_emma	load
+bm_george	rock
+bm_george	lock
+bf_emma	pray
+bf_emma	play
+bf_emma	The red lorry is really wide.
+af_heart	Our rural road runs along the river.
+bf_emma	I went to the shop to get some bread.
+af_heart	She should have told us about it earlier.
+bm_george	The best way to learn is to make a lot of mistakes.
+bf_emma	Where did you put the keys?
+af_heart	Are you coming with us tonight?
+bm_george	Really? That's amazing news!
+bf_emma	What do you do for a living, and what do you like about it?
+bf_emma	What's something people don't usually know about you?
+bf_emma	What are you looking forward to this year?
+bf_emma	Where did you go, and who with?
+bf_emma	What surprised you the most?
+bf_emma	Would you go back? Why or why not?
+bf_emma	What's a dish you're proud of, and how do you make it?
+bf_emma	Is there any food you can't stand?
+bf_emma	Is eating well getting too expensive?
+bf_emma	Are you more of a saver or a spender?
+bf_emma	What's the best thing you've ever bought?
+bf_emma	Should schools teach children how to manage money?
+bf_emma	What do you do to reduce waste at home?
+bf_emma	Should people fly less?
+bf_emma	Who should act first: citizens, companies or governments?
+bf_emma	How do you take care of yourself?
+bf_emma	Have you ever tried to break a bad habit?
+bf_emma	Do we rely too much on medicine?
+bf_emma	What did you last watch, and would you recommend it?
+bf_emma	Do you prefer the original version or a dubbed one?
+bf_emma	Has a story ever changed the way you think?
+bf_emma	How has AI changed your work or your daily life?
+bf_emma	Which jobs will still need humans in twenty years?
+bf_emma	Would you trust a machine to diagnose an illness?
+bf_emma	Describe a project that didn't go as planned.
+bf_emma	What was the root cause?
+bf_emma	What would you do differently today?
+bf_emma	Should voting be compulsory?
+bf_emma	What would you change first if you ran your town?
+bf_emma	Can social media be good for democracy?
+bf_emma	Why do you think prices keep going up?
+bf_emma	Is economic growth always a good thing?
+bf_emma	Would you support a four-day working week?
+bf_emma	What should schools teach that they don't teach today?
+bf_emma	Did school prepare you for real life?
+bf_emma	Should children have less homework?
+bf_emma	Is space exploration worth the money?
+bf_emma	Which scientific discovery impresses you the most?
+bf_emma	Would you go to Mars if you could?
+bf_emma	Is it ever right to break the law?
+bf_emma	Would you report a colleague who was cheating?
+bf_emma	Should wealthy countries welcome more people?
+bf_emma	Someone tells you about quantum computing. Keep the conversation going for two minutes.
+bf_emma	Explain your job to a ten-year-old.
+bf_emma	Describe an object without naming it until I guess.
+bf_emma	be, was, been
+bf_emma	become, became, become
+bf_emma	begin, began, begun
+bf_emma	break, broke, broken
+bf_emma	bring, brought, brought
+bf_emma	build, built, built
+bf_emma	buy, bought, bought
+bf_emma	catch, caught, caught
+bf_emma	choose, chose, chosen
+bf_emma	come, came, come
+bf_emma	cost, cost, cost
+bf_emma	cut, cut, cut
+bf_emma	do, did, done
+bf_emma	draw, drew, drawn
+bf_emma	drink, drank, drunk
+bf_emma	drive, drove, driven
+bf_emma	eat, ate, eaten
+bf_emma	fall, fell, fallen
+bf_emma	feel, felt, felt
+bf_emma	fight, fought, fought
+bf_emma	find, found, found
+bf_emma	fly, flew, flown
+bf_emma	forget, forgot, forgotten
+bf_emma	forgive, forgave, forgiven
+bf_emma	get, got, got
+bf_emma	give, gave, given
+bf_emma	go, went, gone
+bf_emma	grow, grew, grown
+bf_emma	have, had, had
+bf_emma	hear, heard, heard
+bf_emma	hide, hid, hidden
+bf_emma	hit, hit, hit
+bf_emma	hold, held, held
+bf_emma	hurt, hurt, hurt
+bf_emma	keep, kept, kept
+bf_emma	know, knew, known
+bf_emma	lead, led, led
+bf_emma	learn, learnt, learnt
+bf_emma	leave, left, left
+bf_emma	lend, lent, lent
+bf_emma	let, let, let
+bf_emma	lie, lay, lain
+bf_emma	lose, lost, lost
+bf_emma	make, made, made
+bf_emma	mean, meant, meant
+bf_emma	meet, met, met
+bf_emma	pay, paid, paid
+bf_emma	put, put, put
+bf_emma	quit, quit, quit
+bf_emma	read, red, red
+bf_emma	ride, rode, ridden
+bf_emma	ring, rang, rung
+bf_emma	rise, rose, risen
+bf_emma	run, ran, run
+bf_emma	say, said, said
+bf_emma	see, saw, seen
+bf_emma	sell, sold, sold
+bf_emma	send, sent, sent
+bf_emma	shake, shook, shaken
+bf_emma	shoot, shot, shot
+bf_emma	show, showed, shown
+bf_emma	shut, shut, shut
+bf_emma	sing, sang, sung
+bf_emma	sink, sank, sunk
+bf_emma	sit, sat, sat
+bf_emma	sleep, slept, slept
+bf_emma	speak, spoke, spoken
+bf_emma	spend, spent, spent
+bf_emma	spread, spread, spread
+bf_emma	stand, stood, stood
+bf_emma	steal, stole, stolen
+bf_emma	swear, swore, sworn
+bf_emma	swim, swam, swum
+bf_emma	take, took, taken
+bf_emma	teach, taught, taught
+bf_emma	tear, tore, torn
+bf_emma	tell, told, told
+bf_emma	think, thought, thought
+bf_emma	throw, threw, thrown
+bf_emma	understand, understood, understood
+bf_emma	wake, woke, woken
+bf_emma	wear, wore, worn
+bf_emma	win, won, won
+bf_emma	write, wrote, written
+bf_emma	bend, bent, bent
+bf_emma	bite, bit, bitten
+bf_emma	bleed, bled, bled
+bf_emma	blow, blew, blown
+bf_emma	burst, burst, burst
+bf_emma	dig, dug, dug
+bf_emma	feed, fed, fed
+bf_emma	freeze, froze, frozen
+bf_emma	hang, hung, hung
+bf_emma	lay, laid, laid
+bf_emma	seek, sought, sought
+bf_emma	shine, shone, shone
+bf_emma	stick, stuck, stuck
+bf_emma	sting, stung, stung
+bf_emma	strike, struck, struck
+bf_emma	sweep, swept, swept
+bf_emma	weep, wept, wept
+bf_emma	withdraw, withdrew, withdrawn

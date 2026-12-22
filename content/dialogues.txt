@@ -1,0 +1,213 @@
+@ d01|A1|Au café|restaurant|af_heart,bm_george
+B: Hi there! What can I get you?|Bonjour ! Qu'est-ce que je vous sers ?
+A: Hi. Could I have a large coffee, please?|Bonjour. Je pourrais avoir un grand café, s'il vous plaît ?
+B: Sure. Milk and sugar?|Bien sûr. Du lait et du sucre ?
+A: Just milk, thanks. And a blueberry muffin.|Juste du lait, merci. Et un muffin aux myrtilles.
+B: To have here or to take away?|Sur place ou à emporter ?
+A: To take away, please. How much is that?|À emporter, s'il vous plaît. Ça fait combien ?
+B: That's five pounds forty. Are you paying by card?|Cinq livres quarante. Vous payez par carte ?
+A: Yes, please. Have a nice day!|Oui, s'il vous plaît. Bonne journée !
+? What does the customer want in the coffee?|Milk|Sugar|Milk and sugar
+? How does the customer pay?|By card|In cash|With a phone
+@ d02|A1|Premier contact|smalltalk|bf_emma,am_michael
+B: Hi, I don't think we've met. I'm Daniel.|Salut, je crois qu'on ne se connaît pas. Moi, c'est Daniel.
+A: Nice to meet you, Daniel. I'm Claire.|Enchantée, Daniel. Moi, c'est Claire.
+B: Where are you from, Claire?|Tu viens d'où, Claire ?
+A: I'm from France, from a small town near Lyon. What about you?|De France, d'une petite ville près de Lyon. Et toi ?
+B: I'm from Chicago, but I've lived here for six years.|De Chicago, mais j'habite ici depuis six ans.
+A: Do you like it here?|Tu te plais ici ?
+B: I love it, except for the weather!|J'adore, sauf la météo !
+A: Yes, I forgot my umbrella today!|Oui, j'ai oublié mon parapluie aujourd'hui !
+? How long has Daniel lived here?|For six years|For sixteen years|For six months
+? What doesn't Daniel like?|The weather|The food|The town
+@ d03|A2|À l'aéroport|voyage|af_bella,bm_fable
+B: Good morning. May I see your passport, please?|Bonjour. Puis-je voir votre passeport, s'il vous plaît ?
+A: Here you are. I'd like an aisle seat if possible.|Voilà. J'aimerais un siège côté couloir si possible.
+B: Let me check. Yes, I have one in row twelve. Any bags to check in?|Je regarde. Oui, j'en ai un au rang douze. Des bagages à enregistrer ?
+A: Just this suitcase. This one is my hand luggage.|Juste cette valise. Celui-ci, c'est mon bagage à main.
+B: I'm afraid your suitcase is two kilos overweight.|Je crains que votre valise ne dépasse de deux kilos.
+A: Oh no. Can I take a few things out?|Oh non. Je peux enlever quelques affaires ?
+B: Of course, take your time. Boarding starts at ten fifteen at gate twenty-two.|Bien sûr, prenez votre temps. L'embarquement commence à dix heures quinze, porte vingt-deux.
+A: Thank you. Is the flight on time?|Merci. Le vol est à l'heure ?
+B: It's delayed by about twenty minutes.|Il a environ vingt minutes de retard.
+? What's the problem with the suitcase?|It's too heavy|It's too big|It's damaged
+? Where is the seat?|In row twelve, on the aisle|In row twenty-two, by the window|In row two, on the aisle
+@ d04|A2|Demander son chemin|ville|am_michael,bf_isabella
+A: Excuse me, I'm a bit lost. How do I get to the science museum?|Excusez-moi, je suis un peu perdu. Comment va-t-on au musée des sciences ?
+B: It's not far. Go straight ahead until you reach the bridge.|Ce n'est pas loin. Allez tout droit jusqu'au pont.
+A: Okay, straight ahead to the bridge.|D'accord, tout droit jusqu'au pont.
+B: Cross it, then take the second street on the left.|Traversez-le, puis prenez la deuxième rue à gauche.
+A: The second on the left. Is it within walking distance?|La deuxième à gauche. C'est faisable à pied ?
+B: Yes, it's about ten minutes on foot. You can't miss it.|Oui, environ dix minutes à pied. Vous ne pouvez pas le rater.
+A: Great, thanks a lot for your help.|Super, merci beaucoup pour votre aide.
+B: You're welcome. By the way, it closes at five.|Je vous en prie. Au fait, ça ferme à cinq heures.
+? What should you do after the bridge?|Take the second left|Take the first right|Go straight on
+? When does the museum close?|At five|At nine|At ten
+@ d05|A2|Chez le médecin|sante|bf_emma,bm_george
+B: Come in, take a seat. What seems to be the problem?|Entrez, asseyez-vous. Qu'est-ce qui vous amène ?
+A: I've had a sore throat and a headache since Sunday.|J'ai mal à la gorge et à la tête depuis dimanche.
+B: Do you have a fever?|Vous avez de la fièvre ?
+A: I did yesterday, but it's gone down.|J'en avais hier, mais elle a baissé.
+B: Let me have a look. Open your mouth, please. Yes, it's quite red.|Laissez-moi regarder. Ouvrez la bouche, s'il vous plaît. Oui, c'est assez rouge.
+A: Is it serious?|C'est grave ?
+B: No, it's just a virus. Get some rest and drink plenty of water.|Non, c'est juste un virus. Reposez-vous et buvez beaucoup d'eau.
+A: Should I stay home from work?|Je dois rester à la maison ?
+B: For a day or two, yes. Come back if you're not better by Friday.|Un jour ou deux, oui. Revenez si ça ne va pas mieux d'ici vendredi.
+? When did the symptoms start?|On Sunday|Yesterday|On Friday
+? What does the doctor recommend?|Rest and water|Antibiotics|An operation
+@ d06|A2|Rendre un article|courses|af_heart,am_fenrir
+A: Hi, I'd like to return this jacket, please.|Bonjour, je voudrais rendre cette veste, s'il vous plaît.
+B: No problem. Is there anything wrong with it?|Pas de problème. Elle a un défaut ?
+A: The zip is broken. I only wore it once.|La fermeture est cassée. Je ne l'ai portée qu'une fois.
+B: Sorry about that. Do you have the receipt?|J'en suis désolé. Vous avez le ticket ?
+A: Yes, here it is. I bought it last week.|Oui, le voici. Je l'ai achetée la semaine dernière.
+B: Would you like to exchange it or get a refund?|Vous préférez l'échanger ou être remboursée ?
+A: I'd rather have a refund, if that's okay.|Je préférerais être remboursée, si c'est possible.
+B: Of course. It'll be on your card in three to five days.|Bien sûr. Ce sera sur votre carte d'ici trois à cinq jours.
+? What's wrong with the jacket?|The zip is broken|It's too small|The colour is wrong
+? What does the customer choose?|A refund|An exchange|A discount
+@ d07|B1|Réunion en visio|reunions|am_michael,bf_emma
+B: Good morning everyone. Can you all hear me?|Bonjour à tous. Vous m'entendez tous ?
+A: Yes, loud and clear. Sorry I'm late, my last call ran over.|Oui, parfaitement. Désolé du retard, mon dernier appel a débordé.
+B: No worries, we've just started. Let's go over the agenda.|Pas de souci, on vient de commencer. Passons en revue l'ordre du jour.
+A: Before we do, could I raise a quick point about the deadline?|Avant ça, je peux soulever un petit point sur l'échéance ?
+B: Sure, go ahead.|Bien sûr, vas-y.
+A: One of our suppliers is running late, so we may need an extra week.|Un de nos fournisseurs a du retard, il nous faudra peut-être une semaine de plus.
+B: I see. What impact would that have on testing?|Je vois. Quel serait l'impact sur les tests ?
+A: If we start with the other parts, very little.|Si on commence par les autres pièces, très peu.
+B: That makes sense. Could you send me an updated timeline by Thursday?|Ça se tient. Tu pourrais m'envoyer un calendrier à jour d'ici jeudi ?
+A: Will do. I'll cc the whole team.|Ça marche. Je mettrai toute l'équipe en copie.
+? Why might the project be late?|A supplier is behind schedule|The tests failed|The team is too small
+? What has to be sent by Thursday?|An updated timeline|A quote|The test results
+@ d08|B1|Appel téléphonique professionnel|mails|bf_isabella,bm_fable
+B: Good afternoon, customer service. How can I help you?|Bonjour, service client. En quoi puis-je vous aider ?
+A: Hello, I'm calling about an order I placed two weeks ago.|Bonjour, j'appelle au sujet d'une commande passée il y a deux semaines.
+B: Certainly. Could you give me the order number?|Certainement. Pourriez-vous me donner le numéro de commande ?
+A: Yes, it's B as in Bravo, four, seven, zero, nine.|Oui, c'est B comme Bravo, quatre, sept, zéro, neuf.
+B: Thank you. It looks like it was shipped to the wrong address.|Merci. Il semble qu'elle ait été expédiée à la mauvaise adresse.
+A: I see. How soon can you send it again?|Je vois. Quand pouvez-vous la renvoyer ?
+B: It should reach you by Tuesday. I do apologise for the inconvenience.|Vous devriez la recevoir d'ici mardi. Je vous prie de nous excuser pour la gêne.
+A: That's fine. Could you confirm that by email?|Ce n'est pas grave. Vous pouvez me le confirmer par mail ?
+B: Of course. Is there anything else I can do for you?|Bien sûr. Puis-je faire autre chose pour vous ?
+A: No, that's all. Thank you for your help.|Non, c'est tout. Merci de votre aide.
+? What went wrong with the order?|It went to the wrong address|It was damaged|It was cancelled
+? What does the caller ask for?|An email confirmation|A discount|To speak to the manager
+@ d09|B1|Entretien d'embauche|carriere|af_heart,bm_george
+B: Thanks for coming in. Tell me a little about yourself.|Merci d'être venue. Parlez-moi un peu de vous.
+A: I've worked in logistics for eight years, mostly in international teams.|Je travaille dans la logistique depuis huit ans, surtout dans des équipes internationales.
+B: Why do you want to leave your current job?|Pourquoi voulez-vous quitter votre poste actuel ?
+A: I've learned a lot there, but I'm ready for a new challenge.|J'y ai beaucoup appris, mais je suis prête pour un nouveau défi.
+B: What would you say is your greatest strength?|Quelle est selon vous votre plus grande qualité ?
+A: I stay calm under pressure, and I'm good at finding solutions quickly.|Je reste calme sous pression et je sais trouver des solutions rapidement.
+B: Can you give me an example?|Pouvez-vous me donner un exemple ?
+A: Last winter our warehouse was flooded. We moved everything in two days without losing a single order.|L'hiver dernier, notre entrepôt a été inondé. On a tout déplacé en deux jours sans perdre une seule commande.
+B: Impressive. Do you have any questions for me?|Impressionnant. Avez-vous des questions ?
+A: Yes. What does success look like in this role after six months?|Oui. À quoi ressemble la réussite dans ce poste au bout de six mois ?
+? Why does she want a new job?|She wants a new challenge|She was fired|She wants to earn more
+? What example does she give?|A flood in a warehouse|A strike|A computer crash
+@ d10|B1|Colocataire et vaisselle|menage|bf_emma,am_fenrir
+A: Hey, have you got a minute? I wanted to talk about the kitchen.|Dis, tu as une minute ? Je voulais parler de la cuisine.
+B: Uh-oh. What did I do?|Aïe. Qu'est-ce que j'ai fait ?
+A: It's just that the dishes have been in the sink since Monday.|C'est juste que la vaisselle est dans l'évier depuis lundi.
+B: You're right, sorry. I've been swamped at work.|Tu as raison, désolé. Je croule sous le travail.
+A: I get it, but I end up doing everything.|Je comprends, mais je finis par tout faire.
+B: Fair enough. How about we make a schedule?|C'est juste. Et si on faisait un planning ?
+A: That would help. I don't mind cooking if you clean up.|Ça aiderait. Ça ne me dérange pas de cuisiner si tu nettoies.
+B: Deal. I'll start right now.|Marché conclu. Je commence tout de suite.
+? What is the problem?|One person does all the housework|The sink is broken|The rent is late
+? What do they agree on?|One cooks, the other cleans|They'll hire a cleaner|They'll eat out more
+@ d11|B1|Louer un appartement|maison|am_michael,bf_isabella
+B: So, this is the living room. It gets the sun all afternoon.|Voici donc le salon. Il a le soleil tout l'après-midi.
+A: It's lovely. Is the furniture included?|C'est charmant. Les meubles sont inclus ?
+B: Yes, everything you see, except the paintings.|Oui, tout ce que vous voyez, sauf les tableaux.
+A: How much is the rent, and are bills included?|À combien est le loyer, et les charges sont comprises ?
+B: It's nine hundred a month. Water is included, but not electricity.|Neuf cents par mois. L'eau est comprise, mais pas l'électricité.
+A: And how much is the deposit?|Et de combien est la caution ?
+B: One month's rent. When would you like to move in?|Un mois de loyer. Quand aimeriez-vous emménager ?
+A: Ideally at the beginning of March. Are pets allowed?|Idéalement début mars. Les animaux sont-ils acceptés ?
+B: Cats are fine, but no dogs, I'm afraid.|Les chats, oui, mais pas les chiens, désolée.
+? What isn't included in the rent?|Electricity|Water|Furniture
+? Which pets are allowed?|Cats|Dogs|None
+@ d12|B1|Dîner entre amis : un sujet inconnu|conversation|bf_emma,bm_fable
+B: I've just got back from a beekeeping course. It was fascinating.|Je rentre d'un stage d'apiculture. C'était passionnant.
+A: Beekeeping? I don't know the first thing about it. How did you get into that?|L'apiculture ? Je n'y connais absolument rien. Comment tu t'y es mis ?
+B: My neighbour has two hives, and he let me help him last summer.|Mon voisin a deux ruches, et il m'a laissé l'aider l'été dernier.
+A: Sorry, what's a hive exactly?|Pardon, c'est quoi exactement, « a hive » ?
+B: It's the box where the bees live and make honey.|C'est la boîte où les abeilles vivent et font du miel.
+A: Oh, I see. And have you ever been stung?|Ah, je vois. Et tu t'es déjà fait piquer ?
+B: Plenty of times! You get used to it.|Plein de fois ! On s'y habitue.
+A: Rather you than me! What do you like most about it?|Je te laisse volontiers la place ! Qu'est-ce que tu aimes le plus là-dedans ?
+B: The silence, I think. You have to move slowly. It's almost like meditation.|Le silence, je crois. Il faut bouger lentement. C'est presque de la méditation.
+A: That reminds me of fishing with my grandfather. Same feeling.|Ça me rappelle la pêche avec mon grand-père. Même sensation.
+? How does she deal with a word she doesn't know?|She asks what it means|She changes the subject|She pretends to understand
+? What does he enjoy most?|The silence|The honey|The money
+@ d13|B2|Négocier un prix|affaires|af_bella,bm_george
+B: Thanks for the quote. I have to be honest, it's higher than we expected.|Merci pour le devis. Pour être honnête, il est plus élevé que prévu.
+A: I understand. What did you have in mind?|Je comprends. Vous pensiez à quel montant ?
+B: Your main competitor is about ten percent cheaper.|Votre principal concurrent est environ dix pour cent moins cher.
+A: That may be true, but do they include maintenance for two years?|C'est possible, mais est-ce qu'ils incluent la maintenance pendant deux ans ?
+B: Fair point. Still, we'd need you to meet us halfway.|C'est juste. Mais il faudrait que vous fassiez un pas vers nous.
+A: If you commit to a two-year contract, I could take six percent off.|Si vous vous engagez sur deux ans, je peux enlever six pour cent.
+B: Six percent and free delivery, and you've got a deal.|Six pour cent et la livraison gratuite, et c'est d'accord.
+A: Let me check with my manager, but I think we can work something out.|Je vérifie avec mon responsable, mais je pense qu'on peut trouver un arrangement.
+B: Great. Could you get back to me by the end of the week?|Parfait. Vous pouvez revenir vers moi d'ici la fin de semaine ?
+? What does the seller want in exchange for a discount?|A two-year contract|Payment in advance|A bigger order
+? What else does the buyer ask for?|Free delivery|Free training|A third year
+@ d14|B2|Un problème technique à expliquer|industrie|am_michael,bf_emma
+B: What's the status on the test bench?|Où en est le banc d'essai ?
+A: It's down. The pressure drops as soon as we start the pump.|Il est à l'arrêt. La pression chute dès qu'on démarre la pompe.
+B: Have you ruled out a leak?|Vous avez écarté une fuite ?
+A: We checked every connection. It turns out the sensor is giving wrong readings.|On a vérifié tous les raccords. Il s'avère que le capteur donne de fausses mesures.
+B: So the pressure might actually be fine?|Donc la pression pourrait en fait être bonne ?
+A: Exactly. We're replacing the sensor this afternoon to make sure.|Exactement. On remplace le capteur cet après-midi pour en être sûrs.
+B: And if that doesn't fix it?|Et si ça ne règle pas le problème ?
+A: Then we'll have to take the pump apart, which would take two more days.|Alors il faudra démonter la pompe, ce qui prendrait deux jours de plus.
+B: Okay. Keep me posted, and let the customer know there's a risk of delay.|D'accord. Tiens-moi au courant, et préviens le client qu'il y a un risque de retard.
+? What do they think is faulty?|The sensor|The pump|A connection
+? What is plan B?|Take the pump apart|Order a new bench|Ask the customer for help
+@ d15|B2|Un désaccord entre collègues|opinions|bf_isabella,am_fenrir
+B: I really think we should launch in September.|Je pense vraiment qu'on devrait lancer en septembre.
+A: I see where you're coming from, but I'm not convinced we'll be ready.|Je comprends ton point de vue, mais je ne suis pas convaincue qu'on sera prêts.
+B: If we wait, someone else will get there first.|Si on attend, quelqu'un d'autre le fera avant nous.
+A: That's a risk, I agree. On the other hand, a bad launch could cost us more.|C'est un risque, je suis d'accord. D'un autre côté, un lancement raté pourrait nous coûter plus cher.
+B: So what do you suggest?|Alors qu'est-ce que tu proposes ?
+A: What if we released a smaller version in September and the rest in January?|Et si on sortait une version réduite en septembre et le reste en janvier ?
+B: Hmm. I hadn't thought of that. It could work.|Hmm. Je n'y avais pas pensé. Ça pourrait marcher.
+A: It would also give us real feedback from customers.|Ça nous donnerait aussi de vrais retours clients.
+B: All right, you've convinced me. Let's put it to the team.|D'accord, tu m'as convaincu. Soumettons-le à l'équipe.
+? What compromise do they find?|A smaller version first|Waiting until January|Cancelling the launch
+? What is her main worry?|They won't be ready|The price is too high|The team disagrees
+@ d16|B1|Organiser le week-end|fetes|af_heart,am_michael
+B: What are you up to this weekend?|Tu fais quoi ce week-end ?
+A: Nothing special so far. Why, do you have something in mind?|Rien de spécial pour l'instant. Pourquoi, tu as une idée ?
+B: A few of us are going hiking on Saturday. Fancy joining us?|On est quelques-uns à aller randonner samedi. Ça te dit de venir ?
+A: I'd love to, but I'm terribly out of shape!|J'adorerais, mais je ne suis vraiment pas en forme !
+B: Don't worry, it's an easy trail, and there's a pub at the end.|Ne t'inquiète pas, le sentier est facile, et il y a un pub au bout.
+A: Well, in that case, count me in. What time are you leaving?|Bon, dans ce cas, compte sur moi. Vous partez à quelle heure ?
+B: Around nine. I can give you a lift if you like.|Vers neuf heures. Je peux t'emmener si tu veux.
+A: That would be great. Should I bring anything?|Ce serait super. J'apporte quelque chose ?
+B: Just water and a decent pair of shoes.|Juste de l'eau et de bonnes chaussures.
+? Why does she hesitate?|She isn't in shape|She's busy|She doesn't like hiking
+? What changes her mind?|The trail is easy and ends at a pub|It's free|Her friends insist
+@ d17|C1|Débat : le télétravail|bureau|bf_emma,bm_fable
+B: Frankly, I think working from home has killed team spirit.|Franchement, je trouve que le télétravail a tué l'esprit d'équipe.
+A: That's a bit of a sweeping statement, isn't it?|C'est un peu généraliser, non ?
+B: Maybe, but when did you last have a spontaneous conversation with someone from another department?|Peut-être, mais quand as-tu eu pour la dernière fois une conversation spontanée avec quelqu'un d'un autre service ?
+A: Point taken. Then again, I get twice as much done without interruptions.|Un point pour toi. Cela dit, j'abats deux fois plus de travail sans interruptions.
+B: You do, because you already know everybody. What about someone who's just joined?|Toi oui, parce que tu connais déjà tout le monde. Mais quelqu'un qui vient d'arriver ?
+A: I'll grant you that. New people probably do miss out.|Je te l'accorde. Les nouveaux y perdent sans doute.
+B: So shouldn't we at least agree on two days a week together?|Alors on ne devrait pas au moins s'accorder sur deux jours par semaine ensemble ?
+A: I could live with that, as long as those days are actually worth the commute.|Ça m'irait, du moment que ces jours-là valent vraiment le trajet.
+? What does she concede?|New employees lose something|Offices are more productive|Commuting is pleasant
+? What is her condition?|Office days must be worth the trip|A higher salary|Three days at home
+@ d18|A2|Problème à l'hôtel|voyage|am_fenrir,bf_isabella
+A: Good evening. I'm sorry to bother you, but the shower in my room doesn't work.|Bonsoir. Désolé de vous déranger, mais la douche de ma chambre ne marche pas.
+B: I'm so sorry about that, sir. Which room are you in?|J'en suis vraiment désolée, monsieur. Vous êtes dans quelle chambre ?
+A: Room three hundred and five. There's no hot water at all.|La trois cent cinq. Il n'y a pas du tout d'eau chaude.
+B: I'll send someone up straight away.|J'envoie quelqu'un tout de suite.
+A: Thanks. And could I have an extra pillow?|Merci. Et je pourrais avoir un oreiller en plus ?
+B: Of course. If we can't fix it tonight, we'll move you to another room.|Bien sûr. Si on ne peut pas réparer ce soir, nous vous changerons de chambre.
+A: That's very kind. What time is breakfast?|C'est très gentil. Le petit-déjeuner est à quelle heure ?
+B: From seven to ten, on the ground floor.|De sept à dix heures, au rez-de-chaussée.
+? What's the problem?|There's no hot water|The room is noisy|The key doesn't work
+? What happens if it can't be fixed?|He'll get another room|He'll get a refund|He'll get a free breakfast

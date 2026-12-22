@@ -1,0 +1,169 @@
+# c-adverbes|Adverbes courants|mots courants
+about|environ, à propos de|A1|About how long will it take?|Environ combien de temps cela va-t-il prendre ?
+above|au-dessus|A1|Our neighbours live on the floor above.|Nos voisins habitent à l'étage au-dessus.
+again|encore, à nouveau|A1|I hope to see you again.|J'espère te voir encore.
+also|aussi|A1|We also went to the temple.|Nous sommes aussi allés au temple.
+away|loin, parti|A1|I saw a light far away.|J'ai vu une lumière lointaine.
+before|avant|A1|I met him the day before.|Je l'ai rencontré avant-hier.
+below|en dessous|A1|Who lives in the room below?|Qui vit dans la chambre du dessous ?
+both|les deux|A1|I lied to both of you.|Je vous ai menti à tous les deux.
+either|non plus|A1|I do not like him either.|Je ne l'aime pas non plus.
+else|d'autre|A1|No one else can do it.|Personne d'autre ne peut le faire.
+everywhere|partout|A1|My dog goes everywhere with me.|Mon chien va partout avec moi.
+here|ici|A1|I came here on my own.|Je suis venu ici seul.
+how|comment|A1|I know how to do it.|Je sais comment le faire.
+just|juste|A1|We just have to do it.|Il nous faut juste le faire.
+later|plus tard|A1|I want to do this later.|Je veux faire ça plus tard.
+not|ne pas|A1|I do not have a cat.|Je n'ai pas de chat.
+outside|dehors|A1|I don't want to go outside.|Je ne veux pas aller dehors.
+please|s'il te plaît, s'il vous plaît|A1|Please get out of my car.|Sors de ma voiture, s'il te plait.
+quickly|rapidement, vite|A1|I got over my cold quickly.|Je me suis rapidement débarrassé de mon rhume.
+then|ensuite, alors|A1|Take a deep breath and then relax.|Respire à fond et ensuite relâche-toi.
+there|là|A1|I want you to go there.|Je veux que tu ailles là-bas.
+tonight|ce soir|A1|I want to do it tonight.|Je veux le faire ce soir.
+usually|d'habitude|A1|I usually get up at six.|Je me lève d'habitude à six heures.
+when|quand|A1|I hate it when you lie.|Je déteste quand tu mens.
+where|où|A1|Where do I need to go?|Où dois-je aller ?
+why|pourquoi|A1|Why did I get a C?|Pourquoi ai-je obtenu un « satisfaisant » ?
+most|le plus, la plupart|A2|What is it you want most?|Que veux-tu le plus ?
+across|à travers, de l'autre côté|A2|A rat ran across the road.|Un rat traversa la route.
+after|après|A2|She is a child after all.|C'est une enfant, après tout.
+ahead|devant, en avant|A2|No one ran ahead of him.|Personne ne courait devant lui.
+all|tout, tous|A2|All I can do is try.|Tout ce que je peux faire, c'est essayer.
+anymore|ne plus|A2|He will not do it anymore.|Il ne le fera plus.
+anywhere|n'importe où, quelque part|A2|Anywhere with a bed will do.|N'importe où avec un lit conviendra.
+apart|séparément|A2|He lives apart from his parents.|Il vit séparément de ses parents.
+around|autour, environ|A2|Let's not beat around the bush.|Ne tournons pas autour du pot.
+automatically|automatiquement|A2|The lights automatically turn off.|Les lumières s'éteignent automatiquement.
+badly|mal, gravement|A2|I've been told that I behaved badly.|On m'a dit que je me suis mal comporté.
+certainly|certainement|A2|I'll certainly go and see him.|J'irai certainement le voir.
+clearly|clairement|A2|Please speak as clearly as you can.|Veuillez parler aussi clairement que vous le pouvez.
+correctly|correctement|A2|Did you read the sign correctly?|Avez-vous lu le panneau correctement ?
+deeply|profondément|A2|We were deeply moved by her story.|Nous fûmes profondément émus par son histoire.
+easily|facilement|A2|I can easily touch my toes.|Je peux facilement toucher mes orteils.
+elsewhere|ailleurs|A2|I have things to attend to elsewhere.|J'ai des choses à faire ailleurs.
+even|même|A2|Even a child can do that.|Même un enfant peut faire ça.
+ever|déjà, jamais|A2|Have you ever had a pet?|As-tu déjà eu un animal domestique ?
+exactly|exactement|A2|Do exactly as I tell you.|Fais exactement ce que je te dis.
+extremely|extrêmement|A2|It was an extremely cruel war.|Ce fut une guerre extrêmement cruelle.
+forever|pour toujours|A2|I'm not going to stay forever.|Je ne vais pas rester pour toujours.
+fully|entièrement|A2|This factory is almost fully automated.|Cette usine est presque entièrement automatisée.
+gradually|peu à peu, progressivement|A2|Their friendship gradually turned into love.|Leur amitié s'est peu à peu transformé en amour.
+greatly|beaucoup, grandement|A2|I was greatly impressed by the speech.|Je fus grandement impressionné par le discours.
+heavily|lourdement, fortement|A2|This weighed heavily on my mind.|Cela me pesait lourdement sur le cœur.
+indeed|en effet, vraiment|A2|It may, indeed, be a mistake.|En effet, il semble que ce soit une erreur.
+inside|à l'intérieur|A2|The door bolts on the inside.|La porte se verrouille de l'intérieur.
+less|moins|A2|It is none the less true.|Ça n'en est pas moins vrai.
+loudly|fort, bruyamment|A2|He spoke more and more loudly.|Il parla de plus en plus fort.
+mostly|surtout, principalement|A2|Monday's protests were mostly peaceful.|Les manifestations de lundi étaient surtout pacifiques.
+nearly|presque|A2|It nearly cost me my life.|Ça m'a presque coûté la vie.
+over|plus de, au-dessus|A2|He is a little over forty.|Il a un peu plus de quarante ans.
+overseas|à l'étranger, outre-mer|A2|Do you plan to go overseas?|Prévoyez-vous de vous rendre à l'étranger ?
+partly|en partie|A2|It is made partly of wood.|C'est partiellement fait de bois.
+perfectly|parfaitement|A2|All of this is perfectly normal.|Tout cela est parfaitement normal.
+quietly|silencieusement, doucement|A2|He quietly knocked at the door.|Il a frappé doucement à la porte.
+rather|plutôt|A2|He is rather hard to please.|Il est plutôt difficile à contenter.
+regularly|régulièrement|A2|Do you regularly have sinus issues?|Avez-vous régulièrement des problèmes de sinus ?
+seriously|sérieusement|A2|Is that seriously what you think?|Est-ce là sérieusement ce que vous pensez ?
+silently|silencieusement|A2|She sat there silently with tears in her eyes.|Elle s'assit là silencieusement avec des larmes aux yeux.
+simply|simplement|A2|Can it be expressed more simply?|Cela peut-il être exprimé plus simplement ?
+slowly|lentement|A2|Please speak a bit more slowly.|Parlez un peu plus lentement, s'il vous plaît.
+somewhere|quelque part|A2|I want you to go somewhere.|Je veux que vous alliez quelque part.
+successfully|avec succès|A2|We carried out our mission successfully.|Nous avons accompli notre mission avec succès.
+truly|vraiment|A2|It is truly a nice day today.|C'est vraiment une belle journée aujourd'hui.
+widely|largement|A2|His name was becoming widely known.|Son nom devenait largement connu.
+aboard|à bord|B1|All of us climbed aboard quickly.|Nous sommes tous montés rapidement à bord.
+absolutely|absolument|B1|Are you absolutely sure of that?|Es-tu absolument sûr de ça ?
+afterwards|après, ensuite|B1|I don't know what happened afterwards.|Je ne sais pas ce qui s'est passé après.
+aloud|à voix haute|B1|Can I say it aloud?|Puis-je le dire tout haut ?
+altogether|au total, complètement|B1|That's altogether wrong.|C'est complètement faux.
+approximately|environ|B1|Approximately 300 houses were built here last year.|Environ 300 maisons ont été construites ici l'année dernière.
+aside|de côté|B1|Put that book aside for me.|Mets ce livre de côté pour moi !
+barely|à peine|B1|I can barely pay my rent.|Je peux à peine payer mon loyer.
+briefly|brièvement|B1|I'd like to briefly introduce myself.|J'aimerais brièvement me présenter.
+closely|de près|B1|Her vital signs are being closely monitored.|Ses signes vitaux sont contrôlés de près.
+commonly|couramment|B1|What are some foods commonly eaten in America?|Que mange-t-on couramment en Amérique ?
+completely|complètement|B1|Her long hair was completely wet.|Sa longue chevelure était complètement mouillée.
+constantly|constamment|B1|I lied constantly to my wife.|Je mentais constamment à ma femme.
+directly|directement|B1|She will report directly to me.|Elle me sera directement rattachée.
+entirely|entièrement|B1|I did that entirely on my own.|Je l'ai fait entièrement seul.
+equally|également, de manière égale|B1|I love all my children equally.|J'aime tous mes enfants de manière égale.
+fluently|couramment|B1|How many languages can you speak fluently?|Combien de langues parlez-vous couramment ?
+freely|librement|B1|They supported his right to speak freely.|Ils soutinrent son droit à parler librement.
+frequently|fréquemment|B1|I frequently recall my happy childhood.|Je me souviens fréquemment de mon enfance heureuse.
+generally|généralement|B1|We generally drink tea after a meal.|Nous buvons généralement du thé après un repas.
+highly|très, hautement|B1|He is a highly paid man.|C'est un homme très bien payé.
+honestly|honnêtement|B1|Can you honestly imagine that happening?|Peux-tu honnêtement imaginer cela se produire ?
+immediately|immédiatement|B1|We need to do it immediately.|Nous devons le faire immédiatement.
+incredibly|incroyablement|B1|It's incredibly easy to cheat the system.|Il est incroyablement facile de tromper le système.
+indoors|à l'intérieur|B1|The cold weather kept us indoors.|Le temps froid nous a cloués à l'intérieur.
+largely|en grande partie|B1|My success was largely due to luck.|Ma réussite est en grande partie due à la chance.
+lately|dernièrement, ces derniers temps|B1|I don't have much appetite lately.|Je n'ai pas vraiment d'appétit dernièrement.
+least|le moins|B1|Can I at least hug you?|Est-ce que je peux au moins te serrer dans mes bras ?
+meanwhile|pendant ce temps|B1|Meanwhile, I'll set the table.|Pendant ce temps, je mets la table.
+merely|simplement, seulement|B1|She was merely stating a fact.|Elle a seulement constaté un fait.
+more|plus, davantage|B1|I know I can do more.|Je sais que je peux faire plus.
+naturally|naturellement|B1|Is her hair naturally red?|Ses cheveux sont-il naturellement roux ?
+normally|normalement|B1|Normally, I'm not afraid of planes.|Normalement, je n'ai pas peur en avion.
+nowhere|nulle part|B1|I had nowhere else to go.|Je n'avais nulle autre part où aller.
+occasionally|de temps en temps|B1|I study French occasionally.|J'étudie le français de temps en temps.
+officially|officiellement|B1|I'm now officially part of this group.|Je fais maintenant officiellement partie de ce groupe.
+outdoors|dehors, en plein air|B1|It's a lot of fun playing outdoors.|Jouer dehors est très amusant.
+particularly|particulièrement|B1|I don't particularly want to do it.|Je ne veux pas particulièrement le faire.
+personally|personnellement|B1|I want to personally thank you.|Je veux te remercier personnellement.
+politely|poliment|B1|He declined the job-offer very politely.|Il a poliment refusé l'offre d'emploi.
+properly|correctement|B1|Are you brushing your teeth properly?|Te brosses-tu correctement les dents ?
+rapidly|rapidement|B1|I felt my heart beating rapidly.|Je sentais mon cœur battre rapidement.
+relatively|relativement|B1|I live in a relatively safe neighborhood.|Je vis dans un quartier relativement sûr.
+repeatedly|à plusieurs reprises|B1|I've asked you repeatedly to do that.|Je t'ai demandé plusieurs fois de le faire.
+safely|en sécurité, prudemment|B1|The pilot landed the plane safely.|Le pilote a fait atterrir l'avion en toute sécurité.
+secretly|secrètement|B1|He has been secretly in love with her.|Il l'a aimé secrètement.
+severely|gravement, sévèrement|B1|Our ship is severely damaged.|Notre navire est gravement endommagé.
+shortly|bientôt, peu|B1|We'll be back on air shortly.|Nous serons bientôt de retour sur les ondes.
+someplace|quelque part (US)|B1|I've got someplace I need to be.|Il me faut être quelque part.
+sometime|un de ces jours, un jour|B1|I'll pay you a visit sometime.|Je te rendrai visite un de ces jours.
+surely|sûrement|B1|Tom will surely agree.|Tom sera sûrement d'accord.
+surprisingly|étonnamment|B1|Surprisingly, he swims even on cold days.|Étonnamment, il nage même les jours où il fait froid.
+terribly|terriblement|B1|You must be terribly tired.|Tu dois être terriblement fatiguée.
+through|à travers|B1|I can see through your lies.|Je peux voir à travers tes mensonges.
+tightly|fermement|B1|He held on to my hand tightly.|Il tint fermement ma main.
+totally|totalement|B1|I think this is totally absurd.|Je pense que c'est totalement absurde.
+traditionally|traditionnellement|B1|Country people are traditionally suspicious of strangers.|Les gens de la campagne sont traditionnellement soupçonneux envers les étrangers.
+unexpectedly|de façon inattendue|B1|When the door slammed unexpectedly, it startled me.|Quand la porte a claqué de manière inattendue, cela m'a fait sursauter.
+unusually|exceptionnellement|B1|It was unusually cold last night.|Il a fait exceptionnellement froid la nuit dernière.
+whenever|chaque fois que, quand|B1|I work out whenever I can.|Je m'exerce chaque fois que je peux.
+calmly|calmement|B2|We should talk calmly to each other.|Nous devrions discuter calmement !
+considerably|considérablement|B2|Your English has improved considerably.|Ton anglais s'est considérablement amélioré.
+deliberately|délibérément, exprès|B2|She deliberately exposed him to danger.|Elle l'exposa délibérément au danger.
+desperately|désespérément|B2|I desperately need a car.|J'ai désespérément besoin d'une voiture.
+eagerly|avec impatience|B2|I eagerly await your decision.|J'attends votre décision avec une vive impatience.
+exceptionally|exceptionnellement|B2|Last night was exceptionally cold.|La nuit dernière était exceptionnellement froide.
+frankly|franchement|B2|I want you to speak frankly.|Je veux que vous parliez franchement.
+gently|doucement|B2|She laid the child down gently.|Elle coucha doucement l'enfant.
+genuinely|sincèrement|B2|I'm genuinely sorry.|Je suis sincèrement désolé.
+impatiently|impatiemment|B2|He waited impatiently.|Il attendait impatiemment.
+instantly|instantanément|B2|He instantly fell in love with her.|Il tomba instantanément amoureux d'elle.
+literally|littéralement|B2|I took what she said literally.|J'ai interprété ses propos littéralement.
+narrowly|de justesse|B2|He narrowly escaped being run over.|Il manqua de justesse de se faire renverser.
+necessarily|forcément, nécessairement|B2|This work is not necessarily easy.|Ce travail n'est pas forcément facile.
+neither|non plus, aucun des deux|B2|Neither of my parents are alive.|Mes deux parents ne sont plus en vie.
+originally|à l'origine|B2|The room originally had no furniture.|À l'origine, il n'y avait pas de meubles dans la pièce.
+patiently|patiemment|B2|The students listened patiently to the teacher.|Les élèves ont écouté patiemment la maîtresse.
+practically|pratiquement|B2|The job is practically done.|Le travail est pratiquement fait.
+precisely|précisément|B2|That's precisely what I meant.|C'est précisément ce que je voulais dire.
+promptly|rapidement|B2|Tom promptly obeyed.|Tom a rapidement obéi.
+seldom|rarement|B2|He seldom comes to see me.|Il vient rarement me voir.
+separately|séparément|B2|Could you wrap them up separately?|Peux-tu les emballer séparément ?
+significantly|nettement|B2|My office is significantly brighter than yours.|Mon bureau est nettement plus lumineux que le tien.
+somewhat|quelque peu|B2|I was somewhat nervous.|J'étais quelque peu nerveux.
+strictly|strictement|B2|Strictly speaking, the tomato is a fruit.|Strictement parlant, la tomate est un fruit.
+temporarily|temporairement|B2|The apple appeased my hunger temporarily.|La pomme a calmé ma faim temporairement.
+thoroughly|minutieusement|B2|Every detail was planned thoroughly in advance.|Chaque détail a été minutieusement planifié à l'avance.
+though|bien que, pourtant|B2|Though he's rich, he's not happy.|Bien qu'il soit riche, il n'est pas heureux.
+underneath|en dessous|B2|A tuft of hair showed from underneath her cap.|Une touffe de cheveux apparaissait du dessous de sa casquette.
+urgently|d'urgence|B2|I urgently need a job.|J'ai besoin d'un travail, de toute urgence.
+utterly|totalement|B2|The report is utterly false.|Le rapport est totalement inexact.
+beforehand|à l'avance|C1|We prepared snacks beforehand.|Nous préparâmes des en-cas à l'avance.
+instinctively|instinctivement|C1|Tom instinctively jerked his hand away.|Tom retira instinctivement sa main.
+reluctantly|à contrecœur|C1|She went to see him reluctantly.|Elle alla le voir à contrecœur.
+voluntarily|volontairement|C1|I did that voluntarily.|Je l'ai fait volontairement.

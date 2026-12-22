@@ -1,0 +1,167 @@
+# education|École et études|société
+school|école|A1|My daughter loves school.|Ma fille adore l'école.
+teacher|professeur|A1|My English teacher was from Dublin.|Mon prof d'anglais venait de Dublin.
+student|étudiant, élève|A1|She's a medical student.|Elle est étudiante en médecine.
+class|cours, classe|A1|Class starts at nine.|Le cours commence à neuf heures.
+homework|devoirs (indénombrable)|A1|Have you done your homework?|Tu as fait tes devoirs ?
+to study|étudier|A1|I studied law for two years.|J'ai étudié le droit pendant deux ans.
+exam|examen|A1|I have an exam on Thursday.|J'ai un examen jeudi.
+to take an exam|passer un examen (faux ami)|B1|I'm taking an exam tomorrow.|Je passe un examen demain.
+to pass an exam|réussir un examen (faux ami)|B1|I passed my exam!|J'ai réussi mon examen !
+to fail|échouer|A2|He failed his driving test.|Il a raté son permis.
+mark|note (GB)|A2|She got a good mark in maths.|Elle a eu une bonne note en maths.
+to revise|réviser (GB)|B1|I need to revise for the test.|Je dois réviser pour le contrôle.
+to teach|enseigner|A1|He teaches history.|Il enseigne l'histoire.
+primary school|école primaire|A2|We met in primary school.|On s'est connus à l'école primaire.
+secondary school|collège-lycée (GB)|A2|Secondary school starts at eleven.|L'enseignement secondaire commence à onze ans.
+high school|lycée (US)|A2|They were friends in high school.|Ils étaient amis au lycée.
+university|université|A1|I didn't go to university.|Je ne suis pas allé à l'université.
+to graduate|obtenir son diplôme|B1|She graduated in 2015.|Elle a obtenu son diplôme en 2015.
+scholarship|bourse d'études|B2|He won a scholarship to Oxford.|Il a obtenu une bourse pour Oxford.
+tuition fees|frais de scolarité|B2|Tuition fees are very high in the US.|Les frais de scolarité sont très élevés aux États-Unis.
+lecture|cours magistral (faux ami)|B1|The lecture was fascinating.|Le cours était passionnant.
+essay|dissertation, rédaction|B1|I have to write an essay.|Je dois écrire une dissertation.
+subject (school)|matière|A2|Biology was my best subject.|La biologie était ma meilleure matière.
+to learn by heart|apprendre par cœur|B1|We learned the poem by heart.|On a appris le poème par cœur.
+to skip class|sécher les cours|B2|He often skipped class.|Il séchait souvent les cours.
+mistake|erreur|A2|Everyone makes mistakes.|Tout le monde fait des erreurs.
+to correct|corriger|A2|Please correct me if I'm wrong.|Corrigez-moi si je me trompe.
+nursery|crèche, maternelle (GB)|B1|Our son goes to nursery.|Notre fils va à la crèche.
+gifted|doué|B2|She's a gifted musician.|C'est une musicienne douée.
+to drop out|abandonner ses études|B2|He dropped out after one year.|Il a abandonné ses études au bout d'un an.
+# medias|Médias et actualité|société
+news|nouvelles, actualités (singulier)|A2|The news is depressing today.|Les nouvelles sont déprimantes aujourd'hui.
+newspaper|journal|A1|My father reads the newspaper every day.|Mon père lit le journal tous les jours.
+journalist|journaliste|A2|The journalist asked a tough question.|Le journaliste a posé une question difficile.
+headline|gros titre|B2|The story made the headlines.|L'histoire a fait les gros titres.
+article|article|A2|I read an interesting article about sleep.|J'ai lu un article intéressant sur le sommeil.
+to broadcast|diffuser|B2|The match was broadcast live.|Le match a été diffusé en direct.
+channel|chaîne|A2|Change the channel, please.|Change de chaîne, s'il te plaît.
+live|en direct|B1|We watched it live.|On l'a regardé en direct.
+source|source|B1|Always check your sources.|Vérifie toujours tes sources.
+fake news|fausses informations|B1|Fake news spreads quickly.|Les fausses informations se propagent vite.
+to spread rumours|répandre des rumeurs|B2|Stop spreading rumours.|Arrête de répandre des rumeurs.
+event|événement|A2|It was the event of the year.|C'était l'événement de l'année.
+to happen|se passer, arriver|A2|What happened?|Que s'est-il passé ?
+survey|sondage, enquête|B1|According to a survey, people are happier.|Selon un sondage, les gens sont plus heureux.
+according to|selon|B1|According to him, it's impossible.|Selon lui, c'est impossible.
+to announce|annoncer|B1|They announced their engagement.|Ils ont annoncé leurs fiançailles.
+issue (society)|question de société|B2|Housing is a major issue.|Le logement est un problème majeur.
+controversial|controversé|B2|It's a controversial decision.|C'est une décision controversée.
+coverage|couverture médiatique|C1|The election got a lot of coverage.|L'élection a été très couverte par les médias.
+breaking news|flash info|B1|We interrupt this programme for breaking news.|Nous interrompons ce programme pour un flash info.
+podcast|podcast|A2|I'd recommend this podcast.|Je recommande ce podcast.
+# politique|Politique et société|société
+government|gouvernement|B1|The government resigned.|Le gouvernement a démissionné.
+president|président|A2|The president will speak tonight.|Le président s'exprimera ce soir.
+prime minister|premier ministre|B1|The prime minister visited the factory.|Le premier ministre a visité l'usine.
+election|élection|B1|The next election is in spring.|La prochaine élection est au printemps.
+law|loi, droit|B1|It's against the law.|C'est interdit par la loi.
+citizen|citoyen|B1|Every citizen can vote.|Chaque citoyen peut voter.
+right|droit|B1|You have the right to know.|Tu as le droit de savoir.
+freedom|liberté|B1|Freedom of speech is essential.|La liberté d'expression est essentielle.
+equality|égalité|B2|They're fighting for equality.|Ils se battent pour l'égalité.
+policy|politique (mesure)|B2|What's the company's policy on smoking?|Quelle est la politique de l'entreprise sur le tabac ?
+politics|la politique|B1|We never talk about politics at dinner.|On ne parle jamais de politique à table.
+politician|homme ou femme politique|B1|Politicians make a lot of promises.|Les politiciens font beaucoup de promesses.
+party (politics)|parti|B1|Which party do you support?|Quel parti soutiens-tu ?
+left-wing|de gauche|B2|It's a left-wing newspaper.|C'est un journal de gauche.
+right-wing|de droite|B2|He has right-wing opinions.|Il a des opinions de droite.
+to protest|manifester|B1|Thousands protested in the streets.|Des milliers de personnes ont manifesté dans la rue.
+demonstration|manifestation|B2|The demonstration was peaceful.|La manifestation était pacifique.
+war|guerre|A2|The war lasted six years.|La guerre a duré six ans.
+peace|paix|A2|Everyone wants peace.|Tout le monde veut la paix.
+army|armée|B1|He joined the army at twenty.|Il s'est engagé dans l'armée à vingt ans.
+country|pays|A1|How many countries have you visited?|Tu as visité combien de pays ?
+border|frontière|B1|We crossed the border at night.|On a passé la frontière de nuit.
+poverty|pauvreté|B1|Poverty is increasing in big cities.|La pauvreté augmente dans les grandes villes.
+housing|logement|B1|Housing is expensive here.|Le logement est cher ici.
+homeless|sans-abri|B1|They give food to homeless people.|Ils donnent à manger aux sans-abri.
+charity|association caritative|B1|She works for a charity.|Elle travaille pour une association caritative.
+volunteer|bénévole|B1|We need volunteers for the festival.|On a besoin de bénévoles pour le festival.
+immigration|immigration|B1|Immigration was the main topic of the debate.|L'immigration était le sujet principal du débat.
+refugee|réfugié|B1|The town welcomed fifty refugees.|La ville a accueilli cinquante réfugiés.
+unemployment|chômage|B1|Unemployment is falling.|Le chômage baisse.
+inflation|inflation|B2|Inflation hit two percent.|L'inflation a atteint deux pour cent.
+cost of living|coût de la vie|B2|The cost of living keeps rising.|Le coût de la vie ne cesse d'augmenter.
+population|population|B1|The population is ageing.|La population vieillit.
+to belong to|appartenir à|B1|This land belongs to the state.|Ce terrain appartient à l'État.
+red tape|paperasse, lourdeurs administratives|C1|There's too much red tape.|Il y a trop de paperasse.
+# justice|Justice et criminalité|société
+crime|crime, délinquance|B1|Crime is falling in the city.|La délinquance baisse en ville.
+thief|voleur|A2|The thief ran away.|Le voleur s'est enfui.
+to steal|voler, dérober|A2|Someone stole my phone.|Quelqu'un a volé mon téléphone.
+to rob|cambrioler, dévaliser|B1|They robbed a bank.|Ils ont braqué une banque.
+burglar|cambrioleur|B2|The burglar came in through the window.|Le cambrioleur est entré par la fenêtre.
+police officer|policier|A1|A police officer stopped us.|Un policier nous a arrêtés.
+to arrest|arrêter|B1|The police arrested two men.|La police a arrêté deux hommes.
+murder|meurtre|B1|He was accused of murder.|Il a été accusé de meurtre.
+to kill|tuer|A2|The cold killed my plants.|Le froid a tué mes plantes.
+weapon|arme|B1|They never found the weapon.|Ils n'ont jamais retrouvé l'arme.
+gun|arme à feu|A2|It's legal to own a gun there.|C'est légal de posséder une arme là-bas.
+witness|témoin|B1|There were no witnesses.|Il n'y avait pas de témoins.
+evidence|preuves (indénombrable)|B2|There's no evidence against him.|Il n'y a aucune preuve contre lui.
+suspect|suspect|B1|The suspect denied everything.|Le suspect a tout nié.
+lawyer|avocat|B1|You should talk to a lawyer.|Tu devrais parler à un avocat.
+judge|juge|B1|The judge listened carefully.|Le juge a écouté attentivement.
+court|tribunal|B1|The case went to court.|L'affaire est allée au tribunal.
+trial|procès, essai|B2|The trial lasted three weeks.|Le procès a duré trois semaines.
+prison|prison|A2|He spent ten years in prison.|Il a passé dix ans en prison.
+innocent|innocent|B1|She was found innocent.|Elle a été déclarée innocente.
+to sue|poursuivre en justice|B2|He's threatening to sue the company.|Il menace de poursuivre l'entreprise.
+victim|victime|B1|The victim knew her attacker.|La victime connaissait son agresseur.
+fraud|fraude, escroquerie|B2|He went to jail for fraud.|Il est allé en prison pour fraude.
+scam|arnaque|B2|That email is a scam.|Ce mail est une arnaque.
+illegal|illégal|B1|Parking here is illegal.|Il est interdit de se garer ici.
+to allow|autoriser, permettre|B1|Dogs aren't allowed inside.|Les chiens ne sont pas admis à l'intérieur.
+forbidden|interdit|B1|Smoking is strictly forbidden.|Il est strictement interdit de fumer.
+to break the law|enfreindre la loi|B1|He never broke the law.|Il n'a jamais enfreint la loi.
+to get away with|s'en tirer sans être puni|B2|You won't get away with it.|Tu ne t'en tireras pas comme ça.
+# sciences|Sciences et technique|société
+science|science|A2|Science was my favourite subject.|Les sciences étaient ma matière préférée.
+research|recherche (indénombrable)|B1|More research is needed.|Il faut davantage de recherches.
+scientist|scientifique|A2|Scientists have found a new planet.|Des scientifiques ont trouvé une nouvelle planète.
+experiment|expérience (scientifique, faux ami)|B1|The experiment failed.|L'expérience a échoué.
+discovery|découverte|B1|It was an accidental discovery.|C'était une découverte accidentelle.
+to discover|découvrir|A2|She discovered a new species.|Elle a découvert une nouvelle espèce.
+to invent|inventer|A2|Who invented the telephone?|Qui a inventé le téléphone ?
+theory|théorie|B1|In theory, it should work.|En théorie, ça devrait marcher.
+to prove|prouver|B1|Can you prove it?|Peux-tu le prouver ?
+cell|cellule|B2|The human body has billions of cells.|Le corps humain a des milliards de cellules.
+chemistry|chimie|B1|Cooking is basically chemistry.|La cuisine, c'est au fond de la chimie.
+physics|physique|B1|I was terrible at physics.|J'étais nul en physique.
+physicist|physicien (faux ami)|B2|He's a physicist, not a doctor.|Il est physicien, pas médecin.
+physician|médecin (US, faux ami)|B2|Ask your physician for advice.|Demandez conseil à votre médecin.
+engineer|ingénieur|A2|She's a software engineer.|Elle est ingénieure logiciel.
+gravity|gravité|B2|Gravity pulls everything down.|La gravité attire tout vers le bas.
+speed|vitesse|A2|What's the speed of light?|Quelle est la vitesse de la lumière ?
+energy|énergie|A2|I have no energy today.|Je n'ai pas d'énergie aujourd'hui.
+nuclear power|énergie nucléaire|B1|France relies on nuclear power.|La France dépend du nucléaire.
+electricity|électricité|A2|The electricity went off.|L'électricité a été coupée.
+temperature|température|A2|The temperature drops at night.|La température baisse la nuit.
+average|moyenne, moyen|B1|On average, I sleep seven hours.|En moyenne, je dors sept heures.
+amount|quantité, montant|B1|It takes a huge amount of time.|Ça prend énormément de temps.
+rate|taux, rythme|B1|The success rate is ninety percent.|Le taux de réussite est de quatre-vingt-dix pour cent.
+breakthrough|percée, avancée majeure|C1|It's a medical breakthrough.|C'est une avancée médicale majeure.
+universe|univers|B1|The universe is expanding.|L'univers est en expansion.
+# religion|Culture, histoire et croyances|société
+history|histoire (passé)|A1|I love the history of Rome.|J'adore l'histoire de Rome.
+story|histoire (récit)|A1|Tell me a story.|Raconte-moi une histoire.
+tradition|tradition|B1|It's a family tradition.|C'est une tradition familiale.
+custom|coutume|B1|It's a local custom.|C'est une coutume locale.
+culture shock|choc culturel|B1|Moving to Japan was a real culture shock.|Déménager au Japon a été un vrai choc culturel.
+heritage|patrimoine|B2|This building is part of our heritage.|Ce bâtiment fait partie de notre patrimoine.
+ancient|ancien, antique|B1|We visited an ancient temple.|On a visité un temple antique.
+king|roi|A2|The king lived in this palace.|Le roi vivait dans ce palais.
+queen|reine|A2|The queen had seven children.|La reine a eu sept enfants.
+church|église|A1|The bells of the church ring at noon.|Les cloches de l'église sonnent à midi.
+god|dieu|A2|The Greeks believed in many gods.|Les Grecs croyaient en de nombreux dieux.
+faith|foi, confiance|B2|I have faith in you.|J'ai foi en toi.
+to pray|prier|B1|They pray before every meal.|Ils prient avant chaque repas.
+funeral|enterrement|B1|The funeral was very moving.|L'enterrement était très émouvant.
+to be superstitious|être superstitieux|B2|I'm not superstitious.|Je ne suis pas superstitieux.
+ghost|fantôme|B1|Do you believe in ghosts?|Tu crois aux fantômes ?
+luck|chance|A2|Good luck with your exam!|Bonne chance pour ton examen !
+generation|génération|B1|Our generation grew up with the internet.|Notre génération a grandi avec Internet.
+Middle Ages|Moyen Âge|B1|The tower dates from the Middle Ages.|La tour date du Moyen Âge.
+stereotype|stéréotype|B2|That's just a stereotype.|Ce n'est qu'un stéréotype.

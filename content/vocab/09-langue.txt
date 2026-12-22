@@ -1,0 +1,203 @@
+# verbes|Verbes essentiels|langue
+to get|obtenir, devenir, recevoir|A1|I got your message.|J'ai reçu ton message.
+to take|prendre|A1|Take your time.|Prends ton temps.
+to make|faire, fabriquer|A1|I made a cake.|J'ai fait un gâteau.
+to do|faire|A1|What are you doing?|Qu'est-ce que tu fais ?
+to go|aller|A1|Let's go!|Allons-y !
+to come|venir|A1|Come here a second.|Viens ici une seconde.
+to know|savoir, connaître|A1|I know the answer.|Je connais la réponse.
+to want|vouloir|A1|Do you want some coffee?|Tu veux du café ?
+to need|avoir besoin de|A1|I need more time.|J'ai besoin de plus de temps.
+to try|essayer|A1|Try again.|Essaie encore.
+to keep|garder, continuer à|A2|Keep going, you're nearly there.|Continue, tu y es presque.
+to let|laisser, permettre|A2|Let me help you.|Laisse-moi t'aider.
+to leave|partir, quitter, laisser|A1|We leave at noon.|On part à midi.
+to bring|apporter|A1|Bring a bottle of wine.|Apporte une bouteille de vin.
+to put|mettre|A1|Put it on the table.|Mets-le sur la table.
+to find|trouver|A1|I can't find my glasses.|Je ne trouve pas mes lunettes.
+to look for|chercher|A1|I'm looking for the exit.|Je cherche la sortie.
+to seem|sembler|B1|You seem tired.|Tu sembles fatigué.
+to become|devenir|A2|He became a doctor.|Il est devenu médecin.
+to happen to|arriver à|B1|It could happen to anyone.|Ça pourrait arriver à n'importe qui.
+to help|aider|A1|Can you help me with this?|Tu peux m'aider avec ça ?
+to wait for|attendre|A1|Wait for me!|Attends-moi !
+to meet|rencontrer, retrouver|A1|Let's meet at the station.|Retrouvons-nous à la gare.
+to send|envoyer|A1|Send me the address.|Envoie-moi l'adresse.
+to show|montrer|A1|Show me how it works.|Montre-moi comment ça marche.
+to choose|choisir|A2|Choose a card.|Choisis une carte.
+to decide|décider|A2|We decided to stay.|On a décidé de rester.
+to manage to|réussir à|B1|I managed to fix it.|J'ai réussi à le réparer.
+to succeed in|réussir à|B1|She succeeded in convincing them.|Elle a réussi à les convaincre.
+to avoid|éviter|B1|Avoid the motorway today.|Évite l'autoroute aujourd'hui.
+to prevent|empêcher|B1|Nothing can prevent me from going.|Rien ne peut m'empêcher d'y aller.
+to require|nécessiter, exiger|B1|This job requires patience.|Ce travail exige de la patience.
+to provide|fournir|B1|We provide all the equipment.|Nous fournissons tout l'équipement.
+to reach|atteindre, joindre|B1|You can reach me by phone.|Tu peux me joindre par téléphone.
+to raise (question)|soulever|B2|That raises a question.|Cela soulève une question.
+to rise|monter, se lever|B1|The sun rises in the east.|Le soleil se lève à l'est.
+to fall|tomber|A2|He fell off his bike.|Il est tombé de son vélo.
+to grow|grandir, pousser|A2|Tomatoes grow well here.|Les tomates poussent bien ici.
+to build|construire|A2|They built it in two years.|Ils l'ont construit en deux ans.
+to break|casser|A2|Who broke the window?|Qui a cassé la fenêtre ?
+to throw|jeter, lancer|A2|Throw me the ball.|Lance-moi le ballon.
+to hold|tenir|A2|Hold my hand.|Tiens ma main.
+to carry|porter|A2|Can you carry this bag?|Tu peux porter ce sac ?
+to push|pousser|A2|Push the door hard.|Pousse la porte fort.
+to pull|tirer|A2|Pull the handle.|Tire la poignée.
+to hide|cacher|A2|He's hiding something from us.|Il nous cache quelque chose.
+to share|partager|A2|We share a flat.|On partage un appartement.
+to belong|appartenir, être à sa place|B1|I feel like I belong here.|Je me sens à ma place ici.
+to deserve|mériter|B1|You deserve a holiday.|Tu mérites des vacances.
+to compare|comparer|A2|Compare the two prices.|Compare les deux prix.
+to replace|remplacer|B1|We replaced the old sofa.|On a remplacé le vieux canapé.
+to remove|enlever, retirer|B1|Remove the lid carefully.|Retire le couvercle avec précaution.
+to add|ajouter|A2|Add me to the list.|Ajoute-moi à la liste.
+to reduce|réduire|B1|We must reduce costs.|Il faut réduire les coûts.
+to support|soutenir (faux ami)|B1|My friends supported me.|Mes amis m'ont soutenu.
+to affect|affecter, toucher|B1|The strike affects everyone.|La grève touche tout le monde.
+to involve|impliquer|B2|The job involves a lot of travel.|Le poste implique beaucoup de déplacements.
+to allow for|tenir compte de, prévoir|C1|Allow for delays on the road.|Prévoyez des retards sur la route.
+to struggle|avoir du mal, lutter|B1|I struggle with pronunciation.|J'ai du mal avec la prononciation.
+to matter|importer, compter|B1|It doesn't matter.|Ça n'a pas d'importance.
+to last|durer|A2|How long does it last?|Ça dure combien de temps ?
+to bother|déranger, prendre la peine|B1|Sorry to bother you.|Désolé de vous déranger.
+to guess wrong|se tromper en devinant|B1|I guessed wrong again.|J'ai encore mal deviné.
+to pretend|faire semblant (faux ami)|B1|He's pretending to sleep.|Il fait semblant de dormir.
+to gather|rassembler, se réunir|B2|We gathered around the fire.|On s'est rassemblés autour du feu.
+to ensure|s'assurer, garantir|B2|Please ensure the door is closed.|Veuillez vous assurer que la porte est fermée.
+to assess|évaluer|B2|We need to assess the damage.|Il faut évaluer les dégâts.
+to tackle|s'attaquer à (un problème)|B2|Let's tackle the hardest part first.|Attaquons-nous d'abord au plus dur.
+to undermine|saper, miner|C1|It undermines our credibility.|Ça sape notre crédibilité.
+# adjectifs|Adjectifs utiles|langue
+big|grand, gros|A1|It's a big decision.|C'est une grande décision.
+small|petit|A1|The world is small.|Le monde est petit.
+huge|énorme|A2|They have a huge garden.|Ils ont un jardin énorme.
+tiny|minuscule|B1|His flat is tiny.|Son appartement est minuscule.
+easy|facile|A1|That was easy!|C'était facile !
+difficult|difficile|A1|It's a difficult question.|C'est une question difficile.
+tricky|délicat, compliqué|B2|It's a tricky situation.|C'est une situation délicate.
+new|nouveau, neuf|A1|I like your new car.|J'aime ta nouvelle voiture.
+old|vieux, ancien|A1|This is an old photo.|C'est une vieille photo.
+important|important|A1|It's important to me.|C'est important pour moi.
+useful|utile|A2|That's a useful tip.|C'est un conseil utile.
+useless|inutile, nul|B1|This map is useless.|Cette carte ne sert à rien.
+interesting|intéressant|A1|What an interesting idea.|Quelle idée intéressante.
+boring|ennuyeux|A1|The film was boring.|Le film était ennuyeux.
+strange|étrange|A2|I had a strange dream.|J'ai fait un rêve étrange.
+weird|bizarre|B1|That's weird, it worked yesterday.|C'est bizarre, ça marchait hier.
+awesome|génial (familier)|A2|Your new place is awesome!|Ton nouvel appart est génial !
+awful|affreux|B1|The weather was awful.|Le temps était affreux.
+amazing|incroyable, super|A2|The food was amazing.|La nourriture était incroyable.
+terrible|terrible, affreux|A2|I'm terrible with names.|Je suis nul pour retenir les noms.
+similar|semblable|A2|Our jobs are quite similar.|Nos métiers sont assez semblables.
+different|différent|A1|Every day is different.|Chaque jour est différent.
+the same|le même|A1|We have the same phone.|On a le même téléphone.
+possible|possible|A1|Is it possible to pay by card?|C'est possible de payer par carte ?
+likely|probable|B1|It's likely to rain.|Il va probablement pleuvoir.
+unlikely|peu probable|B1|It's unlikely he'll agree.|Il est peu probable qu'il soit d'accord.
+necessary|nécessaire|B1|It's not necessary.|Ce n'est pas nécessaire.
+ready|prêt|A1|Are you ready?|Tu es prêt ?
+full|plein|A1|The bus was full.|Le bus était plein.
+empty|vide|A2|The bottle is empty.|La bouteille est vide.
+heavy|lourd|A2|This box is heavy.|Ce carton est lourd.
+light|léger|A2|I had a light lunch.|J'ai déjeuné léger.
+strong|fort|A1|She's stronger than she looks.|Elle est plus forte qu'elle n'en a l'air.
+weak|faible|B1|The signal is weak here.|Le signal est faible ici.
+fast|rapide, vite|A1|He's a fast learner.|Il apprend vite.
+slow|lent|A1|The internet is slow today.|Internet est lent aujourd'hui.
+wide|large (faux ami)|B1|The road is wide.|La route est large.
+large|grand (faux ami)|A2|They have a large family.|Ils ont une grande famille.
+narrow|étroit|B1|The stairs are very narrow.|L'escalier est très étroit.
+deep|profond|A2|How deep is the pool?|La piscine est profonde de combien ?
+shallow|peu profond, superficiel|B2|The water is shallow here.|L'eau est peu profonde ici.
+safe|sûr, en sécurité|A2|Is it safe to walk here at night?|C'est sûr de marcher ici la nuit ?
+dangerous|dangereux|A2|That road is dangerous.|Cette route est dangereuse.
+convenient|pratique, commode|B1|Online shopping is convenient.|Acheter en ligne, c'est pratique.
+suitable|adapté, convenable|B1|This film isn't suitable for children.|Ce film n'est pas adapté aux enfants.
+wrong|faux, mauvais|A1|You took the wrong bus.|Tu as pris le mauvais bus.
+certain|certain|B1|Are you certain?|Tu en es certain ?
+obvious|évident|B1|The answer is obvious.|La réponse est évidente.
+various|divers|B1|We discussed various options.|On a discuté de diverses options.
+entire|entier|B1|I read the entire book in a day.|J'ai lu le livre entier en une journée.
+whole|tout, entier|A2|I spent the whole day in bed.|J'ai passé toute la journée au lit.
+random|au hasard, sans rapport|B1|He asked me a random question.|Il m'a posé une question sans rapport.
+outstanding|remarquable, en suspens|B2|Her work is outstanding.|Son travail est remarquable.
+thorough|minutieux, approfondi|B2|We need a thorough analysis.|Il nous faut une analyse approfondie.
+relevant|pertinent|B2|Is this relevant to the discussion?|Est-ce pertinent pour la discussion ?
+meaningful|qui a du sens|B2|I want to do meaningful work.|Je veux faire un travail qui a du sens.
+reluctant|réticent|B2|He was reluctant to answer.|Il était réticent à répondre.
+subtle|subtil|C1|There's a subtle difference.|Il y a une différence subtile.
+# adverbes|Adverbes et intensité|langue
+very|très|A1|I'm very tired.|Je suis très fatigué.
+really|vraiment|A1|Do you really think so?|Tu le penses vraiment ?
+quite|assez, plutôt|A2|It's quite cold today.|Il fait assez froid aujourd'hui.
+pretty (adverb)|plutôt, assez|B1|The test was pretty easy.|Le test était plutôt facile.
+too|trop, aussi|A1|It's too late.|C'est trop tard.
+enough|assez|A2|Do we have enough chairs?|On a assez de chaises ?
+almost|presque|A2|We're almost there.|On y est presque.
+hardly|à peine (faux ami de « hard »)|B2|I hardly know him.|Je le connais à peine.
+hard|dur, avec acharnement|A2|She works hard.|Elle travaille dur.
+slightly|légèrement|B1|It's slightly different.|C'est légèrement différent.
+far (comparison)|bien, nettement|B2|This one is far better.|Celui-ci est bien meilleur.
+definitely|sans aucun doute|B1|I'll definitely come back.|Je reviendrai, c'est sûr.
+probably|probablement|A2|He's probably asleep.|Il dort probablement.
+maybe|peut-être|A1|Maybe next time.|Peut-être la prochaine fois.
+perhaps|peut-être (soutenu)|A2|Perhaps we should wait.|Peut-être devrions-nous attendre.
+especially|surtout|B1|I love fruit, especially peaches.|J'adore les fruits, surtout les pêches.
+mainly|principalement|B1|I mainly work with Germans.|Je travaille principalement avec des Allemands.
+basically|en gros, au fond|B1|Basically, we have no choice.|En gros, on n'a pas le choix.
+obviously|évidemment|B1|Obviously, he's lying.|Évidemment, il ment.
+apparently|apparemment|B1|Apparently, they broke up.|Apparemment, ils ont rompu.
+hopefully|avec un peu de chance|B1|Hopefully, it won't rain.|Avec un peu de chance, il ne pleuvra pas.
+unfortunately|malheureusement|A2|Unfortunately, I can't come.|Malheureusement, je ne peux pas venir.
+fortunately|heureusement|B1|Fortunately, nobody was hurt.|Heureusement, personne n'a été blessé.
+suddenly|soudain|A2|Suddenly, the lights went out.|Soudain, les lumières se sont éteintes.
+carefully|soigneusement|A2|Read the instructions carefully.|Lis attentivement les instructions.
+on purpose|exprès|B1|He did it on purpose.|Il l'a fait exprès.
+by accident|par accident|B1|I broke it by accident.|Je l'ai cassé par accident.
+at least|au moins|A2|It costs at least a hundred euros.|Ça coûte au moins cent euros.
+anyway|bref, de toute façon|A2|Anyway, let's move on.|Bref, passons à la suite.
+instead|à la place|B1|Let's stay home instead.|Restons plutôt à la maison.
+together|ensemble|A1|We work well together.|On travaille bien ensemble.
+alone|seul|A2|I live alone.|Je vis seul.
+abruptly|brusquement|C1|The meeting ended abruptly.|La réunion s'est terminée brusquement.
+roughly|à peu près|B2|It takes roughly two hours.|Ça prend à peu près deux heures.
+somehow|d'une manière ou d'une autre|B2|We'll manage somehow.|On y arrivera d'une manière ou d'une autre.
+otherwise|sinon|B1|Hurry up, otherwise we'll be late.|Dépêche-toi, sinon on sera en retard.
+# connecteurs|Connecteurs et structure du discours|langue
+because|parce que|A1|I stayed because I was tired.|Je suis resté parce que j'étais fatigué.
+so|donc, alors|A1|It was late, so we left.|Il était tard, donc on est partis.
+but|mais|A1|It's small but nice.|C'est petit mais sympa.
+although|bien que|B1|Although it was raining, we went out.|Bien qu'il pleuve, on est sortis.
+even though|même si, bien que|B1|I like him even though he's strange.|Je l'aime bien même s'il est bizarre.
+even if|même si (hypothèse)|B1|I'll go even if it rains.|J'irai même s'il pleut.
+however|cependant|B1|However, there's one problem.|Cependant, il y a un problème.
+despite|malgré|B1|We won despite the injuries.|On a gagné malgré les blessures.
+in spite of|en dépit de|B2|In spite of the noise, I slept well.|En dépit du bruit, j'ai bien dormi.
+whereas|alors que, tandis que|B2|She loves cities, whereas I prefer nature.|Elle adore les villes, alors que je préfère la nature.
+on the one hand|d'un côté|B2|On the one hand, it's cheap.|D'un côté, ce n'est pas cher.
+on the other hand|de l'autre côté|B1|On the other hand, it's far away.|De l'autre côté, c'est loin.
+therefore|par conséquent|B1|Therefore, we must act now.|Par conséquent, nous devons agir maintenant.
+as a result|en conséquence|B1|As a result, the flight was cancelled.|En conséquence, le vol a été annulé.
+due to|en raison de|B1|The delay was due to snow.|Le retard était dû à la neige.
+thanks to|grâce à|A2|Thanks to you, we finished on time.|Grâce à toi, on a fini à temps.
+in order to|afin de|B1|In order to improve, you must practise.|Afin de progresser, il faut pratiquer.
+so that|pour que|B1|Speak louder so that everyone can hear.|Parle plus fort pour que tout le monde entende.
+unless|à moins que|B1|I'll walk unless it rains.|J'irai à pied à moins qu'il ne pleuve.
+as long as|tant que, du moment que|B1|You can stay as long as you're quiet.|Tu peux rester tant que tu es silencieux.
+provided that|à condition que|B2|We'll go provided that everyone agrees.|On ira à condition que tout le monde soit d'accord.
+in case|au cas où|B1|Take a jacket in case it gets cold.|Prends une veste au cas où il ferait froid.
+whether|si (oui ou non)|B1|I don't know whether to go or stay.|Je ne sais pas si je dois partir ou rester.
+moreover|de plus|B2|Moreover, it's cheaper.|De plus, c'est moins cher.
+besides|d'ailleurs, en plus|B1|I'm tired. Besides, it's late.|Je suis fatigué. En plus, il est tard.
+first of all|tout d'abord|A2|First of all, thank you for coming.|Tout d'abord, merci d'être venus.
+finally|enfin|A2|Finally, let's talk about the budget.|Enfin, parlons du budget.
+for instance|par exemple|B1|Take Spain, for instance.|Prenons l'Espagne, par exemple.
+such as|tel que, comme|B1|I like sports such as tennis.|J'aime les sports comme le tennis.
+in other words|autrement dit|B1|In other words, the answer is no.|Autrement dit, la réponse est non.
+as well as|ainsi que|B1|She speaks Italian as well as English.|Elle parle italien ainsi qu'anglais.
+instead of|au lieu de|B1|Let's walk instead of driving.|Marchons au lieu de prendre la voiture.
+except|sauf|A2|Everyone came except Paul.|Tout le monde est venu sauf Paul.
+regardless of|quel que soit|C1|We'll go regardless of the weather.|On ira quel que soit le temps.
+nevertheless|néanmoins|B2|It was hard; nevertheless, we succeeded.|C'était dur ; néanmoins, on a réussi.
+as for|quant à|B2|As for me, I'm staying here.|Quant à moi, je reste ici.

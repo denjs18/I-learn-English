@@ -1,0 +1,349 @@
+# bureau|Au bureau|travail
+job|travail, emploi|A1|I love my job.|J'adore mon travail.
+colleague|collègue|A1|I had lunch with a colleague.|J'ai déjeuné avec un collègue.
+boss|patron, chef|A1|My boss is on holiday.|Mon chef est en vacances.
+employee|employé|A2|The company has two hundred employees.|L'entreprise a deux cents employés.
+company|entreprise|A1|She works for a small company.|Elle travaille pour une petite entreprise.
+department|service|A2|He works in the sales department.|Il travaille au service commercial.
+head office|siège social|B1|The head office is in Toulouse.|Le siège social est à Toulouse.
+to work from home|télétravailler|A2|I work from home on Fridays.|Je télétravaille le vendredi.
+open-plan office|open space|B2|It's noisy in an open-plan office.|C'est bruyant dans un open space.
+desk|bureau (meuble)|A1|There's a mountain of paper on my desk.|Il y a une montagne de papiers sur mon bureau.
+stapler|agrafeuse|B2|Who took my stapler?|Qui a pris mon agrafeuse ?
+printer|imprimante|A2|The printer is jammed again.|L'imprimante est encore bloquée.
+file|fichier, dossier|A2|I can't open the file.|Je n'arrive pas à ouvrir le fichier.
+folder|dossier|A2|Save it in the shared folder.|Enregistre-le dans le dossier partagé.
+report|rapport|A2|The report is due tomorrow.|Le rapport est à rendre demain.
+task|tâche|A2|This task will take two days.|Cette tâche prendra deux jours.
+workload|charge de travail|B2|My workload has doubled.|Ma charge de travail a doublé.
+to be in charge of|être responsable de|B1|She's in charge of recruitment.|Elle est responsable du recrutement.
+to deal with|s'occuper de, gérer|B1|I'll deal with it this afternoon.|Je m'en occupe cet après-midi.
+to handle|gérer, prendre en charge|B1|Can you handle this request?|Tu peux gérer cette demande ?
+to achieve|accomplir, atteindre|B1|We achieved our goals.|On a atteint nos objectifs.
+to be behind schedule|être en retard sur le planning|B2|The project is behind schedule.|Le projet est en retard sur le planning.
+to be ahead of schedule|être en avance sur le planning|B2|We're two weeks ahead of schedule.|On a deux semaines d'avance sur le planning.
+to meet a deadline|respecter un délai|B1|We worked late to meet the deadline.|On a travaillé tard pour respecter le délai.
+overtime|heures supplémentaires|B1|He does a lot of overtime.|Il fait beaucoup d'heures supplémentaires.
+day off|jour de congé|A2|I'm taking a day off on Monday.|Je prends un jour de congé lundi.
+sick leave|arrêt maladie|B1|He's on sick leave.|Il est en arrêt maladie.
+to be on leave|être en congé|B1|She's on leave until the tenth.|Elle est en congé jusqu'au dix.
+business trip|voyage d'affaires|A2|I'm on a business trip in Hamburg.|Je suis en déplacement à Hambourg.
+break|pause|A1|Let's take a ten-minute break.|Faisons une pause de dix minutes.
+shift|équipe, poste (horaire)|B1|He's working the night shift.|Il est de nuit.
+training|formation (faux ami)|A2|I'm attending a safety training this week.|Je suis une formation sécurité cette semaine.
+skill|compétence|A2|Communication is a key skill.|La communication est une compétence clé.
+to improve|améliorer, s'améliorer|A2|Your English is improving.|Ton anglais s'améliore.
+feedback|retour, avis|B1|Thanks for your feedback.|Merci pour ton retour.
+teamwork|travail d'équipe|B1|Good teamwork makes the difference.|Un bon travail d'équipe fait la différence.
+demanding|exigeant|B2|It's a demanding but interesting job.|C'est un travail exigeant mais intéressant.
+rewarding|gratifiant|B2|Teaching is very rewarding.|Enseigner est très gratifiant.
+to juggle|jongler (avec plusieurs choses)|B2|I'm juggling three projects.|Je jongle entre trois projets.
+to be snowed under|être débordé|C1|I'm snowed under this week.|Je suis débordé cette semaine.
+to be swamped|crouler sous le travail|B2|Sorry, I'm swamped right now.|Désolé, je croule sous le travail en ce moment.
+to delegate|déléguer|B2|You need to learn to delegate.|Tu dois apprendre à déléguer.
+# reunions|Réunions|travail
+meeting|réunion|A1|The meeting starts in five minutes.|La réunion commence dans cinq minutes.
+agenda|ordre du jour (faux ami)|B1|What's on the agenda?|Qu'y a-t-il à l'ordre du jour ?
+to attend|assister à (faux ami)|B1|I can't attend the meeting.|Je ne peux pas assister à la réunion.
+minutes|compte rendu|B2|Who's taking the minutes?|Qui rédige le compte rendu ?
+to chair a meeting|présider une réunion|B2|Anna will chair the meeting.|Anna présidera la réunion.
+to postpone|reporter|B1|Let's postpone the meeting until Monday.|Reportons la réunion à lundi.
+to bring forward|avancer (une date)|B2|Can we bring the meeting forward?|On peut avancer la réunion ?
+to reschedule|reprogrammer|B2|We need to reschedule the call.|Il faut reprogrammer l'appel.
+to join|rejoindre|A2|Sorry, I joined late.|Désolé, j'ai rejoint en retard.
+to share your screen|partager son écran|B1|Can you share your screen?|Tu peux partager ton écran ?
+You're on mute|Ton micro est coupé|A2|Tom, you're on mute.|Tom, ton micro est coupé.
+Can you hear me?|Vous m'entendez ?|A1|Hello, can you hear me?|Allô, vous m'entendez ?
+You're breaking up|Ça coupe|B1|Sorry, you're breaking up.|Désolé, ça coupe.
+to go over|passer en revue|B1|Let's go over the main points.|Passons en revue les points principaux.
+to wrap up|conclure|B2|Let's wrap up, we're out of time.|Concluons, on n'a plus de temps.
+to sum up|résumer|B1|To sum up, we need more time.|Pour résumer, il nous faut plus de temps.
+action item|action à mener|B2|Let's list the action items.|Listons les actions à mener.
+next steps|prochaines étapes|B1|What are the next steps?|Quelles sont les prochaines étapes ?
+to follow up on|donner suite à, relancer|B2|I'll follow up on this by email.|Je donnerai suite par mail.
+to raise a point|soulever un point|B2|I'd like to raise a point here.|J'aimerais soulever un point ici.
+to clarify|clarifier|B1|Could you clarify that?|Pourriez-vous clarifier ce point ?
+to reach an agreement|parvenir à un accord|B2|We finally reached an agreement.|Nous sommes enfin parvenus à un accord.
+to be on the same page|être sur la même longueur d'onde|B2|I want to make sure we're on the same page.|Je veux m'assurer qu'on est sur la même longueur d'onde.
+to get back to someone|revenir vers quelqu'un|B1|I'll get back to you tomorrow.|Je reviens vers vous demain.
+to keep someone posted|tenir quelqu'un au courant|B2|Keep me posted.|Tiens-moi au courant.
+to touch base|faire le point|C1|Let's touch base next week.|Faisons le point la semaine prochaine.
+to take the floor|prendre la parole|C1|I'd like to take the floor for a minute.|J'aimerais prendre la parole une minute.
+slide|diapositive|A2|Next slide, please.|Diapo suivante, s'il vous plaît.
+presentation|présentation|A2|My presentation lasts fifteen minutes.|Ma présentation dure quinze minutes.
+to highlight|mettre en avant|B2|I'd like to highlight two figures.|J'aimerais mettre en avant deux chiffres.
+to elaborate|développer (une idée)|B2|Could you elaborate on that?|Pourriez-vous développer ?
+off topic|hors sujet|B2|We're getting off topic.|On sort du sujet.
+time-boxed|limité dans le temps|C1|The discussion is time-boxed to ten minutes.|La discussion est limitée à dix minutes.
+attendee|participant|B2|All attendees received the slides.|Tous les participants ont reçu les diapos.
+brainstorming|remue-méninges|B1|We had a brainstorming session.|On a fait une séance de remue-méninges.
+to vote|voter|B1|Let's vote on it.|Votons.
+# mails|E-mails et téléphone|travail
+attachment|pièce jointe|B1|Please see the attachment.|Veuillez consulter la pièce jointe.
+to attach|joindre|B1|I forgot to attach the file.|J'ai oublié de joindre le fichier.
+to forward|transférer|B1|Could you forward me his email?|Tu pourrais me transférer son mail ?
+to reply|répondre|A2|She replied within minutes.|Elle a répondu en quelques minutes.
+subject|objet, sujet|A2|Put the reference in the subject.|Mettez la référence en objet.
+Dear Sir or Madam|Madame, Monsieur|B1|Dear Sir or Madam, I am writing to complain.|Madame, Monsieur, je vous écris pour me plaindre.
+Best regards|Cordialement|A2|Best regards, Emma.|Cordialement, Emma.
+Kind regards|Bien cordialement|B1|Kind regards, and have a nice weekend.|Bien cordialement, et bon week-end.
+Please find attached|Veuillez trouver ci-joint|B1|Please find attached the updated version.|Veuillez trouver ci-joint la version mise à jour.
+as soon as possible|dès que possible|A2|Please reply as soon as possible.|Merci de répondre dès que possible.
+at your earliest convenience|dès que cela vous sera possible|C1|Please call me at your earliest convenience.|Merci de m'appeler dès que cela vous sera possible.
+regarding|concernant|B1|I'm writing regarding your order.|Je vous écris concernant votre commande.
+further to|suite à|B2|Further to our call, here is the quote.|Suite à notre appel, voici le devis.
+to let someone know|tenir informé, dire|A2|Let me know if you need anything.|Dis-moi si tu as besoin de quelque chose.
+I look forward to hearing from you|Dans l'attente de votre réponse|B1|I look forward to hearing from you soon.|Dans l'attente de votre réponse prochaine.
+to hang up|raccrocher|B1|Don't hang up!|Ne raccrochez pas !
+to call back|rappeler|A2|Can I call you back?|Je peux te rappeler ?
+to put someone through|passer quelqu'un (au téléphone)|B2|I'll put you through to accounting.|Je vous passe la comptabilité.
+to hold the line|patienter en ligne|B1|Hold the line, please.|Ne quittez pas, s'il vous plaît.
+voicemail|messagerie vocale|B1|I left a message on your voicemail.|J'ai laissé un message sur ta messagerie.
+to leave a message|laisser un message|A2|Would you like to leave a message?|Voulez-vous laisser un message ?
+Who's calling?|C'est de la part de qui ?|A2|May I ask who's calling?|Puis-je savoir qui est à l'appareil ?
+Speaking|Lui-même, elle-même (au téléphone)|B1|Is that Mr Hall? Speaking.|Monsieur Hall ? Lui-même.
+wrong number|faux numéro|A2|You have the wrong number.|Vous vous êtes trompé de numéro.
+at sign|arobase|B1|It's marie dot petit, at sign, mail dot com.|C'est marie point petit, arobase, mail point com.
+hyphen|trait d'union, tiret|B2|There's a hyphen between the two words.|Il y a un trait d'union entre les deux mots.
+to cc someone|mettre quelqu'un en copie|B1|Please cc me on that email.|Mets-moi en copie de ce mail.
+heads-up|avertissement, info à l'avance|B2|Just a heads-up, the office closes early.|Pour info, le bureau ferme plus tôt.
+reminder|rappel|B1|This is a friendly reminder.|Ceci est un petit rappel.
+inconvenience|gêne, désagrément|B2|Sorry for the inconvenience.|Désolé pour la gêne occasionnée.
+# carriere|Carrière et recrutement|travail
+to apply for|postuler à|B1|I applied for three jobs.|J'ai postulé à trois emplois.
+application|candidature, application|B1|Your application has been received.|Votre candidature a été reçue.
+CV|CV|A2|Keep your CV on one page.|Limite ton CV à une page.
+cover letter|lettre de motivation|B1|He forgot to include a cover letter.|Il a oublié de joindre une lettre de motivation.
+job interview|entretien d'embauche|A2|I have a job interview tomorrow.|J'ai un entretien d'embauche demain.
+to hire|embaucher|B1|They're hiring engineers.|Ils embauchent des ingénieurs.
+to fire|renvoyer|B1|He was fired without warning.|Il a été renvoyé sans préavis.
+to be laid off|être licencié (économique)|B2|Two hundred workers were laid off.|Deux cents salariés ont été licenciés.
+to resign|démissionner|B1|She resigned last week.|Elle a démissionné la semaine dernière.
+to quit|quitter, démissionner|B1|I'm thinking of quitting my job.|Je pense à démissionner.
+to retire|prendre sa retraite|B1|My father retired at sixty-two.|Mon père a pris sa retraite à soixante-deux ans.
+retirement|retraite|B1|He's saving for his retirement.|Il économise pour sa retraite.
+salary|salaire|A2|The salary is negotiable.|Le salaire est négociable.
+wage|salaire (horaire, hebdomadaire)|B1|The minimum wage went up.|Le salaire minimum a augmenté.
+pay rise|augmentation de salaire (GB)|B1|I asked for a pay rise.|J'ai demandé une augmentation.
+bonus|prime|B1|We get a bonus at Christmas.|On a une prime à Noël.
+to be promoted|être promu|B1|She was promoted to team leader.|Elle a été promue chef d'équipe.
+career|carrière|A2|He started his career as a technician.|Il a commencé sa carrière comme technicien.
+experience|expérience|A2|I have ten years of experience.|J'ai dix ans d'expérience.
+degree (university)|diplôme universitaire|B1|She has a degree in chemistry.|Elle a un diplôme de chimie.
+internship|stage (faux ami)|B1|I did an internship in London.|J'ai fait un stage à Londres.
+apprenticeship|apprentissage, alternance|B2|He learned the trade through an apprenticeship.|Il a appris le métier en apprentissage.
+self-employed|indépendant, à son compte|B2|I've been self-employed for two years.|Je suis à mon compte depuis deux ans.
+unemployed|au chômage|B1|He was unemployed for a year.|Il a été au chômage pendant un an.
+full-time|à temps plein|A2|It's a full-time position.|C'est un poste à temps plein.
+part-time|à temps partiel|A2|She works part-time.|Elle travaille à temps partiel.
+permanent contract|CDI|B2|I finally got a permanent contract.|J'ai enfin eu un CDI.
+trial period|période d'essai|B2|The trial period lasts three months.|La période d'essai dure trois mois.
+strength|point fort, force|B1|What are your strengths?|Quels sont vos points forts ?
+weakness|point faible|B1|My main weakness is impatience.|Mon principal défaut est l'impatience.
+background|parcours, contexte|B1|Tell me about your background.|Parlez-moi de votre parcours.
+to be qualified|être qualifié|B1|You're more than qualified for this job.|Vous êtes plus que qualifié pour ce poste.
+work-life balance|équilibre vie pro-vie perso|B2|Work-life balance matters to me.|L'équilibre vie pro-vie perso compte pour moi.
+team leader|chef d'équipe|B1|Our team leader is very organised.|Notre chef d'équipe est très organisé.
+staff|personnel|B1|The staff are very welcoming.|Le personnel est très accueillant.
+human resources|ressources humaines|B1|Contact human resources about your contract.|Contacte les ressources humaines pour ton contrat.
+to climb the ladder|gravir les échelons|C1|She climbed the ladder quickly.|Elle a vite gravi les échelons.
+# projet|Gestion de projet|travail
+project|projet|A2|The project started in January.|Le projet a commencé en janvier.
+to launch|lancer|B1|We're launching the product in May.|On lance le produit en mai.
+milestone|jalon, étape clé|B2|We reached an important milestone.|On a franchi une étape importante.
+scope|périmètre|B2|That's out of scope.|C'est hors périmètre.
+requirement|exigence|B1|The product meets all the requirements.|Le produit répond à toutes les exigences.
+stakeholder|partie prenante|B2|We must inform all stakeholders.|Il faut informer toutes les parties prenantes.
+deliverable|livrable|B2|The first deliverable is a prototype.|Le premier livrable est un prototype.
+budget|budget|B1|We're over budget.|On a dépassé le budget.
+resources|ressources|B1|We don't have enough resources.|On n'a pas assez de ressources.
+to allocate|allouer|C1|We allocated two engineers to the task.|On a alloué deux ingénieurs à la tâche.
+risk|risque|B1|There's a risk of delay.|Il y a un risque de retard.
+to mitigate|atténuer|C1|How can we mitigate this risk?|Comment atténuer ce risque ?
+delay|retard|B1|The delay is due to a supplier.|Le retard est dû à un fournisseur.
+bottleneck|goulot d'étranglement|C1|Testing is the bottleneck.|Les tests sont le goulot d'étranglement.
+to prioritise|prioriser|B2|We need to prioritise these tasks.|Il faut prioriser ces tâches.
+to track|suivre|B1|We track progress every week.|On suit l'avancement chaque semaine.
+progress|progrès, avancement (indénombrable)|B1|We've made a lot of progress.|On a beaucoup avancé.
+to complete|terminer, achever|B1|Phase one is completed.|La phase un est terminée.
+to implement|mettre en œuvre|B2|We'll implement the change in June.|On mettra en œuvre le changement en juin.
+to carry out|réaliser, mener|B1|They carried out a survey.|Ils ont mené une enquête.
+to set up|mettre en place|B1|I'll set up a meeting.|Je vais organiser une réunion.
+goal|objectif|A2|Our goal is to finish by June.|Notre objectif est de finir d'ici juin.
+target|cible, objectif chiffré|B1|We missed our target by two percent.|On a manqué notre objectif de deux pour cent.
+to estimate|estimer|B2|It's hard to estimate the cost.|C'est difficile d'estimer le coût.
+timeline|calendrier, chronologie|B2|Is the timeline realistic?|Le calendrier est-il réaliste ?
+workaround|solution de contournement|C1|We found a temporary workaround.|On a trouvé un contournement temporaire.
+root cause|cause racine|B2|We need to find the root cause.|Il faut trouver la cause racine.
+lessons learned|retour d'expérience|B2|Let's write down the lessons learned.|Notons le retour d'expérience.
+kick-off meeting|réunion de lancement|B2|The kick-off meeting is on Tuesday.|La réunion de lancement est mardi.
+to roll out|déployer|B2|We'll roll it out in three phases.|On le déploiera en trois phases.
+to be on track|être sur la bonne voie|B2|Everything is on track.|Tout se passe comme prévu.
+to go live|être mis en service|B2|The new system goes live on Monday.|Le nouveau système est mis en service lundi.
+trade-off|compromis|C1|There's a trade-off between cost and quality.|Il y a un compromis entre coût et qualité.
+feasible|faisable|B2|Is it technically feasible?|Est-ce techniquement faisable ?
+approval|validation, approbation|B2|We're waiting for approval.|On attend la validation.
+to sign off|valider officiellement|C1|The client signed off the design.|Le client a validé la conception.
+# affaires|Business et finance|travail
+business|entreprise, affaires|A2|She runs her own business.|Elle dirige sa propre entreprise.
+to run a business|gérer une entreprise|B1|Running a business is exhausting.|Gérer une entreprise est épuisant.
+profit|bénéfice|B1|They made a huge profit.|Ils ont fait un énorme bénéfice.
+loss|perte|B1|The company announced a loss.|L'entreprise a annoncé une perte.
+turnover|chiffre d'affaires (GB), rotation du personnel|B2|Turnover increased by ten percent.|Le chiffre d'affaires a augmenté de dix pour cent.
+revenue|recettes, revenus|B2|Most of our revenue comes from exports.|L'essentiel de nos recettes vient de l'export.
+expense|dépense, frais|B1|Keep your travel expenses under control.|Maîtrisez vos frais de déplacement.
+invoice|facture|B1|The invoice hasn't been paid.|La facture n'a pas été payée.
+quote|devis|B2|Can you send me a quote?|Pouvez-vous m'envoyer un devis ?
+supplier|fournisseur|B1|We changed suppliers last year.|On a changé de fournisseur l'an dernier.
+purchase|achat|B1|Keep proof of purchase.|Conservez la preuve d'achat.
+to deliver|livrer|A2|They deliver within two days.|Ils livrent sous deux jours.
+shipping|expédition, livraison|B1|Shipping is free above fifty euros.|La livraison est gratuite à partir de cinquante euros.
+stock|stock|B1|This model is out of stock.|Ce modèle est en rupture de stock.
+market|marché|A2|The Asian market is growing fast.|Le marché asiatique croît vite.
+market share|part de marché|B2|We're gaining market share.|On gagne des parts de marché.
+competitor|concurrent|B1|Our competitors are cheaper.|Nos concurrents sont moins chers.
+competitive|compétitif, concurrentiel|B1|It's a very competitive market.|C'est un marché très concurrentiel.
+growth|croissance|B1|Growth is slowing down.|La croissance ralentit.
+to increase|augmenter|B1|Sales increased last month.|Les ventes ont augmenté le mois dernier.
+to decrease|diminuer|B1|Costs have decreased.|Les coûts ont diminué.
+to drop|chuter, baisser|B1|Prices dropped sharply.|Les prix ont fortement chuté.
+to invest|investir|B1|They invested in new machines.|Ils ont investi dans de nouvelles machines.
+share|action (bourse)|B2|He sold all his shares.|Il a vendu toutes ses actions.
+stock market|bourse|B2|The stock market crashed.|La bourse s'est effondrée.
+loan|prêt|B1|We took out a loan.|On a fait un prêt.
+interest rate|taux d'intérêt|B2|Interest rates are rising.|Les taux d'intérêt montent.
+tax|impôt, taxe|B1|Is tax included?|Les taxes sont-elles incluses ?
+bankrupt|en faillite|B2|The airline went bankrupt.|La compagnie aérienne a fait faillite.
+to merge|fusionner|B2|The two banks merged.|Les deux banques ont fusionné.
+to negotiate|négocier|B1|We negotiated a better price.|On a négocié un meilleur prix.
+deal|accord, affaire|B1|It's a deal!|Marché conclu !
+contract|contrat|B1|Read the contract before you sign.|Lis le contrat avant de signer.
+to sign|signer|A2|Sign here, please.|Signez ici, s'il vous plaît.
+win-win|gagnant-gagnant|B2|It's a win-win situation.|C'est une situation gagnant-gagnant.
+marketing campaign|campagne marketing|B1|The marketing campaign was a success.|La campagne marketing a été un succès.
+advertising|publicité (secteur)|B1|They spend millions on advertising.|Ils dépensent des millions en publicité.
+advert|publicité (GB)|B1|I saw your advert online.|J'ai vu votre annonce en ligne.
+to target|cibler|B2|We're targeting young parents.|On cible les jeunes parents.
+wholesale|vente en gros|C1|They sell wholesale only.|Ils ne vendent qu'en gros.
+retail|vente au détail|B2|She works in retail.|Elle travaille dans la vente au détail.
+start-up|jeune entreprise|B1|He left the bank to join a start-up.|Il a quitté la banque pour rejoindre une start-up.
+break-even point|seuil de rentabilité|C1|We'll reach break-even point next year.|On atteindra le seuil de rentabilité l'an prochain.
+# industrie|Industrie et qualité|travail
+factory|usine|A2|The factory runs day and night.|L'usine tourne jour et nuit.
+plant|usine, site industriel|B1|The plant employs a thousand people.|Le site emploie mille personnes.
+assembly line|chaîne d'assemblage|B2|The assembly line has stopped.|La chaîne d'assemblage s'est arrêtée.
+to manufacture|fabriquer|B2|These parts are manufactured in Spain.|Ces pièces sont fabriquées en Espagne.
+part|pièce|B1|We're waiting for a spare part.|On attend une pièce de rechange.
+spare part|pièce de rechange|B2|Order the spare part today.|Commande la pièce de rechange aujourd'hui.
+warehouse|entrepôt|B2|The boxes are in the warehouse.|Les cartons sont dans l'entrepôt.
+supply chain|chaîne d'approvisionnement|B2|The supply chain was disrupted.|La chaîne d'approvisionnement a été perturbée.
+shortage|pénurie|B2|There's a shortage of components.|Il y a une pénurie de composants.
+raw material|matière première|B2|The cost of raw materials went up.|Le coût des matières premières a augmenté.
+steel|acier|B1|The frame is made of steel.|Le cadre est en acier.
+aluminium|aluminium|B1|Aluminium is light and strong.|L'aluminium est léger et résistant.
+wood|bois|A2|The table is made of solid wood.|La table est en bois massif.
+plastic|plastique|A2|It's only cheap plastic.|Ce n'est que du plastique bas de gamme.
+welding|soudure|B2|Welding requires a lot of precision.|La soudure demande beaucoup de précision.
+machine|machine|A2|This machine cuts metal.|Cette machine coupe le métal.
+to operate|faire fonctionner|B2|Do you know how to operate this machine?|Tu sais faire fonctionner cette machine ?
+maintenance|maintenance|B2|The lift is under maintenance.|L'ascenseur est en maintenance.
+quality control|contrôle qualité|B1|Every part goes through quality control.|Chaque pièce passe au contrôle qualité.
+to check|vérifier|A1|Check the pressure first.|Vérifie d'abord la pression.
+defect|défaut|B2|We found a defect in the coating.|On a trouvé un défaut dans le revêtement.
+faulty|défectueux|B2|The faulty part was replaced.|La pièce défectueuse a été remplacée.
+failure|panne, échec|B1|An engine failure is extremely rare.|Une panne moteur est extrêmement rare.
+to comply with|se conformer à|B2|The product complies with the standard.|Le produit est conforme à la norme.
+standard|norme|B1|European standards are strict.|Les normes européennes sont strictes.
+safety|sécurité (des personnes)|B1|Safety is our top priority.|La sécurité est notre priorité absolue.
+security|sûreté (protection)|B1|Airport security was slow today.|Les contrôles de sûreté à l'aéroport étaient lents aujourd'hui.
+hazard|danger|B2|Loose cables are a hazard.|Les câbles qui traînent sont un danger.
+helmet|casque (de protection)|B1|Wear a helmet on site.|Portez un casque sur le chantier.
+measurement|mesure|B2|The measurements must be accurate.|Les mesures doivent être précises.
+accurate|précis, exact|B1|Is this information accurate?|Cette information est-elle exacte ?
+to measure|mesurer|A2|Measure twice, cut once.|Mesure deux fois, coupe une fois.
+width|largeur|B1|What's the width of the door?|Quelle est la largeur de la porte ?
+height|hauteur|B1|Adjust the height of the chair.|Règle la hauteur de la chaise.
+length|longueur|B1|The length is two metres.|La longueur est de deux mètres.
+depth|profondeur|B1|Check the depth of the water.|Vérifie la profondeur de l'eau.
+weight|poids|A2|What's the maximum weight?|Quel est le poids maximum ?
+process|processus, procédé|B1|The process takes three days.|Le processus prend trois jours.
+efficient|efficace (rendement)|B1|The new engine is more efficient.|Le nouveau moteur est plus efficace.
+to upgrade|améliorer, mettre à niveau|B1|We upgraded the equipment.|On a modernisé l'équipement.
+blueprint|plan technique|C1|The blueprint shows every detail.|Le plan montre chaque détail.
+bolt|boulon|B2|Tighten the bolt.|Serre le boulon.
+to tighten|serrer|B2|Don't tighten it too much.|Ne le serre pas trop.
+to loosen|desserrer|B2|Loosen the screw a little.|Desserre un peu la vis.
+wear and tear|usure normale|C1|Wear and tear isn't covered.|L'usure normale n'est pas couverte.
+# aero|Aéronautique|travail
+aircraft|avion, aéronef (invariable)|B1|The aircraft is ready for departure.|L'appareil est prêt au départ.
+airline|compagnie aérienne|A2|Which airline are you flying with?|Tu voyages avec quelle compagnie ?
+fuselage|fuselage|B2|The fuselage arrives in sections.|Le fuselage arrive par tronçons.
+aircraft wing|aile d'avion|B1|The aircraft wing is tested for months.|L'aile d'avion est testée pendant des mois.
+cockpit|cockpit|B1|The pilot invited us into the cockpit.|Le pilote nous a invités dans le cockpit.
+cabin crew|équipage de cabine|B1|The cabin crew served dinner.|L'équipage a servi le dîner.
+flight attendant|hôtesse de l'air, steward|A2|Ask the flight attendant for a blanket.|Demande une couverture à l'hôtesse.
+runway|piste|B1|The plane is waiting on the runway.|L'avion attend sur la piste.
+landing gear|train d'atterrissage|B2|The landing gear is down.|Le train d'atterrissage est sorti.
+take-off|décollage|B1|Seat belts on during take-off.|Ceintures attachées pendant le décollage.
+landing|atterrissage|B1|It was a smooth landing.|L'atterrissage s'est fait en douceur.
+altitude|altitude|B1|We're flying at an altitude of ten thousand metres.|Nous volons à dix mille mètres d'altitude.
+turbulence|turbulences (indénombrable)|B1|We're expecting some turbulence.|On s'attend à des turbulences.
+fuel|carburant|B1|The plane had to stop for fuel.|L'avion a dû s'arrêter pour le carburant.
+fuel consumption|consommation de carburant|B2|The new engine reduces fuel consumption.|Le nouveau moteur réduit la consommation de carburant.
+jet engine|réacteur|B2|A jet engine contains thousands of parts.|Un réacteur contient des milliers de pièces.
+hangar|hangar|B1|The aircraft is in the hangar.|L'appareil est dans le hangar.
+wind tunnel|soufflerie|B2|The model was tested in a wind tunnel.|La maquette a été testée en soufflerie.
+flight test|essai en vol|B2|The first flight test went well.|Le premier essai en vol s'est bien passé.
+to certify|certifier|B2|The aircraft was certified last year.|L'avion a été certifié l'an dernier.
+airworthiness|navigabilité|C1|Airworthiness checks are mandatory.|Les contrôles de navigabilité sont obligatoires.
+aerospace|aérospatial|B2|She works in the aerospace industry.|Elle travaille dans l'industrie aérospatiale.
+wiring|câblage|B2|The wiring is extremely complex.|Le câblage est extrêmement complexe.
+rivet|rivet|C1|Thousands of rivets hold the panels.|Des milliers de rivets tiennent les panneaux.
+composite material|matériau composite|B2|Composite materials reduce weight.|Les matériaux composites réduisent le poids.
+to retrofit|moderniser après coup|C1|They're retrofitting the whole fleet.|Ils modernisent toute la flotte.
+fleet|flotte|B2|The airline is renewing its fleet.|La compagnie renouvelle sa flotte.
+freight|fret|B2|This plane only carries freight.|Cet avion ne transporte que du fret.
+satellite|satellite|B1|The satellite will be launched in March.|Le satellite sera lancé en mars.
+rocket|fusée|A2|The rocket exploded after launch.|La fusée a explosé après le lancement.
+helicopter|hélicoptère|A2|A helicopter landed on the roof.|Un hélicoptère s'est posé sur le toit.
+air traffic control|contrôle aérien|B2|Air traffic control cleared us to land.|Le contrôle aérien nous a autorisés à atterrir.
+# informatique|Informatique et numérique|travail
+computer|ordinateur|A1|My computer is very slow.|Mon ordinateur est très lent.
+laptop|ordinateur portable|A2|I bring my laptop everywhere.|J'emmène mon portable partout.
+screen|écran|A2|The screen is cracked.|L'écran est fissuré.
+keyboard|clavier|A2|I spilled tea on my keyboard.|J'ai renversé du thé sur mon clavier.
+password|mot de passe|A2|I forgot my password again.|J'ai encore oublié mon mot de passe.
+to log in|se connecter|A2|I can't log in.|Je n'arrive pas à me connecter.
+to download|télécharger|A2|Download the app for free.|Téléchargez l'application gratuitement.
+to upload|mettre en ligne, téléverser|B1|I uploaded the photos yesterday.|J'ai mis les photos en ligne hier.
+to back up|sauvegarder|B2|Back up your files regularly.|Sauvegarde tes fichiers régulièrement.
+to delete|supprimer|A2|I deleted it by mistake.|Je l'ai supprimé par erreur.
+to update|mettre à jour|B1|You should update your phone.|Tu devrais mettre ton téléphone à jour.
+software|logiciel (indénombrable)|B1|We use the same software.|On utilise le même logiciel.
+hardware|matériel informatique|B1|The problem is the hardware.|Le problème vient du matériel.
+bug|bogue|B1|The team fixed the bug.|L'équipe a corrigé le bogue.
+to crash|planter|B1|My computer crashed twice today.|Mon ordinateur a planté deux fois aujourd'hui.
+network|réseau|B1|The network is down.|Le réseau est en panne.
+wireless|sans fil|B1|I bought a wireless mouse.|J'ai acheté une souris sans fil.
+charger|chargeur|A2|Has anyone got a charger?|Quelqu'un a un chargeur ?
+battery|batterie, pile|A2|My battery is dead.|Je n'ai plus de batterie.
+to plug in|brancher|B1|Plug in the charger.|Branche le chargeur.
+to unplug|débrancher|B1|Unplug it and try again.|Débranche-le et réessaie.
+to turn on|allumer|A2|Turn on the computer.|Allume l'ordinateur.
+to turn off|éteindre|A2|Turn off your phone, please.|Éteignez votre téléphone, s'il vous plaît.
+social media|réseaux sociaux|A2|I spend too much time on social media.|Je passe trop de temps sur les réseaux sociaux.
+to post|publier|A2|She posts photos every day.|Elle publie des photos tous les jours.
+to scroll|faire défiler|B1|I was scrolling on my phone.|Je faisais défiler mon téléphone.
+privacy|vie privée|B1|I worry about my privacy online.|Je m'inquiète pour ma vie privée en ligne.
+data|données|B1|The data is stored securely.|Les données sont stockées de façon sécurisée.
+database|base de données|B2|The database contains a million records.|La base de données contient un million d'entrées.
+artificial intelligence|intelligence artificielle|B1|Artificial intelligence is changing my job.|L'intelligence artificielle change mon métier.
+to hack|pirater|B1|My account was hacked.|Mon compte a été piraté.
+to encrypt|chiffrer|C1|All messages are encrypted.|Tous les messages sont chiffrés.
+user-friendly|facile à utiliser|B1|The app is very user-friendly.|L'appli est très facile à utiliser.
+feature|fonctionnalité|B1|This feature is really useful.|Cette fonctionnalité est vraiment utile.
+device|appareil|B1|It works on all devices.|Ça marche sur tous les appareils.
+to type|taper (au clavier)|B1|She types very fast.|Elle tape très vite.
+to click|cliquer|A2|Click on the link.|Cliquez sur le lien.
+cutting-edge|à la pointe|C1|They use cutting-edge technology.|Ils utilisent une technologie de pointe.
+to troubleshoot|diagnostiquer, dépanner|C1|Let's troubleshoot the connection.|Cherchons d'où vient le problème de connexion.

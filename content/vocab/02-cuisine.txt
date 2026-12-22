@@ -1,0 +1,165 @@
+# aliments|Les aliments|cuisine
+bread|pain|A1|I buy fresh bread every morning.|J'achète du pain frais tous les matins.
+butter|beurre|A1|Spread some butter on the toast.|Étale du beurre sur le pain grillé.
+cheese|fromage|A1|Which cheese do you like best?|Quel fromage préfères-tu ?
+egg|œuf|A1|How do you like your eggs?|Comment aimes-tu tes œufs ?
+flour|farine|A2|Add 200 grams of flour.|Ajoutez 200 grammes de farine.
+rice|riz|A1|Rinse the rice before cooking it.|Rincez le riz avant de le cuire.
+beef|bœuf (viande)|A2|This beef is very tender.|Ce bœuf est très tendre.
+pork|porc (viande)|A2|I don't eat pork.|Je ne mange pas de porc.
+chicken|poulet|A1|We're having roast chicken tonight.|On mange du poulet rôti ce soir.
+lamb|agneau|A2|Lamb is popular at Easter.|L'agneau est populaire à Pâques.
+turkey|dinde|A2|They cook a turkey for Thanksgiving.|Ils cuisinent une dinde pour Thanksgiving.
+ham|jambon|A2|I'd like a ham sandwich.|Je voudrais un sandwich au jambon.
+bacon|lard fumé, bacon|A2|The smell of bacon woke me up.|L'odeur du bacon m'a réveillé.
+seafood|fruits de mer|A2|Is she allergic to seafood?|Est-elle allergique aux fruits de mer ?
+salmon|saumon|A2|Grilled salmon is my favourite dish.|Le saumon grillé est mon plat préféré.
+tuna|thon|A2|There's a can of tuna in the cupboard.|Il y a une boîte de thon dans le placard.
+shrimp|crevette|A2|Peel the shrimp first.|Épluche d'abord les crevettes.
+mussel|moule|B1|Belgium is famous for its mussels.|La Belgique est célèbre pour ses moules.
+oyster|huître|B1|I've never tried oysters.|Je n'ai jamais goûté d'huîtres.
+vegetable|légume|A1|Eat your vegetables!|Mange tes légumes !
+carrot|carotte|A1|Slice the carrots thinly.|Coupe les carottes en fines rondelles.
+potato|pomme de terre|A1|I'm peeling the potatoes.|J'épluche les pommes de terre.
+onion|oignon|A1|Onions make me cry.|Les oignons me font pleurer.
+garlic|ail|A2|This sauce needs more garlic.|Cette sauce manque d'ail.
+mushroom|champignon|A2|We picked mushrooms in the forest.|On a ramassé des champignons en forêt.
+lettuce|laitue, salade verte|A2|Wash the lettuce carefully.|Lave bien la salade.
+cucumber|concombre|A2|Add some cucumber to the salad.|Ajoute du concombre dans la salade.
+bell pepper|poivron|B1|I like red bell peppers.|J'aime les poivrons rouges.
+pepper|poivre|A2|Salt and pepper, please.|Sel et poivre, s'il vous plaît.
+courgette|courgette (GB)|A2|My father grows courgettes.|Mon père fait pousser des courgettes.
+eggplant|aubergine (US)|B1|Fry the eggplant in olive oil.|Fais revenir l'aubergine dans l'huile d'olive.
+cabbage|chou|A2|Cabbage soup is cheap and healthy.|La soupe au chou est économique et saine.
+cauliflower|chou-fleur|B1|The kids hate cauliflower.|Les enfants détestent le chou-fleur.
+leek|poireau|B1|I'm making leek and potato soup.|Je fais une soupe poireaux-pommes de terre.
+spinach|épinards|A2|Spinach is full of vitamins.|Les épinards sont pleins de vitamines.
+green beans|haricots verts|A2|Steam the green beans for ten minutes.|Faites cuire les haricots verts à la vapeur dix minutes.
+peas|petits pois|A2|There are some frozen peas in the freezer.|Il y a des petits pois surgelés au congélateur.
+lentils|lentilles|B1|Lentils are rich in protein.|Les lentilles sont riches en protéines.
+chickpea|pois chiche|B1|Hummus is made from chickpeas.|Le houmous est fait à base de pois chiches.
+corn|maïs|A2|We ate corn on the cob.|On a mangé des épis de maïs.
+strawberry|fraise|A1|Strawberries taste better in June.|Les fraises sont meilleures en juin.
+raspberry|framboise|A2|I made some raspberry jam.|J'ai fait de la confiture de framboises.
+blueberry|myrtille|A2|Blueberry muffins are delicious.|Les muffins aux myrtilles sont délicieux.
+cherry|cerise|A2|The cherry tree is in bloom.|Le cerisier est en fleurs.
+peach|pêche|A2|This peach is perfectly ripe.|Cette pêche est parfaitement mûre.
+pear|poire|A2|Would you like a pear?|Tu veux une poire ?
+grape|raisin|A2|These grapes have no seeds.|Ces raisins n'ont pas de pépins.
+raisin|raisin sec|B1|Do you want raisins in the cake?|Tu veux des raisins secs dans le gâteau ?
+plum|prune|A2|The plums are not ripe yet.|Les prunes ne sont pas encore mûres.
+prune|pruneau|B2|Prunes are dried plums.|Les pruneaux sont des prunes séchées.
+lemon|citron|A2|Add a squeeze of lemon.|Ajoute un filet de citron.
+lime|citron vert|A2|A slice of lime goes well with fish.|Une tranche de citron vert va bien avec le poisson.
+grapefruit|pamplemousse|A2|Grapefruit is too bitter for me.|Le pamplemousse est trop amer pour moi.
+watermelon|pastèque|A2|Nothing beats cold watermelon in summer.|Rien ne vaut une pastèque bien fraîche en été.
+pineapple|ananas|A2|Pineapple on pizza? Never!|De l'ananas sur la pizza ? Jamais !
+nut|noix, fruit à coque|A2|May contain nuts.|Peut contenir des fruits à coque.
+almond|amande|B1|The cake is made with almonds.|Le gâteau est fait avec des amandes.
+hazelnut|noisette|B1|I love hazelnut chocolate.|J'adore le chocolat aux noisettes.
+walnut|noix|B1|He put walnuts in the salad.|Il a mis des noix dans la salade.
+honey|miel|A2|I put honey in my tea.|Je mets du miel dans mon thé.
+jam|confiture|A2|Homemade jam tastes much better.|La confiture maison est bien meilleure.
+sugar|sucre|A1|No sugar for me, thanks.|Pas de sucre pour moi, merci.
+oil|huile|A2|Heat the oil in a pan.|Faites chauffer l'huile dans une poêle.
+vinegar|vinaigre|B1|Mix the vinegar with mustard.|Mélangez le vinaigre avec la moutarde.
+mustard|moutarde|A2|This mustard is really strong.|Cette moutarde est vraiment forte.
+cream|crème|A2|Whip the cream until stiff.|Fouettez la crème jusqu'à ce qu'elle soit ferme.
+yoghurt|yaourt|A1|I have yoghurt for breakfast.|Je mange un yaourt au petit-déjeuner.
+herbs|herbes aromatiques|B1|Fresh herbs make a big difference.|Les herbes fraîches changent tout.
+parsley|persil|B1|Sprinkle some parsley on top.|Saupoudrez de persil.
+basil|basilic|B1|Tomato and basil go well together.|La tomate et le basilic se marient bien.
+cinnamon|cannelle|B1|The apple pie smells of cinnamon.|La tarte aux pommes sent la cannelle.
+juice|jus|A1|I'd like an orange juice.|Je voudrais un jus d'orange.
+sparkling water|eau gazeuse|A2|Still or sparkling water?|Eau plate ou gazeuse ?
+# cuisiner|Cuisiner|cuisine
+recipe|recette|A2|Can you give me the recipe?|Tu peux me donner la recette ?
+ingredient|ingrédient|A2|The secret ingredient is ginger.|L'ingrédient secret, c'est le gingembre.
+to boil|faire bouillir|A2|Boil the pasta for nine minutes.|Faites bouillir les pâtes neuf minutes.
+to fry|frire, faire revenir|A2|Fry the onions until golden.|Faites revenir les oignons jusqu'à ce qu'ils soient dorés.
+to bake|cuire au four (pain, gâteau)|A2|She bakes a cake every Sunday.|Elle fait un gâteau tous les dimanches.
+to roast|rôtir|B1|Roast the vegetables for forty minutes.|Faites rôtir les légumes quarante minutes.
+to grill|griller|A2|Let's grill some sausages.|Faisons griller des saucisses.
+to steam|cuire à la vapeur|B1|Steam the fish with ginger.|Faites cuire le poisson à la vapeur avec du gingembre.
+to simmer|mijoter|B2|Let the sauce simmer for an hour.|Laissez mijoter la sauce une heure.
+to stir|remuer|B1|Stir the soup from time to time.|Remuez la soupe de temps en temps.
+to mix|mélanger|A2|Mix the eggs with the sugar.|Mélangez les œufs avec le sucre.
+to whisk|fouetter|B2|Whisk the egg whites.|Fouettez les blancs d'œufs.
+to chop|hacher, couper en morceaux|B1|Chop the onion finely.|Hachez finement l'oignon.
+to slice|trancher|B1|Slice the bread, please.|Tranche le pain, s'il te plaît.
+to peel|éplucher|B1|Peel and cut the apples.|Épluchez et coupez les pommes.
+to grate|râper|B2|Grate some cheese over the pasta.|Râpez du fromage sur les pâtes.
+to pour|verser|B1|Pour the milk slowly.|Versez le lait doucement.
+to melt|faire fondre|B1|Melt the chocolate gently.|Faites fondre le chocolat doucement.
+to spread|étaler, tartiner|B1|Spread the jam on the bread.|Étale la confiture sur le pain.
+to sprinkle|saupoudrer|B2|Sprinkle with sugar before serving.|Saupoudrez de sucre avant de servir.
+to season|assaisonner|B2|Don't forget to season the meat.|N'oublie pas d'assaisonner la viande.
+to taste|goûter|A2|Taste this and tell me what's missing.|Goûte ça et dis-moi ce qui manque.
+to burn|brûler|A2|I burned the rice again.|J'ai encore brûlé le riz.
+to heat up|réchauffer|B1|I'll heat up the leftovers.|Je vais réchauffer les restes.
+to knead|pétrir|C1|Knead the dough for ten minutes.|Pétrissez la pâte dix minutes.
+dough|pâte (à pain)|B2|Let the dough rise for an hour.|Laissez lever la pâte une heure.
+batter|pâte (liquide, à crêpes)|B2|The pancake batter must be smooth.|La pâte à crêpes doit être lisse.
+frying pan|poêle|A2|Use a non-stick frying pan.|Utilise une poêle antiadhésive.
+saucepan|casserole|B1|Heat the milk in a saucepan.|Faites chauffer le lait dans une casserole.
+lid|couvercle|B1|Put the lid on the pan.|Mets le couvercle sur la casserole.
+knife|couteau|A1|This knife is really sharp.|Ce couteau est très tranchant.
+fork|fourchette|A1|Could I have another fork?|Je pourrais avoir une autre fourchette ?
+spoon|cuillère|A1|There's a spoon in the drawer.|Il y a une cuillère dans le tiroir.
+plate|assiette|A1|Careful, the plate is hot.|Attention, l'assiette est chaude.
+bowl|bol, saladier|A2|Beat the eggs in a bowl.|Battez les œufs dans un saladier.
+chopping board|planche à découper|B1|Clean the chopping board after cutting meat.|Nettoie la planche à découper après avoir coupé de la viande.
+corkscrew|tire-bouchon|B2|We have wine but no corkscrew.|On a du vin mais pas de tire-bouchon.
+tablespoon|cuillère à soupe|B1|Add two tablespoons of oil.|Ajoutez deux cuillères à soupe d'huile.
+teaspoon|cuillère à café|B1|One teaspoon of salt is enough.|Une cuillère à café de sel suffit.
+pinch|pincée|B2|Just a pinch of salt.|Juste une pincée de sel.
+leftovers|restes (repas)|B1|We're eating leftovers tonight.|On mange les restes ce soir.
+raw|cru|B1|I don't like raw fish.|Je n'aime pas le poisson cru.
+tender|tendre|B1|The meat is incredibly tender.|La viande est incroyablement tendre.
+tough|dur (viande), difficile|B1|The steak was a bit tough.|Le steak était un peu dur.
+ripe|mûr|B1|These bananas aren't ripe.|Ces bananes ne sont pas mûres.
+rotten|pourri|B1|Throw away the rotten apples.|Jette les pommes pourries.
+frozen|surgelé, gelé|A2|Frozen vegetables are practical.|Les légumes surgelés sont pratiques.
+homemade|fait maison|B1|Is this homemade?|C'est fait maison ?
+from scratch|à partir de zéro|B2|I made the pasta from scratch.|J'ai fait les pâtes moi-même, de A à Z.
+# restaurant|Au restaurant|cuisine
+to book a table|réserver une table|A2|I'd like to book a table for two.|Je voudrais réserver une table pour deux.
+starter|entrée (GB)|A2|Shall we share a starter?|On partage une entrée ?
+main course|plat principal|A2|For the main course, I'll have the fish.|En plat principal, je prendrai le poisson.
+entrée|plat principal (US, faux ami)|B2|In the US, the entrée is the main dish.|Aux États-Unis, « entrée » désigne le plat principal.
+dessert|dessert|A1|Do you have room for dessert?|Tu as encore de la place pour un dessert ?
+menu|carte|A1|Could we see the menu, please?|On pourrait voir la carte, s'il vous plaît ?
+to order|commander|A1|Are you ready to order?|Vous avez choisi ?
+waiter|serveur|A1|The waiter was very helpful.|Le serveur a été très serviable.
+the bill, please|l'addition, s'il vous plaît|A1|Excuse me, the bill, please.|Excusez-moi, l'addition, s'il vous plaît.
+tip|pourboire|A2|We left a ten percent tip.|On a laissé dix pour cent de pourboire.
+service included|service compris|B1|Is service included?|Le service est-il compris ?
+rare|saignant|B1|I'd like my steak rare.|Je voudrais mon steak saignant.
+medium|à point|B1|Medium, please, not too pink.|À point, s'il vous plaît, pas trop rosé.
+well done|bien cuit|B1|She always orders her meat well done.|Elle commande toujours sa viande bien cuite.
+spicy|épicé|A2|Is it very spicy?|C'est très épicé ?
+salty|salé|A2|The soup is too salty.|La soupe est trop salée.
+sour|acide, aigre|B1|This lemon tart is quite sour.|Cette tarte au citron est assez acide.
+bitter|amer|B1|Dark chocolate can be bitter.|Le chocolat noir peut être amer.
+bland|fade|B2|The vegetables were a bit bland.|Les légumes étaient un peu fades.
+tasty|savoureux, bon|A2|That was really tasty.|C'était vraiment bon.
+disgusting|dégoûtant|B1|The coffee was disgusting.|Le café était dégoûtant.
+I'm full|Je n'ai plus faim|A2|No thanks, I'm full.|Non merci, je n'ai plus faim.
+to be starving|mourir de faim|B1|Let's eat, I'm starving!|Mangeons, je meurs de faim !
+thirsty|assoiffé, qui a soif|A1|Are you thirsty?|Tu as soif ?
+allergy|allergie|A2|Do you have any food allergies?|Avez-vous des allergies alimentaires ?
+gluten-free|sans gluten|B1|Do you have a gluten-free option?|Vous avez une option sans gluten ?
+vegetarian|végétarien|A2|My girlfriend is vegetarian.|Ma copine est végétarienne.
+to go|à emporter (US)|A2|Two coffees to go, please.|Deux cafés à emporter, s'il vous plaît.
+takeaway|plat à emporter (GB)|A2|Let's get a takeaway tonight.|Prenons à emporter ce soir.
+tap water|eau du robinet|A2|Just tap water for me.|Juste de l'eau du robinet pour moi.
+to split the bill|partager l'addition|B1|Can we split the bill?|On peut partager l'addition ?
+It's on me|C'est moi qui invite|B1|Put your wallet away, it's on me.|Range ton portefeuille, c'est moi qui invite.
+to eat out|manger au restaurant|B1|We eat out about once a week.|On mange au restaurant environ une fois par semaine.
+fully booked|complet|B1|I'm sorry, we're fully booked tonight.|Désolé, nous sommes complets ce soir.
+today's special|plat du jour|B1|What's today's special?|Quel est le plat du jour ?
+side dish|accompagnement|B1|Fries are the usual side dish.|Les frites sont l'accompagnement habituel.
+draught beer|bière pression|B2|Do you have any draught beer?|Vous avez de la bière pression ?
+hangover|gueule de bois|B2|I woke up with a terrible hangover.|Je me suis réveillé avec une terrible gueule de bois.
+Cheers!|Santé ! / Merci (GB)|A2|Cheers, everyone!|Santé, tout le monde !
+Enjoy your meal|Bon appétit|A1|Here you are. Enjoy your meal!|Voilà. Bon appétit !

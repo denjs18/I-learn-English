@@ -1,0 +1,298 @@
+# temps|Le temps et les dates|monde
+today|aujourd'hui|A1|What are you doing today?|Qu'est-ce que tu fais aujourd'hui ?
+yesterday|hier|A1|I saw her yesterday.|Je l'ai vue hier.
+tomorrow|demain|A1|See you tomorrow.|À demain.
+the day after tomorrow|après-demain|A2|We're leaving the day after tomorrow.|On part après-demain.
+the day before yesterday|avant-hier|A2|It arrived the day before yesterday.|C'est arrivé avant-hier.
+fortnight|quinzaine, deux semaines (GB)|B2|I'll be away for a fortnight.|Je serai absent deux semaines.
+weekday|jour de semaine|B1|The gym is quieter on weekdays.|La salle de sport est plus calme en semaine.
+early|tôt|A1|I got up early this morning.|Je me suis levé tôt ce matin.
+late|tard, en retard|A1|It's late, let's go home.|Il est tard, rentrons.
+on time|à l'heure|A2|The train was on time.|Le train était à l'heure.
+in time|à temps|B1|We arrived just in time.|On est arrivés juste à temps.
+now|maintenant|A1|What should we do now?|Qu'est-ce qu'on fait maintenant ?
+soon|bientôt|A1|I'll be back soon.|Je reviens bientôt.
+already|déjà|A2|I've already eaten.|J'ai déjà mangé.
+yet|encore (négation), déjà (question)|A2|I haven't finished yet.|Je n'ai pas encore fini.
+still|encore, toujours|A2|Are you still working?|Tu travailles encore ?
+ago|il y a|A2|We met five years ago.|On s'est rencontrés il y a cinq ans.
+since|depuis (point de départ)|A2|I've lived here since 2019.|J'habite ici depuis 2019.
+for|pendant, depuis (durée)|A2|I've been waiting for an hour.|J'attends depuis une heure.
+during|pendant (événement)|A2|He slept during the film.|Il a dormi pendant le film.
+while|pendant que|A2|I listen to music while I cook.|J'écoute de la musique pendant que je cuisine.
+until|jusqu'à|A2|The shop is open until nine.|Le magasin est ouvert jusqu'à neuf heures.
+by|d'ici, avant (échéance)|B1|I need it by Friday.|Il me le faut d'ici vendredi.
+always|toujours|A1|You're always right.|Tu as toujours raison.
+often|souvent|A1|How often do you go there?|Tu y vas souvent ?
+sometimes|parfois|A1|Sometimes I work from home.|Parfois, je travaille de chez moi.
+rarely|rarement|B1|I rarely watch TV.|Je regarde rarement la télé.
+never|jamais|A1|I've never been to Ireland.|Je ne suis jamais allé en Irlande.
+once|une fois|A2|I've only met him once.|Je ne l'ai rencontré qu'une fois.
+twice|deux fois|A2|I run twice a week.|Je cours deux fois par semaine.
+every other day|un jour sur deux|B1|She works out every other day.|Elle fait du sport un jour sur deux.
+from now on|désormais|B1|From now on, we speak English.|Désormais, on parle anglais.
+for the time being|pour l'instant|B2|I'm staying here for the time being.|Je reste ici pour l'instant.
+in the meantime|en attendant|B2|In the meantime, let's have a coffee.|En attendant, prenons un café.
+eventually|finalement (faux ami)|B1|Eventually, we found the hotel.|On a fini par trouver l'hôtel.
+currently|actuellement|B1|I'm currently looking for a job.|Je cherche actuellement un travail.
+recently|récemment|B1|Have you seen him recently?|Tu l'as vu récemment ?
+nowadays|de nos jours|B1|Nowadays, everyone has a smartphone.|De nos jours, tout le monde a un smartphone.
+deadline|date limite|B1|The deadline is next Monday.|La date limite est lundi prochain.
+decade|décennie|B1|Prices have doubled in a decade.|Les prix ont doublé en dix ans.
+century|siècle|A2|This church is from the twelfth century.|Cette église date du douzième siècle.
+anniversary|anniversaire (de mariage, d'un événement)|B1|It's our wedding anniversary.|C'est notre anniversaire de mariage.
+bank holiday|jour férié (GB)|B1|Monday is a bank holiday.|Lundi est férié.
+sooner or later|tôt ou tard|B1|You'll have to decide sooner or later.|Tu devras te décider tôt ou tard.
+at the last minute|à la dernière minute|B1|He cancelled at the last minute.|Il a annulé à la dernière minute.
+once in a while|de temps en temps|B2|I treat myself once in a while.|Je me fais plaisir de temps en temps.
+time flies|le temps passe vite|B1|Time flies when you're having fun.|Le temps passe vite quand on s'amuse.
+# meteo|La météo|monde
+weather|temps, météo|A1|What's the weather like?|Quel temps fait-il ?
+forecast|prévisions|B1|The forecast says rain tomorrow.|Les prévisions annoncent de la pluie demain.
+sunny|ensoleillé|A1|It's going to be sunny all week.|Il va faire beau toute la semaine.
+cloudy|nuageux|A2|It's cloudy but warm.|C'est nuageux mais il fait bon.
+rain|pluie|A1|We walked in the rain.|On a marché sous la pluie.
+to pour with rain|pleuvoir à verse|B1|Take a coat, it's pouring with rain.|Prends un manteau, il pleut à verse.
+to drizzle|bruiner|B2|It's only drizzling.|Il ne fait que bruiner.
+shower|averse|B1|Expect a few showers this afternoon.|Attendez-vous à quelques averses cet après-midi.
+umbrella|parapluie|A2|I left my umbrella on the bus.|J'ai oublié mon parapluie dans le bus.
+wind|vent|A2|The wind blew my hat off.|Le vent a emporté mon chapeau.
+windy|venteux|A2|It's too windy for tennis.|Il y a trop de vent pour jouer au tennis.
+storm|tempête, orage|A2|The storm damaged several roofs.|La tempête a endommagé plusieurs toits.
+thunder|tonnerre|B1|The dog is afraid of thunder.|Le chien a peur du tonnerre.
+lightning|éclair, foudre|B1|The tree was struck by lightning.|L'arbre a été frappé par la foudre.
+snow|neige|A1|There's fresh snow on the mountains.|Il y a de la neige fraîche sur les montagnes.
+ice|glace, verglas|A2|There's ice on the road.|Il y a du verglas sur la route.
+fog|brouillard|B1|The flight was delayed because of fog.|Le vol a été retardé à cause du brouillard.
+hail|grêle|B2|Hail damaged the car.|La grêle a abîmé la voiture.
+freezing|glacial|B1|It's freezing outside!|Il gèle dehors !
+chilly|frisquet|B1|It gets chilly in the evening.|Il fait frisquet le soir.
+mild|doux (climat)|B1|We had a mild winter.|On a eu un hiver doux.
+warm|chaud (agréable)|A1|The water is nice and warm.|L'eau est bien chaude.
+heatwave|canicule|B2|The heatwave lasted two weeks.|La canicule a duré deux semaines.
+humid|humide (air)|B1|Summers here are hot and humid.|Les étés ici sont chauds et humides.
+drought|sécheresse|B2|Farmers are worried about the drought.|Les agriculteurs s'inquiètent de la sécheresse.
+flood|inondation|B1|The flood destroyed the bridge.|L'inondation a détruit le pont.
+degree|degré|A2|It's thirty degrees in the shade.|Il fait trente degrés à l'ombre.
+season|saison|A2|Autumn is my favourite season.|L'automne est ma saison préférée.
+to melt away|fondre, disparaître|B2|The snow melted away overnight.|La neige a fondu pendant la nuit.
+rainbow|arc-en-ciel|A2|Look, there's a rainbow!|Regarde, il y a un arc-en-ciel !
+# nature|Nature et environnement|monde
+tree|arbre|A1|We planted a tree in the garden.|On a planté un arbre dans le jardin.
+leaf|feuille|A2|The leaves are turning yellow.|Les feuilles jaunissent.
+branch|branche|A2|A branch fell on the car.|Une branche est tombée sur la voiture.
+root|racine|B1|The roots go very deep.|Les racines vont très profond.
+flower|fleur|A1|He bought me some flowers.|Il m'a acheté des fleurs.
+grass|herbe|A2|The grass needs cutting.|Il faut tondre l'herbe.
+seed|graine|B1|Plant the seeds in spring.|Plantez les graines au printemps.
+forest|forêt|A2|We got lost in the forest.|On s'est perdus dans la forêt.
+field|champ|A2|Cows were sleeping in the field.|Des vaches dormaient dans le champ.
+hill|colline|A2|The village is on top of a hill.|Le village est en haut d'une colline.
+mountain|montagne|A1|We spend our holidays in the mountains.|On passe nos vacances à la montagne.
+valley|vallée|B1|The river runs through the valley.|La rivière traverse la vallée.
+river|rivière, fleuve|A1|You can swim in the river.|On peut se baigner dans la rivière.
+stream|ruisseau|B1|We followed the stream uphill.|On a suivi le ruisseau en montant.
+lake|lac|A2|The lake freezes in winter.|Le lac gèle en hiver.
+sea|mer|A1|I can see the sea from here.|Je vois la mer d'ici.
+shore|rivage|B1|We walked along the shore.|On a marché le long du rivage.
+beach|plage|A1|The beach was almost empty.|La plage était presque vide.
+sand|sable|A2|There's sand everywhere in the car.|Il y a du sable partout dans la voiture.
+wave|vague|A2|The waves are huge today.|Les vagues sont énormes aujourd'hui.
+tide|marée|B2|The tide is coming in.|La marée monte.
+cliff|falaise|B1|Stay away from the edge of the cliff.|Ne t'approche pas du bord de la falaise.
+cave|grotte|B1|They discovered paintings in the cave.|Ils ont découvert des peintures dans la grotte.
+rock|rocher, pierre|A2|He sat on a rock to rest.|Il s'est assis sur un rocher pour se reposer.
+soil|sol, terre|B1|The soil here is very rich.|La terre ici est très riche.
+sky|ciel|A2|There isn't a cloud in the sky.|Il n'y a pas un nuage dans le ciel.
+star|étoile|A2|You can see the stars clearly here.|On voit bien les étoiles ici.
+moon|lune|A2|There's a full moon tonight.|C'est la pleine lune ce soir.
+sunrise|lever du soleil|B1|We got up early to watch the sunrise.|On s'est levés tôt pour voir le lever du soleil.
+sunset|coucher de soleil|B1|The sunset was magnificent.|Le coucher de soleil était magnifique.
+earthquake|tremblement de terre|B1|The earthquake lasted ten seconds.|Le tremblement de terre a duré dix secondes.
+environment|environnement|B1|We must protect the environment.|Nous devons protéger l'environnement.
+climate change|changement climatique|B1|Climate change affects everyone.|Le changement climatique touche tout le monde.
+global warming|réchauffement climatique|B1|Global warming is melting the ice caps.|Le réchauffement climatique fait fondre les calottes glaciaires.
+pollution|pollution|A2|Air pollution is a serious problem.|La pollution de l'air est un problème grave.
+waste|déchets, gaspillage|B1|We should reduce plastic waste.|On devrait réduire les déchets plastiques.
+to recycle|recycler|A2|Do you recycle glass?|Tu recycles le verre ?
+renewable energy|énergie renouvelable|B2|The country is investing in renewable energy.|Le pays investit dans les énergies renouvelables.
+solar panel|panneau solaire|B1|We have solar panels on the roof.|On a des panneaux solaires sur le toit.
+fossil fuel|combustible fossile|B2|We depend too much on fossil fuels.|On dépend trop des combustibles fossiles.
+sustainable|durable|B2|We need a more sustainable solution.|Il nous faut une solution plus durable.
+endangered|en voie de disparition|B2|Tigers are an endangered species.|Le tigre est une espèce en voie de disparition.
+carbon footprint|empreinte carbone|B2|Flying less reduces your carbon footprint.|Prendre moins l'avion réduit votre empreinte carbone.
+wildlife|faune sauvage|B2|The park protects local wildlife.|Le parc protège la faune locale.
+# animaux|Les animaux|monde
+pet|animal de compagnie|A1|Do you have any pets?|Tu as des animaux ?
+dog|chien|A1|The dog wants to go out.|Le chien veut sortir.
+cat|chat|A1|Our cat sleeps all day.|Notre chat dort toute la journée.
+puppy|chiot|A2|They adopted a puppy.|Ils ont adopté un chiot.
+kitten|chaton|A2|The kitten is hiding under the bed.|Le chaton se cache sous le lit.
+rabbit|lapin|A2|The rabbit escaped from its cage.|Le lapin s'est échappé de sa cage.
+horse|cheval|A1|She rides horses every weekend.|Elle fait du cheval tous les week-ends.
+cow|vache|A1|This cheese is made from cow's milk.|Ce fromage est au lait de vache.
+sheep|mouton|A2|There are more sheep than people here.|Il y a plus de moutons que d'habitants ici.
+goat|chèvre|A2|I love goat's cheese.|J'adore le fromage de chèvre.
+pig|cochon|A1|Pigs are very intelligent animals.|Les cochons sont des animaux très intelligents.
+duck|canard|A2|We fed the ducks at the park.|On a nourri les canards au parc.
+hen|poule|A2|We have three hens in the garden.|On a trois poules dans le jardin.
+donkey|âne|B1|The donkey refused to move.|L'âne a refusé de bouger.
+bird|oiseau|A1|The birds wake me up at dawn.|Les oiseaux me réveillent à l'aube.
+owl|hibou, chouette|B1|You can hear an owl at night.|On entend une chouette la nuit.
+seagull|mouette|B2|A seagull stole my sandwich.|Une mouette m'a volé mon sandwich.
+fish|poisson|A1|He caught a big fish.|Il a attrapé un gros poisson.
+shark|requin|A2|Sharks rarely attack humans.|Les requins attaquent rarement les humains.
+whale|baleine|A2|We saw a whale from the boat.|On a vu une baleine depuis le bateau.
+dolphin|dauphin|A2|Dolphins swam next to us.|Des dauphins ont nagé à côté de nous.
+turtle|tortue|A2|The turtle lays its eggs on the beach.|La tortue pond ses œufs sur la plage.
+frog|grenouille|A2|Do French people really eat frogs?|Les Français mangent-ils vraiment des grenouilles ?
+snake|serpent|A2|Is that snake dangerous?|Ce serpent est-il dangereux ?
+mouse|souris|A2|There's a mouse in the kitchen.|Il y a une souris dans la cuisine.
+rat|rat|A2|Rats live in the sewers.|Les rats vivent dans les égouts.
+squirrel|écureuil|B1|A squirrel ran up the tree.|Un écureuil a grimpé à l'arbre.
+fox|renard|B1|A fox killed our hens.|Un renard a tué nos poules.
+wolf|loup|B1|Wolves have returned to the Alps.|Les loups sont revenus dans les Alpes.
+bear|ours|A2|Bears sleep during the winter.|Les ours dorment pendant l'hiver.
+deer|cerf, chevreuil|B1|A deer crossed the road in front of us.|Un chevreuil a traversé la route devant nous.
+hedgehog|hérisson|B2|There's a hedgehog under the hedge.|Il y a un hérisson sous la haie.
+lion|lion|A1|The lion roared.|Le lion a rugi.
+monkey|singe|A1|The monkey took my banana.|Le singe a pris ma banane.
+bee|abeille|A2|Bees make honey.|Les abeilles font du miel.
+wasp|guêpe|B1|I was stung by a wasp.|Je me suis fait piquer par une guêpe.
+fly|mouche|A2|There's a fly in my soup.|Il y a une mouche dans ma soupe.
+mosquito|moustique|A2|Mosquitoes love me.|Les moustiques m'adorent.
+ant|fourmi|A2|Ants have invaded the kitchen.|Les fourmis ont envahi la cuisine.
+spider|araignée|A2|There's a spider in the bath.|Il y a une araignée dans la baignoire.
+butterfly|papillon|A2|A butterfly landed on her hand.|Un papillon s'est posé sur sa main.
+to bark|aboyer|B1|The dog barks at everyone.|Le chien aboie sur tout le monde.
+to bite|mordre|B1|Don't worry, he doesn't bite.|Ne t'inquiète pas, il ne mord pas.
+tail|queue|B1|The dog is wagging its tail.|Le chien remue la queue.
+wing|aile|A2|The bird has a broken wing.|L'oiseau a une aile cassée.
+fur|fourrure, pelage|B1|There's cat fur on my coat.|Il y a des poils de chat sur mon manteau.
+to feed|nourrir|A2|Can you feed the cat while I'm away?|Tu peux nourrir le chat pendant mon absence ?
+vet|vétérinaire|B1|We took the cat to the vet.|On a emmené le chat chez le vétérinaire.
+# ville|La ville et les directions|monde
+street|rue|A1|They live on a quiet street.|Ils habitent dans une rue calme.
+neighbourhood|quartier|A2|It's a lively neighbourhood.|C'est un quartier animé.
+downtown|centre-ville (US)|A2|Let's meet downtown.|Retrouvons-nous en centre-ville.
+suburb|banlieue|B1|They moved to the suburbs.|Ils ont déménagé en banlieue.
+town hall|mairie|B1|The wedding was at the town hall.|Le mariage a eu lieu à la mairie.
+square|place|A2|The market is in the main square.|Le marché est sur la grande place.
+bridge|pont|A2|Cross the bridge and turn left.|Traversez le pont et tournez à gauche.
+crossroads|carrefour|B1|Go straight on at the crossroads.|Allez tout droit au carrefour.
+roundabout|rond-point|B1|Take the second exit at the roundabout.|Prenez la deuxième sortie au rond-point.
+traffic light|feu tricolore|A2|Turn right at the traffic light.|Tournez à droite au feu.
+pavement|trottoir (GB)|B1|Don't cycle on the pavement.|Ne roule pas à vélo sur le trottoir.
+pedestrian|piéton|B1|This street is for pedestrians only.|Cette rue est réservée aux piétons.
+corner|coin|A2|The bakery is on the corner.|La boulangerie est au coin.
+to get lost|se perdre|A2|We got lost in the old town.|On s'est perdus dans la vieille ville.
+to turn left|tourner à gauche|A1|Turn left after the church.|Tournez à gauche après l'église.
+straight ahead|tout droit|A2|Keep going straight ahead.|Continuez tout droit.
+next to|à côté de|A1|The bank is next to the post office.|La banque est à côté de la poste.
+opposite|en face de|A2|The hotel is opposite the station.|L'hôtel est en face de la gare.
+behind|derrière|A1|There's a car park behind the building.|Il y a un parking derrière le bâtiment.
+in front of|devant|A1|I'll wait in front of the cinema.|J'attendrai devant le cinéma.
+between|entre|A1|It's between the café and the bank.|C'est entre le café et la banque.
+nearby|à proximité|B1|Is there a supermarket nearby?|Y a-t-il un supermarché à proximité ?
+far|loin|A1|How far is it from here?|C'est à quelle distance d'ici ?
+within walking distance|accessible à pied|B2|Everything is within walking distance.|Tout est accessible à pied.
+map|carte, plan|A1|Can you show me on the map?|Tu peux me montrer sur la carte ?
+bakery|boulangerie|A2|The bakery opens at seven.|La boulangerie ouvre à sept heures.
+bookshop|librairie (GB)|A2|I found it in a small bookshop.|Je l'ai trouvé dans une petite librairie.
+library|bibliothèque (faux ami)|A2|I borrowed it from the library.|Je l'ai emprunté à la bibliothèque.
+post office|poste|A2|The post office closes at noon.|La poste ferme à midi.
+shopping centre|centre commercial (GB)|A2|The shopping centre is packed.|Le centre commercial est bondé.
+building|bâtiment, immeuble|A1|It's the tallest building in the city.|C'est le plus haut bâtiment de la ville.
+skyscraper|gratte-ciel|B1|New York is full of skyscrapers.|New York est plein de gratte-ciel.
+crowded|bondé|B1|The metro is crowded at rush hour.|Le métro est bondé à l'heure de pointe.
+noisy|bruyant|A2|Our street is really noisy.|Notre rue est vraiment bruyante.
+lively|animé|B1|The city centre is lively at night.|Le centre-ville est animé le soir.
+countryside|campagne|A2|I grew up in the countryside.|J'ai grandi à la campagne.
+village|village|A1|The village has only one shop.|Le village n'a qu'un seul magasin.
+in the middle of nowhere|au milieu de nulle part|B2|Our house is in the middle of nowhere.|Notre maison est au milieu de nulle part.
+# transport|Transports|monde
+car|voiture|A1|My car won't start.|Ma voiture ne démarre pas.
+to drive|conduire|A1|Can you drive a van?|Tu sais conduire une camionnette ?
+driving licence|permis de conduire (GB)|A2|I got my driving licence at eighteen.|J'ai eu mon permis à dix-huit ans.
+truck|camion|A2|A truck was blocking the road.|Un camion bloquait la route.
+van|camionnette|A2|We rented a van to move.|On a loué une camionnette pour déménager.
+motorbike|moto|A2|He goes to work by motorbike.|Il va au travail à moto.
+bicycle|vélo|A1|Someone stole my bicycle.|Quelqu'un a volé mon vélo.
+train|train|A1|The train leaves at ten past nine.|Le train part à neuf heures dix.
+underground|métro (GB)|A2|The underground is the fastest option.|Le métro est l'option la plus rapide.
+bus stop|arrêt de bus|A1|Wait for me at the bus stop.|Attends-moi à l'arrêt de bus.
+coach|autocar, entraîneur|B1|We took a coach to Manchester.|On a pris un car pour Manchester.
+station|gare, station|A1|How do I get to the station?|Comment va-t-on à la gare ?
+platform|quai|A2|The train leaves from platform four.|Le train part du quai quatre.
+ticket|billet|A1|I bought my ticket online.|J'ai acheté mon billet en ligne.
+return ticket|aller-retour (GB)|A2|A return ticket to Oxford, please.|Un aller-retour pour Oxford, s'il vous plaît.
+one-way ticket|aller simple|A2|She bought a one-way ticket to Canada.|Elle a acheté un aller simple pour le Canada.
+to catch|attraper, prendre (un transport)|A2|I have a train to catch.|J'ai un train à prendre.
+to miss the bus|rater le bus|A2|Hurry or we'll miss the bus.|Dépêche-toi ou on va rater le bus.
+to get on|monter dans (bus, train)|A2|We got on the wrong train.|On est montés dans le mauvais train.
+to get off|descendre de (bus, train)|A2|Get off at the next stop.|Descends au prochain arrêt.
+to get in|monter dans (voiture)|A2|Get in, I'll drive you.|Monte, je t'emmène.
+traffic jam|embouteillage|A2|We were stuck in a traffic jam.|On était coincés dans un embouteillage.
+rush hour|heure de pointe|B1|Avoid rush hour if you can.|Évite l'heure de pointe si tu peux.
+motorway|autoroute (GB)|B1|There's an accident on the motorway.|Il y a un accident sur l'autoroute.
+speed limit|limitation de vitesse|B1|The speed limit is fifty.|La vitesse est limitée à cinquante.
+to speed up|accélérer|B1|Speed up, the light is green!|Accélère, le feu est vert !
+to slow down|ralentir|B1|Slow down, there's a school here.|Ralentis, il y a une école ici.
+to brake|freiner|B1|He braked too late.|Il a freiné trop tard.
+steering wheel|volant|B1|Keep both hands on the steering wheel.|Garde les deux mains sur le volant.
+seat belt|ceinture de sécurité|B1|Fasten your seat belt.|Attache ta ceinture.
+tyre|pneu (GB)|B1|I have a flat tyre.|J'ai un pneu crevé.
+engine|moteur|B1|Switch off the engine.|Coupe le moteur.
+petrol|essence (GB)|A2|We're running out of petrol.|On n'a presque plus d'essence.
+petrol station|station-service (GB)|A2|Is there a petrol station near here?|Y a-t-il une station-service près d'ici ?
+to park|se garer|A2|You can't park here.|Vous ne pouvez pas vous garer ici.
+parking space|place de parking|A2|I couldn't find a parking space.|Je n'ai pas trouvé de place.
+fine|amende|B1|I got a parking fine.|J'ai eu une amende de stationnement.
+to give someone a lift|emmener quelqu'un en voiture (GB)|B1|Can you give me a lift to the airport?|Tu peux m'emmener à l'aéroport ?
+to overtake|doubler, dépasser|B2|Never overtake on a bend.|Ne double jamais dans un virage.
+ferry|ferry|A2|The ferry crossing takes two hours.|La traversée en ferry dure deux heures.
+electric car|voiture électrique|A2|He's thinking of buying an electric car.|Il pense acheter une voiture électrique.
+strike|grève|B1|The trains are on strike again.|Les trains sont encore en grève.
+# voyage|Voyages et hébergement|monde
+trip|voyage, excursion|A2|How was your trip?|C'était bien, ton voyage ?
+journey|trajet, voyage|B1|The journey takes six hours.|Le trajet dure six heures.
+abroad|à l'étranger|A2|Have you ever lived abroad?|As-tu déjà vécu à l'étranger ?
+airport|aéroport|A1|We're on our way to the airport.|On est en route pour l'aéroport.
+flight|vol|A2|Our flight was cancelled.|Notre vol a été annulé.
+passport|passeport|A1|My passport expires next month.|Mon passeport expire le mois prochain.
+luggage|bagages (indénombrable)|A2|How much luggage do you have?|Vous avez combien de bagages ?
+suitcase|valise|A2|My suitcase is too heavy.|Ma valise est trop lourde.
+hand luggage|bagage à main|A2|I only have hand luggage.|Je n'ai qu'un bagage à main.
+to check in|s'enregistrer|A2|You can check in online.|Vous pouvez vous enregistrer en ligne.
+boarding pass|carte d'embarquement|A2|Please show your boarding pass.|Veuillez présenter votre carte d'embarquement.
+gate|porte (d'embarquement)|A2|Boarding at gate twelve.|Embarquement porte douze.
+customs|douane|B1|It took an hour to go through customs.|On a mis une heure à passer la douane.
+to take off (plane)|décoller|B1|The plane took off on time.|L'avion a décollé à l'heure.
+to land|atterrir|A2|We land at six in the morning.|On atterrit à six heures du matin.
+delayed|retardé|A2|The flight is delayed by two hours.|Le vol a deux heures de retard.
+layover|escale (US)|B2|We have a three-hour layover in Dubai.|On a trois heures d'escale à Dubaï.
+aisle seat|siège côté couloir|B1|I prefer an aisle seat.|Je préfère un siège côté couloir.
+window seat|siège côté hublot|A2|Could I have a window seat?|Je pourrais avoir un siège côté hublot ?
+jet lag|décalage horaire|B1|I'm still suffering from jet lag.|Je souffre encore du décalage horaire.
+to book|réserver|A2|We booked the hotel months ago.|On a réservé l'hôtel il y a des mois.
+to cancel|annuler|A2|I'd like to cancel my reservation.|Je voudrais annuler ma réservation.
+available|disponible|A2|Are there any rooms available?|Y a-t-il des chambres disponibles ?
+double room|chambre double|A2|A double room for three nights.|Une chambre double pour trois nuits.
+reception|réception|A2|Leave your key at reception.|Laissez votre clé à la réception.
+breakfast included|petit-déjeuner compris|A2|Is breakfast included?|Le petit-déjeuner est-il compris ?
+to stay|séjourner, rester|A1|We're staying with friends.|On loge chez des amis.
+hostel|auberge de jeunesse|B1|We stayed in a cheap hostel.|On a dormi dans une auberge de jeunesse pas chère.
+campsite|camping|B1|The campsite is by the river.|Le camping est au bord de la rivière.
+tent|tente|A2|We put up the tent in the dark.|On a monté la tente dans le noir.
+backpack|sac à dos|A2|Everything fits in my backpack.|Tout rentre dans mon sac à dos.
+to pack|faire ses valises|A2|I haven't packed yet.|Je n'ai pas encore fait ma valise.
+tour guide|guide touristique|A2|Our tour guide was fascinating.|Notre guide était passionnant.
+sightseeing|visite touristique|B1|We spent the day sightseeing.|On a passé la journée à visiter.
+landmark|monument emblématique, repère|B2|The tower is the city's best-known landmark.|La tour est le monument le plus connu de la ville.
+museum|musée|A1|The museum is free on Sundays.|Le musée est gratuit le dimanche.
+castle|château|A2|We visited a medieval castle.|On a visité un château médiéval.
+souvenir|souvenir (objet)|A2|I bought a souvenir for my niece.|J'ai acheté un souvenir pour ma nièce.
+travel insurance|assurance voyage|B1|Don't forget travel insurance.|N'oublie pas l'assurance voyage.
+off the beaten track|hors des sentiers battus|C1|We like places off the beaten track.|On aime les endroits hors des sentiers battus.
+to go on holiday|partir en vacances|A1|Where are you going on holiday?|Où pars-tu en vacances ?
+breathtaking|à couper le souffle|B2|The view is breathtaking.|La vue est à couper le souffle.

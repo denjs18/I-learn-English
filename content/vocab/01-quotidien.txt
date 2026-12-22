@@ -1,0 +1,287 @@
+# smalltalk|Saluer et papoter|quotidien
+to greet|saluer|A2|She greeted everyone with a smile.|Elle a salué tout le monde avec un sourire.
+How's it going?|Comment ça va ?|A1|Hey Tom, how's it going?|Salut Tom, comment ça va ?
+Nice to meet you|Enchanté|A1|Nice to meet you, I'm Laura.|Enchantée, je suis Laura.
+to introduce|présenter|A2|Let me introduce you to my colleague.|Laissez-moi vous présenter mon collègue.
+See you later|À plus tard|A1|I have to go. See you later!|Je dois y aller. À plus tard !
+Take care|Prends soin de toi|A2|Take care, and say hi to your family.|Prends soin de toi, et passe le bonjour à ta famille.
+Long time no see|Ça fait longtemps|A2|Long time no see! What have you been up to?|Ça fait longtemps ! Qu'est-ce que tu deviens ?
+What have you been up to?|Qu'est-ce que tu deviens ?|B1|So, what have you been up to lately?|Alors, qu'est-ce que tu deviens ces derniers temps ?
+to catch up|rattraper le temps perdu, se donner des nouvelles|B1|We should catch up over coffee.|On devrait se donner des nouvelles autour d'un café.
+small talk|bavardage, conversation légère|B1|I'm not very good at small talk.|Je ne suis pas très doué pour la conversation légère.
+to chat|discuter, bavarder|A2|We chatted for an hour on the train.|On a discuté une heure dans le train.
+neighbour|voisin|A1|Our neighbour has a very friendly dog.|Notre voisin a un chien très gentil.
+acquaintance|connaissance (personne)|B2|He's more of an acquaintance than a friend.|C'est plus une connaissance qu'un ami.
+to get along|bien s'entendre|B1|My sister and I get along really well.|Ma sœur et moi, on s'entend vraiment bien.
+stranger|inconnu|A2|Don't be shy, talk to strangers at the party.|Ne sois pas timide, parle aux inconnus à la soirée.
+to hang out|traîner, passer du temps ensemble|B1|Do you want to hang out this weekend?|Tu veux qu'on passe du temps ensemble ce week-end ?
+by the way|au fait|A2|By the way, did you call your mother?|Au fait, tu as appelé ta mère ?
+What do you do?|Que faites-vous dans la vie ?|A2|So, what do you do for a living?|Alors, que faites-vous dans la vie ?
+to be into|être fan de, aimer|B1|Are you into photography?|Tu aimes la photographie ?
+no worries|pas de souci|A2|No worries, take your time.|Pas de souci, prends ton temps.
+Never mind|Laisse tomber, peu importe|B1|Never mind, I'll do it myself.|Laisse tomber, je le ferai moi-même.
+It depends|Ça dépend|A2|It depends on the weather.|Ça dépend de la météo.
+to look forward to|avoir hâte de|B1|I'm looking forward to seeing you.|J'ai hâte de te voir.
+to wonder|se demander|B1|I wonder what she's thinking.|Je me demande à quoi elle pense.
+actually|en fait|A2|Actually, I've changed my mind.|En fait, j'ai changé d'avis.
+to mean|vouloir dire|A2|What do you mean by that?|Que veux-tu dire par là ?
+Good for you!|Tant mieux pour toi, bravo !|B1|You got the job? Good for you!|Tu as eu le poste ? Bravo !
+What a shame!|Quel dommage !|B1|What a shame you can't come!|Quel dommage que tu ne puisses pas venir !
+to keep in touch|rester en contact|B1|Let's keep in touch after the course.|Restons en contact après la formation.
+awkward|gênant, maladroit|B2|There was an awkward silence.|Il y a eu un silence gênant.
+outgoing|extraverti|B1|She's outgoing and talks to everyone.|Elle est extravertie et parle à tout le monde.
+# famille|Famille et relations|quotidien
+relative|membre de la famille, parent|A2|Most of my relatives live in Spain.|La plupart de ma famille vit en Espagne.
+sibling|frère ou sœur|B1|Do you have any siblings?|As-tu des frères et sœurs ?
+parents-in-law|beaux-parents|B1|We're spending Christmas with my parents-in-law.|On passe Noël chez mes beaux-parents.
+stepfather|beau-père (conjoint de la mère)|B1|His stepfather taught him to drive.|Son beau-père lui a appris à conduire.
+nephew|neveu|A2|My nephew is learning to walk.|Mon neveu apprend à marcher.
+niece|nièce|A2|My niece starts school in September.|Ma nièce entre à l'école en septembre.
+cousin|cousin, cousine|A1|I grew up with my cousins.|J'ai grandi avec mes cousins.
+fiancé|fiancé|B1|She moved to Toulouse with her fiancé.|Elle a déménagé à Toulouse avec son fiancé.
+engaged|fiancé (état)|B1|They got engaged last summer.|Ils se sont fiancés l'été dernier.
+wedding|mariage (cérémonie)|A2|The wedding is in June.|Le mariage est en juin.
+marriage|mariage (union)|B1|They have a happy marriage.|Ils ont un mariage heureux.
+to get married|se marier|A2|We're getting married next year.|On se marie l'année prochaine.
+bride|mariée|B1|The bride wore her grandmother's dress.|La mariée portait la robe de sa grand-mère.
+groom|marié|B1|The groom was very nervous.|Le marié était très nerveux.
+best man|témoin (du marié)|B1|He asked his brother to be his best man.|Il a demandé à son frère d'être son témoin.
+honeymoon|lune de miel|B1|They went to Japan on their honeymoon.|Ils sont allés au Japon en lune de miel.
+to divorce|divorcer|B1|His parents divorced when he was ten.|Ses parents ont divorcé quand il avait dix ans.
+to break up|rompre, se séparer|B1|They broke up after three years.|Ils ont rompu après trois ans.
+to fall in love|tomber amoureux|A2|They fell in love at university.|Ils sont tombés amoureux à l'université.
+to bring up|élever (un enfant)|B1|She was brought up by her aunt.|Elle a été élevée par sa tante.
+to raise|élever, lever|B1|They raised three children.|Ils ont élevé trois enfants.
+childhood|enfance|B1|I had a happy childhood.|J'ai eu une enfance heureuse.
+toddler|tout-petit (1 à 3 ans)|B2|A toddler needs constant attention.|Un tout-petit demande une attention constante.
+teenager|adolescent|A2|Teenagers need a lot of sleep.|Les adolescents ont besoin de beaucoup de sommeil.
+pregnant|enceinte|A2|She's six months pregnant.|Elle est enceinte de six mois.
+to be born|naître|A2|I was born in Lyon.|Je suis né à Lyon.
+to grow up|grandir|A2|Where did you grow up?|Où as-tu grandi ?
+ancestor|ancêtre|B2|My ancestors were farmers.|Mes ancêtres étaient agriculteurs.
+close|proche|A2|I'm very close to my brother.|Je suis très proche de mon frère.
+to argue|se disputer|A2|They argue about money.|Ils se disputent à propos d'argent.
+to make up|se réconcilier|B1|They argued, but they made up quickly.|Ils se sont disputés, mais se sont vite réconciliés.
+to trust|faire confiance à|A2|You can trust me.|Tu peux me faire confiance.
+to rely on|compter sur|B1|I know I can rely on you.|Je sais que je peux compter sur toi.
+supportive|qui soutient, encourageant|B2|My family has been very supportive.|Ma famille m'a beaucoup soutenu.
+the elderly|les personnes âgées|B1|This service helps the elderly.|Ce service aide les personnes âgées.
+to look after|s'occuper de|A2|Can you look after the kids tonight?|Tu peux t'occuper des enfants ce soir ?
+to take after|tenir de, ressembler à|B2|He takes after his father.|Il tient de son père.
+widow|veuve|B2|She became a widow at sixty.|Elle est devenue veuve à soixante ans.
+to adopt|adopter|B1|They adopted a little girl.|Ils ont adopté une petite fille.
+# maison|La maison|quotidien
+flat|appartement (GB)|A1|We rent a small flat in the centre.|On loue un petit appartement dans le centre.
+to rent|louer (en tant que locataire)|A2|We're renting until we find a house to buy.|On loue en attendant de trouver une maison à acheter.
+landlord|propriétaire (bailleur)|B1|The landlord raised the rent.|Le propriétaire a augmenté le loyer.
+tenant|locataire|B1|The new tenant moves in on Friday.|Le nouveau locataire emménage vendredi.
+rent|loyer|A2|The rent is due on the first of the month.|Le loyer est dû le premier du mois.
+mortgage|prêt immobilier|B2|It took us twenty years to pay off the mortgage.|Il nous a fallu vingt ans pour rembourser le prêt immobilier.
+to move in|emménager|B1|When are you moving in?|Quand est-ce que vous emménagez ?
+to move out|quitter un logement|B1|He moved out at eighteen.|Il a quitté la maison à dix-huit ans.
+ground floor|rez-de-chaussée (GB)|A2|The kitchen is on the ground floor.|La cuisine est au rez-de-chaussée.
+upstairs|à l'étage|A2|The bedrooms are upstairs.|Les chambres sont à l'étage.
+downstairs|en bas|A2|I left my phone downstairs.|J'ai laissé mon téléphone en bas.
+ceiling|plafond|B1|There's a stain on the ceiling.|Il y a une tache au plafond.
+floor|sol, étage|A1|The keys are on the floor.|Les clés sont par terre.
+roof|toit|A2|The roof needs repairing.|Le toit a besoin d'être réparé.
+wall|mur|A1|We painted the walls white.|On a peint les murs en blanc.
+stairs|escalier|A2|Be careful on the stairs.|Fais attention dans l'escalier.
+basement|sous-sol|B1|The washing machine is in the basement.|La machine à laver est au sous-sol.
+attic|grenier|B1|There are old photos in the attic.|Il y a de vieilles photos au grenier.
+hallway|couloir, entrée|B1|Leave your shoes in the hallway.|Laisse tes chaussures dans l'entrée.
+living room|salon|A1|The living room gets a lot of light.|Le salon est très lumineux.
+furniture|meubles (indénombrable)|A2|We bought some furniture online.|On a acheté des meubles en ligne.
+wardrobe|armoire|A2|The wardrobe is too big for this room.|L'armoire est trop grande pour cette pièce.
+drawer|tiroir|B1|The scissors are in the top drawer.|Les ciseaux sont dans le tiroir du haut.
+shelf|étagère|A2|Put the books back on the shelf.|Remets les livres sur l'étagère.
+couch|canapé|A2|He fell asleep on the couch.|Il s'est endormi sur le canapé.
+armchair|fauteuil|A2|Grandpa always sits in that armchair.|Papi s'assoit toujours dans ce fauteuil.
+curtain|rideau|A2|Could you close the curtains?|Tu pourrais fermer les rideaux ?
+carpet|moquette, tapis|A2|I spilled coffee on the carpet.|J'ai renversé du café sur la moquette.
+rug|tapis|B1|There's a nice rug in front of the fireplace.|Il y a un joli tapis devant la cheminée.
+pillow|oreiller|A2|I can't sleep without my pillow.|Je ne peux pas dormir sans mon oreiller.
+blanket|couverture|A2|Do you need an extra blanket?|Tu as besoin d'une couverture en plus ?
+sheet|drap|A2|I changed the sheets this morning.|J'ai changé les draps ce matin.
+mirror|miroir|A2|She looked at herself in the mirror.|Elle s'est regardée dans le miroir.
+lamp|lampe|A1|Turn off the lamp before you sleep.|Éteins la lampe avant de dormir.
+tap|robinet|B1|The tap is leaking again.|Le robinet fuit encore.
+sink|évier, lavabo|B1|Leave the dishes in the sink.|Laisse la vaisselle dans l'évier.
+toilet|toilettes|A1|The toilet is down the hall.|Les toilettes sont au bout du couloir.
+heating|chauffage|B1|Can we turn the heating on?|On peut allumer le chauffage ?
+radiator|radiateur|B1|The radiator in my room is cold.|Le radiateur de ma chambre est froid.
+fireplace|cheminée|B1|They sat by the fireplace.|Ils se sont assis près de la cheminée.
+key|clé|A1|I can't find my keys.|Je ne trouve pas mes clés.
+lock|serrure|B1|We need to change the lock.|Il faut changer la serrure.
+to lock|fermer à clé|A2|Did you lock the door?|Tu as fermé la porte à clé ?
+plug|prise (mâle), fiche|B1|This plug doesn't fit.|Cette prise ne rentre pas.
+socket|prise murale|B2|Is there a socket near the bed?|Y a-t-il une prise près du lit ?
+light bulb|ampoule|B1|The light bulb has gone out.|L'ampoule a grillé.
+cosy|douillet, chaleureux|B1|It's a small but cosy flat.|C'est un appartement petit mais douillet.
+spacious|spacieux|B1|The kitchen is bright and spacious.|La cuisine est lumineuse et spacieuse.
+yard|jardin (US), cour|B1|The kids are playing in the yard.|Les enfants jouent dans le jardin.
+fence|clôture|B1|We built a fence around the garden.|On a construit une clôture autour du jardin.
+to feel at home|se sentir chez soi|B1|I already feel at home here.|Je me sens déjà chez moi ici.
+# menage|Tâches ménagères et bricolage|quotidien
+chore|corvée, tâche ménagère|B1|We share the household chores.|On se partage les tâches ménagères.
+to do the dishes|faire la vaisselle|A2|It's your turn to do the dishes.|C'est à ton tour de faire la vaisselle.
+to do the laundry|faire la lessive|A2|I do the laundry on Sundays.|Je fais la lessive le dimanche.
+to vacuum|passer l'aspirateur|B1|Could you vacuum the living room?|Tu pourrais passer l'aspirateur dans le salon ?
+to sweep|balayer|B1|He swept the kitchen floor.|Il a balayé le sol de la cuisine.
+to mop|passer la serpillière|B2|I still need to mop the floor.|Il faut encore que je passe la serpillière.
+to dust|faire la poussière|B1|Nobody has dusted these shelves for months.|Personne n'a fait la poussière sur ces étagères depuis des mois.
+to iron|repasser|B1|I hate ironing shirts.|Je déteste repasser les chemises.
+to tidy up|ranger|A2|Tidy up your room before dinner.|Range ta chambre avant le dîner.
+to take out the trash|sortir les poubelles|A2|Don't forget to take out the trash.|N'oublie pas de sortir les poubelles.
+to make the bed|faire le lit|A2|I make the bed every morning.|Je fais le lit tous les matins.
+dishwasher|lave-vaisselle|A2|The dishwasher is full.|Le lave-vaisselle est plein.
+washing machine|machine à laver|A2|The washing machine is making a strange noise.|La machine à laver fait un bruit bizarre.
+fridge|frigo|A1|There's nothing left in the fridge.|Il n'y a plus rien dans le frigo.
+freezer|congélateur|A2|Put the ice cream back in the freezer.|Remets la glace au congélateur.
+oven|four|A2|Preheat the oven to 180 degrees.|Préchauffez le four à 180 degrés.
+detergent|lessive, détergent|B2|We've run out of detergent.|On n'a plus de lessive.
+sponge|éponge|B1|Use a clean sponge.|Utilise une éponge propre.
+broom|balai|B1|The broom is behind the door.|Le balai est derrière la porte.
+bucket|seau|B1|Fill the bucket with warm water.|Remplis le seau d'eau chaude.
+bin|poubelle (GB)|A2|Throw it in the bin.|Jette-le à la poubelle.
+stain|tache|B1|This stain won't come out.|Cette tache ne part pas.
+messy|en désordre|A2|Sorry, the house is a bit messy.|Désolé, la maison est un peu en désordre.
+filthy|crasseux|B2|Your shoes are filthy!|Tes chaussures sont dégoûtantes !
+spotless|impeccable, sans une tache|B2|She keeps her kitchen spotless.|Sa cuisine est toujours impeccable.
+to fix|réparer|A2|Can you fix this chair?|Tu peux réparer cette chaise ?
+tool|outil|A2|I don't have the right tools.|Je n'ai pas les bons outils.
+hammer|marteau|B1|Pass me the hammer, please.|Passe-moi le marteau, s'il te plaît.
+screwdriver|tournevis|B1|You need a small screwdriver.|Il te faut un petit tournevis.
+screw|vis|B1|One screw is missing.|Il manque une vis.
+nail|clou, ongle|B1|He hit his thumb instead of the nail.|Il a tapé sur son pouce au lieu du clou.
+drill|perceuse|B1|Can I borrow your drill?|Je peux emprunter ta perceuse ?
+ladder|échelle|B1|Hold the ladder while I climb.|Tiens l'échelle pendant que je monte.
+paintbrush|pinceau|B1|Wash the paintbrush after use.|Lave le pinceau après utilisation.
+plumber|plombier|B1|We had to call a plumber.|On a dû appeler un plombier.
+electrician|électricien|B1|The electrician is coming tomorrow.|L'électricien vient demain.
+to leak|fuir (liquide)|B1|The pipe has been leaking all night.|Le tuyau a fui toute la nuit.
+pipe|tuyau|B1|A pipe burst in the bathroom.|Un tuyau a éclaté dans la salle de bain.
+to break down|tomber en panne|B1|The boiler broke down in the middle of winter.|La chaudière est tombée en panne en plein hiver.
+out of order|hors service|B1|The lift is out of order.|L'ascenseur est hors service.
+to renovate|rénover|B2|We're renovating the bathroom.|On rénove la salle de bain.
+to assemble|monter, assembler|B2|It took me two hours to assemble the wardrobe.|J'ai mis deux heures à monter l'armoire.
+# routine|Routine de la journée|quotidien
+to wake up|se réveiller|A1|I wake up at six thirty.|Je me réveille à six heures et demie.
+to get up|se lever|A1|She gets up before sunrise.|Elle se lève avant le lever du soleil.
+alarm clock|réveil|A2|My alarm clock didn't go off.|Mon réveil n'a pas sonné.
+to go off|sonner, se déclencher|B1|The alarm went off at five.|L'alarme s'est déclenchée à cinq heures.
+to have a shower|prendre une douche|A1|I have a shower before breakfast.|Je prends une douche avant le petit-déjeuner.
+to brush your teeth|se brosser les dents|A1|Brush your teeth before bed.|Brosse-toi les dents avant de te coucher.
+to shave|se raser|A2|He shaves every other day.|Il se rase un jour sur deux.
+to get dressed|s'habiller|A2|Get dressed, we're late!|Habille-toi, on est en retard !
+towel|serviette (de toilette)|A2|There are clean towels in the cupboard.|Il y a des serviettes propres dans le placard.
+soap|savon|A2|We need soap and shampoo.|Il nous faut du savon et du shampoing.
+to be late|être en retard|A1|Sorry I'm late.|Désolé d'être en retard.
+to be in a hurry|être pressé|A2|I can't talk, I'm in a hurry.|Je ne peux pas parler, je suis pressé.
+to commute|faire le trajet domicile-travail|B2|I commute by train every day.|Je fais le trajet en train tous les jours.
+to have lunch|déjeuner|A1|Let's have lunch together.|Déjeunons ensemble.
+to take a nap|faire une sieste|B1|I took a nap after lunch.|J'ai fait une sieste après le déjeuner.
+to run errands|faire des courses, des démarches|B2|I need to run some errands this afternoon.|J'ai des courses à faire cet après-midi.
+to pick up|aller chercher|A2|I'll pick you up at the station.|Je viendrai te chercher à la gare.
+to drop off|déposer|B1|Can you drop me off at work?|Tu peux me déposer au travail ?
+to get home|rentrer à la maison|A2|What time do you get home?|À quelle heure tu rentres ?
+to stay up late|veiller, se coucher tard|B1|We stayed up late talking.|On a veillé tard à discuter.
+to go to bed|aller se coucher|A1|I usually go to bed at eleven.|Je me couche en général à onze heures.
+to fall asleep|s'endormir|A2|I fell asleep in front of the TV.|Je me suis endormi devant la télé.
+to oversleep|se réveiller trop tard|B2|I overslept and missed the bus.|Je me suis réveillé trop tard et j'ai raté le bus.
+to have a lie-in|faire la grasse matinée|B2|On Sundays, we have a lie-in.|Le dimanche, on fait la grasse matinée.
+exhausted|épuisé|B1|I'm exhausted after that week.|Je suis épuisé après cette semaine.
+to relax|se détendre|A2|I need to relax this weekend.|J'ai besoin de me détendre ce week-end.
+habit|habitude|A2|It's hard to break a bad habit.|C'est dur de perdre une mauvaise habitude.
+used to|avant (habitude passée)|B1|I used to smoke, but I stopped.|Avant je fumais, mais j'ai arrêté.
+to be used to|être habitué à|B1|I'm used to working at night.|Je suis habitué à travailler de nuit.
+to get used to|s'habituer à|B1|You'll get used to the noise.|Tu t'habitueras au bruit.
+to spend time|passer du temps|A2|I spend time with my kids every evening.|Je passe du temps avec mes enfants tous les soirs.
+busy|occupé|A1|I'm busy until five.|Je suis occupé jusqu'à cinq heures.
+schedule|emploi du temps, planning|B1|My schedule is full this week.|Mon planning est plein cette semaine.
+to procrastinate|procrastiner|C1|Stop procrastinating and start now.|Arrête de procrastiner et commence maintenant.
+# vetements|Vêtements et mode|quotidien
+to wear|porter (un vêtement)|A1|He's wearing a blue shirt.|Il porte une chemise bleue.
+to put on|mettre, enfiler|A2|Put on your coat, it's cold.|Mets ton manteau, il fait froid.
+to take off|enlever|A2|Take off your shoes, please.|Enlève tes chaussures, s'il te plaît.
+to try on|essayer (un vêtement)|A2|Can I try on this jacket?|Je peux essayer cette veste ?
+to fit|aller (taille)|B1|These jeans don't fit me anymore.|Ce jean ne me va plus.
+to suit|aller bien (style)|B1|That colour really suits you.|Cette couleur te va vraiment bien.
+to match|être assorti à|B1|Your tie doesn't match your shirt.|Ta cravate n'est pas assortie à ta chemise.
+trousers|pantalon (GB)|A2|These trousers are too long.|Ce pantalon est trop long.
+sweater|pull|A1|It's cold, take a sweater.|Il fait froid, prends un pull.
+hoodie|sweat à capuche|A2|He lives in his old hoodie.|Il ne quitte pas son vieux sweat à capuche.
+suit|costume|A2|You should wear a suit for the interview.|Tu devrais mettre un costume pour l'entretien.
+tie|cravate|A2|I never wear a tie at work.|Je ne porte jamais de cravate au travail.
+belt|ceinture|A2|I need a belt with these trousers.|Il me faut une ceinture avec ce pantalon.
+sock|chaussette|A1|I can never find matching socks.|Je ne trouve jamais deux chaussettes assorties.
+underwear|sous-vêtements|A2|Pack enough underwear for a week.|Prends assez de sous-vêtements pour une semaine.
+scarf|écharpe|A2|She knitted me a scarf.|Elle m'a tricoté une écharpe.
+glove|gant|A2|I lost a glove on the bus.|J'ai perdu un gant dans le bus.
+boots|bottes|A2|You need good boots for the mountains.|Il te faut de bonnes chaussures pour la montagne.
+trainers|baskets (GB)|A2|I bought new trainers for running.|J'ai acheté de nouvelles baskets pour courir.
+high heels|talons hauts|B1|I can't walk in high heels.|Je ne sais pas marcher avec des talons hauts.
+sleeve|manche|B1|Roll up your sleeves.|Remonte tes manches.
+pocket|poche|A2|My phone was in my pocket.|Mon téléphone était dans ma poche.
+button|bouton|A2|A button came off my coat.|Un bouton de mon manteau est tombé.
+zip|fermeture éclair (GB)|B1|The zip is stuck.|La fermeture éclair est coincée.
+jewellery|bijoux (GB)|B1|She doesn't wear much jewellery.|Elle ne porte pas beaucoup de bijoux.
+ring|bague|A2|He gave her a beautiful ring.|Il lui a offert une très belle bague.
+earring|boucle d'oreille|A2|I've lost an earring.|J'ai perdu une boucle d'oreille.
+size|taille|A1|Do you have this in a larger size?|Vous l'avez dans une taille au-dessus ?
+tight|serré|B1|These shoes are too tight.|Ces chaussures sont trop serrées.
+loose|ample, lâche|B1|I prefer loose clothes in summer.|Je préfère les vêtements amples en été.
+casual|décontracté|B1|The dress code is casual.|La tenue est décontractée.
+smart|élégant (GB), intelligent|B1|You look very smart today.|Tu es très élégant aujourd'hui.
+fashionable|à la mode|B1|She always wears fashionable clothes.|Elle porte toujours des vêtements à la mode.
+striped|à rayures|B1|He was wearing a striped T-shirt.|Il portait un tee-shirt à rayures.
+cotton|coton|A2|This shirt is made of cotton.|Cette chemise est en coton.
+leather|cuir|B1|Is it real leather?|C'est du vrai cuir ?
+wool|laine|B1|Wool shrinks in hot water.|La laine rétrécit à l'eau chaude.
+silk|soie|B1|She bought a silk scarf.|Elle a acheté un foulard en soie.
+to shrink|rétrécir|B2|My sweater shrank in the wash.|Mon pull a rétréci au lavage.
+outfit|tenue|B2|I love your outfit!|J'adore ta tenue !
+second-hand|d'occasion|B1|I buy most of my clothes second-hand.|J'achète la plupart de mes vêtements d'occasion.
+# courses|Achats et argent|quotidien
+to afford|avoir les moyens de|B1|We can't afford a new car.|On n'a pas les moyens d'acheter une nouvelle voiture.
+cheap|pas cher, bon marché|A1|The food there is good and cheap.|La nourriture là-bas est bonne et pas chère.
+expensive|cher|A1|That watch is far too expensive.|Cette montre est beaucoup trop chère.
+bargain|bonne affaire|B1|At that price, it's a bargain.|À ce prix-là, c'est une bonne affaire.
+discount|réduction|B1|Is there a student discount?|Y a-t-il une réduction étudiante ?
+sales|soldes|A2|I bought it in the sales.|Je l'ai acheté pendant les soldes.
+for sale|à vendre|A2|Is this bike for sale?|Ce vélo est à vendre ?
+receipt|ticket de caisse, reçu|B1|Keep the receipt in case you want to return it.|Garde le ticket au cas où tu voudrais le rendre.
+refund|remboursement|B1|I'd like a refund, please.|Je voudrais un remboursement, s'il vous plaît.
+to return|rendre, retourner|A2|I'd like to return this item.|Je voudrais retourner cet article.
+to exchange|échanger|B1|Can I exchange it for a smaller size?|Je peux l'échanger contre une taille plus petite ?
+queue|file d'attente (GB)|A2|The queue was endless.|La file était interminable.
+to queue|faire la queue (GB)|B1|We queued for an hour.|On a fait la queue pendant une heure.
+till|caisse (GB)|B1|Please pay at the till.|Veuillez payer à la caisse.
+change|monnaie (rendue)|A2|Keep the change.|Gardez la monnaie.
+cash|espèces|A2|Do you take cash?|Vous acceptez les espèces ?
+coin|pièce de monnaie|A2|I need a coin for the trolley.|Il me faut une pièce pour le chariot.
+banknote|billet de banque|B1|He handed me a fifty-euro banknote.|Il m'a tendu un billet de cinquante euros.
+wallet|portefeuille|A2|I left my wallet at home.|J'ai oublié mon portefeuille à la maison.
+purse|porte-monnaie (GB), sac à main (US)|A2|Her purse was stolen on the metro.|On lui a volé son porte-monnaie dans le métro.
+to withdraw|retirer (de l'argent)|B1|I need to withdraw some money.|Je dois retirer de l'argent.
+cash machine|distributeur de billets|B1|Is there a cash machine nearby?|Y a-t-il un distributeur près d'ici ?
+savings|économies|B1|We used our savings to buy the car.|On a utilisé nos économies pour acheter la voiture.
+to save|économiser|A2|I'm trying to save money.|J'essaie d'économiser.
+to waste|gaspiller|A2|Don't waste your money on that.|Ne gaspille pas ton argent là-dedans.
+to owe|devoir (de l'argent)|B1|You owe me ten euros.|Tu me dois dix euros.
+to lend|prêter|B1|Could you lend me your charger?|Tu pourrais me prêter ton chargeur ?
+to borrow|emprunter|A2|Can I borrow your pen?|Je peux emprunter ton stylo ?
+debt|dette|B1|He's in debt.|Il a des dettes.
+broke|fauché|B2|I'm broke until the end of the month.|Je suis fauché jusqu'à la fin du mois.
+wealthy|riche, aisé|B1|She comes from a wealthy family.|Elle vient d'une famille aisée.
+bill|facture, addition|A2|The electricity bill was huge.|La facture d'électricité était énorme.
+to charge|facturer, faire payer|B1|They charged me twice.|On m'a fait payer deux fois.
+free|gratuit|A1|Entry is free on Sundays.|L'entrée est gratuite le dimanche.
+worth|qui vaut|B1|It's worth the price.|Ça vaut son prix.
+brand|marque|B1|I don't care about the brand.|Je me fiche de la marque.
+customer|client|A2|The customer is always right.|Le client a toujours raison.
+shop assistant|vendeur (en magasin)|A2|Ask the shop assistant for help.|Demande de l'aide au vendeur.
+window shopping|lèche-vitrines|B2|We went window shopping downtown.|On a fait du lèche-vitrines en ville.
+to splash out|faire une folie (dépense)|C1|We splashed out on a fancy hotel.|On a fait une folie en prenant un hôtel chic.
+rip-off|arnaque|B2|Ten euros for a coffee? What a rip-off!|Dix euros le café ? Quelle arnaque !
+to make ends meet|joindre les deux bouts|C1|Many families struggle to make ends meet.|Beaucoup de familles ont du mal à joindre les deux bouts.

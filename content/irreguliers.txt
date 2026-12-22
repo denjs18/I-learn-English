@@ -1,0 +1,102 @@
+be|was/were|been|être|A1
+become|became|become|devenir|A2
+begin|began|begun|commencer|A2
+break|broke|broken|casser|A2
+bring|brought|brought|apporter|A2
+build|built|built|construire|A2
+buy|bought|bought|acheter|A1
+catch|caught|caught|attraper|A2
+choose|chose|chosen|choisir|A2
+come|came|come|venir|A1
+cost|cost|cost|coûter|A2
+cut|cut|cut|couper|A2
+do|did|done|faire|A1
+draw|drew|drawn|dessiner|A2
+drink|drank|drunk|boire|A1
+drive|drove|driven|conduire|A2
+eat|ate|eaten|manger|A1
+fall|fell|fallen|tomber|A2
+feel|felt|felt|ressentir|A2
+fight|fought|fought|se battre|B1
+find|found|found|trouver|A1
+fly|flew|flown|voler (avion)|A2
+forget|forgot|forgotten|oublier|A2
+forgive|forgave|forgiven|pardonner|B1
+get|got|got / gotten (US)|obtenir|A1
+give|gave|given|donner|A1
+go|went|gone|aller|A1
+grow|grew|grown|grandir|B1
+have|had|had|avoir|A1
+hear|heard|heard|entendre|A2
+hide|hid|hidden|cacher|B1
+hit|hit|hit|frapper|B1
+hold|held|held|tenir|B1
+hurt|hurt|hurt|blesser|A2
+keep|kept|kept|garder|A2
+know|knew|known|savoir|A1
+lead|led|led|mener|B1
+learn|learnt / learned|learnt / learned|apprendre|A1
+leave|left|left|partir, laisser|A1
+lend|lent|lent|prêter|B1
+let|let|let|laisser|A2
+lie|lay|lain|être allongé|B2
+lose|lost|lost|perdre|A2
+make|made|made|fabriquer|A1
+mean|meant|meant|signifier|B1
+meet|met|met|rencontrer|A1
+pay|paid|paid|payer|A1
+put|put|put|mettre|A1
+quit|quit|quit|arrêter, démissionner|B1
+read|read (« red »)|read (« red »)|lire|A1
+ride|rode|ridden|faire du (vélo, cheval)|A2
+ring|rang|rung|sonner|B1
+rise|rose|risen|se lever, monter|B1
+run|ran|run|courir|A1
+say|said|said|dire|A1
+see|saw|seen|voir|A1
+sell|sold|sold|vendre|A2
+send|sent|sent|envoyer|A2
+shake|shook|shaken|secouer|B1
+shoot|shot|shot|tirer|B1
+show|showed|shown|montrer|A2
+shut|shut|shut|fermer|A2
+sing|sang|sung|chanter|A2
+sink|sank|sunk|couler|B2
+sit|sat|sat|s'asseoir|A1
+sleep|slept|slept|dormir|A1
+speak|spoke|spoken|parler|A1
+spend|spent|spent|dépenser, passer|A2
+spread|spread|spread|étaler, se propager|B1
+stand|stood|stood|être debout|A2
+steal|stole|stolen|voler (dérober)|A2
+swear|swore|sworn|jurer|B2
+swim|swam|swum|nager|A1
+take|took|taken|prendre|A1
+teach|taught|taught|enseigner|A2
+tear|tore|torn|déchirer|B2
+tell|told|told|raconter|A1
+think|thought|thought|penser|A1
+throw|threw|thrown|jeter|A2
+understand|understood|understood|comprendre|A1
+wake|woke|woken|réveiller|A2
+wear|wore|worn|porter (vêtement)|A2
+win|won|won|gagner|A2
+write|wrote|written|écrire|A1
+bend|bent|bent|plier|B2
+bite|bit|bitten|mordre|B1
+bleed|bled|bled|saigner|B2
+blow|blew|blown|souffler|B1
+burst|burst|burst|éclater|B2
+dig|dug|dug|creuser|B2
+feed|fed|fed|nourrir|B1
+freeze|froze|frozen|geler|B1
+hang|hung|hung|suspendre|B1
+lay|laid|laid|poser|B1
+seek|sought|sought|chercher (soutenu)|C1
+shine|shone|shone|briller|B1
+stick|stuck|stuck|coller|B1
+sting|stung|stung|piquer|B2
+strike|struck|struck|frapper|B2
+sweep|swept|swept|balayer|B2
+weep|wept|wept|pleurer (soutenu)|C1
+withdraw|withdrew|withdrawn|retirer|B2

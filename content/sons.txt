@@ -1,0 +1,61 @@
+@ s01|A1|ship / sheep : i court, i long
+> **/ɪ/** est bref et détendu, entre « i » et « é » (*ship, live, bit*). **/iː/** est long et souriant (*sheep, leave, beat*). Le français n'a que le second : exagère la différence.
+ship|sheep;live|leave;bit|beat;fill|feel;sit|seat;chip|cheap
+* These sheep are on the ship.
+* I live here, but I leave on Friday.
+@ s02|A1|Le son TH
+> Langue **entre les dents**, on souffle. Sans vibration dans *think, three, thanks* ; avec vibration dans *this, mother, they*. Ni « s », ni « z », ni « f ».
+think|sink;three|free;thick|sick;then|zen;mouth|mouse;thin|tin
+* I think these three things are worth the price.
+* My brother is taller than my father.
+@ s03|A1|Le H qui souffle
+> En anglais, le **h se prononce** : un petit souffle, comme sur une vitre. Mais il est muet dans *hour, honest, honour, heir*. Et n'en ajoute pas là où il n'y en a pas !
+hear|ear;hat|at;heat|eat;hair|air;hold|old;hill|ill
+* He is happy to help her at home.
+* It's an honest answer, an hour late.
+@ s04|A2|bad / bed / but
+> **/æ/** (*bad, man*) : bouche grande ouverte, entre « a » et « è ». **/e/** (*bed, men*) : comme « è ». **/ʌ/** (*but, cut*) : un « a » bref et central.
+bad|bed;man|men;cat|cut;sat|set;hat|hut;ran|run
+* The man had a bad cut on his hand.
+* Ten men ran to catch the bus.
+@ s05|A2|Le schwa, voyelle fantôme
+> Les syllabes non accentuées se réduisent à **/ə/**, un « e » très faible : *a**bou**t, **com**fortable (KUMF-tuh-bul), **choc**olate (CHOK-lut), **veg**etable (VEJ-tuh-bul)*. C'est la clé pour comprendre l'anglais rapide.
+* I'd like a cup of tea and some chocolate.
+* It's a comfortable sofa for a couple of friends.
+* Can you wait for a second?
+@ s06|A2|Les finales -ed
+> **/t/** après un son sourd : *worked, stopped, watched*. **/d/** après un son sonore : *called, lived, played*. **/ɪd/** seulement après t ou d : *wanted, needed*. Jamais « worké-d ».
+walked|walk;played|play;wanted|want;needed|need
+* She worked, cooked and washed all day.
+* I needed it, so I called and waited.
+@ s07|B1|L'accent tonique qui change le sens
+> En anglais, une syllabe domine, plus longue et plus haute. Certains couples nom / verbe s'opposent ainsi : *a **RE**cord / to re**CORD**, a **PRE**sent / to pre**SENT**, an **IN**crease / to in**CREASE***.
+> Mal placé, l'accent gêne plus la compréhension qu'un son imparfait.
+* They want to record a new record.
+* Let me present the present I bought you.
+* Photography is his job: he's a photographer.
+@ s08|B1|Lier les mots
+> À l'oral, consonne finale + voyelle initiale se collent : *turn it off* → « tur-ni-toff ». *Want to* → « wanna », *going to* → « gonna », *did you* → « didja ». À reconnaître absolument, même si tu ne les utilises pas.
+* Turn it off and put it on the table.
+* What are you going to do about it?
+* Did you want to come in?
+@ s09|B1|low / law, coat / caught
+> **/əʊ/** glisse (*low, coat, don't*) : « eu-ou ». **/ɔː/** est long et fixe (*law, caught, bought*). Et *won't* se dit avec la glissade, à ne pas confondre avec *want*.
+low|law;coat|caught;boat|bought;won't|want
+* I bought a coat, but I don't like the colour.
+* He won't tell me what he wants.
+@ s10|B1|Le R anglais
+> La langue ne touche rien : elle se recule, lèvres un peu arrondies. À la fin d'un mot, les Britanniques ne le prononcent presque pas (*car, water*), les Américains oui.
+right|light;read|lead;road|load;rock|lock;pray|play
+* The red lorry is really wide.
+* Our rural road runs along the river.
+@ s11|B2|Le rythme : mots forts, mots faibles
+> L'anglais appuie sur les mots qui portent le sens (noms, verbes, adjectifs) et avale le reste (*to, of, and, was, can*). *I **WENT** to the **SHOP** to **GET** some **BREAD**.* Entraîne-toi en tapant le rythme.
+* I went to the shop to get some bread.
+* She should have told us about it earlier.
+* The best way to learn is to make a lot of mistakes.
+@ s12|B2|L'intonation
+> Elle **descend** pour une affirmation ou une question en wh- (*Where do you live?* ↘) et **monte** pour une question fermée (*Are you ready?* ↗). Une voix trop plate peut passer pour de l'ennui ou de la froideur.
+* Where did you put the keys?
+* Are you coming with us tonight?
+* Really? That's amazing news!

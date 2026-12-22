@@ -1,0 +1,173 @@
+# corps|Le corps humain|corps
+head|tête|A1|My head hurts.|J'ai mal à la tête.
+face|visage|A1|Wash your face with cold water.|Lave-toi le visage à l'eau froide.
+hair|cheveux|A1|Her hair is long and dark.|Ses cheveux sont longs et foncés.
+forehead|front|B1|He wiped the sweat from his forehead.|Il a essuyé la sueur de son front.
+eyebrow|sourcil|B1|She raised an eyebrow.|Elle a haussé un sourcil.
+eyelid|paupière|B2|My left eyelid keeps twitching.|Ma paupière gauche n'arrête pas de trembler.
+eyelash|cil|B2|There's an eyelash on your cheek.|Tu as un cil sur la joue.
+cheek|joue|B1|She kissed him on the cheek.|Elle l'a embrassé sur la joue.
+chin|menton|B1|He has a scar on his chin.|Il a une cicatrice au menton.
+jaw|mâchoire|B2|The boxer broke his jaw.|Le boxeur s'est cassé la mâchoire.
+lip|lèvre|A2|My lips are dry in winter.|J'ai les lèvres sèches en hiver.
+tongue|langue|A2|I burned my tongue on the soup.|Je me suis brûlé la langue avec la soupe.
+tooth|dent|A1|The dentist pulled out a tooth.|Le dentiste a arraché une dent.
+gum|gencive, chewing-gum|B2|My gums bleed when I brush.|Mes gencives saignent quand je me brosse les dents.
+throat|gorge|A2|I have a sore throat.|J'ai mal à la gorge.
+neck|cou|A2|My neck is stiff this morning.|J'ai le cou raide ce matin.
+shoulder|épaule|A2|He carried the bag on his shoulder.|Il portait le sac sur l'épaule.
+arm|bras|A1|She broke her arm skiing.|Elle s'est cassé le bras au ski.
+elbow|coude|A2|Take your elbows off the table.|Enlève tes coudes de la table.
+wrist|poignet|B1|I sprained my wrist.|Je me suis foulé le poignet.
+hand|main|A1|Raise your hand if you agree.|Levez la main si vous êtes d'accord.
+finger|doigt|A1|I cut my finger with a knife.|Je me suis coupé le doigt avec un couteau.
+thumb|pouce|A2|He gave me a thumbs up; his thumb was covered in paint.|Il m'a fait un signe du pouce ; son pouce était couvert de peinture.
+fist|poing|B2|He banged his fist on the table.|Il a tapé du poing sur la table.
+chest|poitrine, torse|A2|He felt a pain in his chest.|Il a ressenti une douleur à la poitrine.
+back|dos|A1|My back hurts after gardening.|J'ai mal au dos après le jardinage.
+waist|taille (du corps)|B1|The water came up to my waist.|L'eau m'arrivait à la taille.
+hip|hanche|B1|My grandmother broke her hip.|Ma grand-mère s'est cassé la hanche.
+belly|ventre|B1|The baby has a round belly.|Le bébé a un ventre rond.
+stomach|estomac, ventre|A2|Don't swim on a full stomach.|Ne nage pas l'estomac plein.
+leg|jambe|A1|My legs are tired from walking.|J'ai les jambes fatiguées d'avoir marché.
+thigh|cuisse|B2|This exercise works your thighs.|Cet exercice fait travailler les cuisses.
+knee|genou|A2|I hurt my knee playing football.|Je me suis fait mal au genou en jouant au foot.
+calf|mollet, veau|B2|I got a cramp in my calf.|J'ai eu une crampe au mollet.
+ankle|cheville|B1|She twisted her ankle on the stairs.|Elle s'est tordu la cheville dans l'escalier.
+foot|pied|A1|My left foot is slightly bigger.|Mon pied gauche est légèrement plus grand.
+heel|talon|B1|I have a blister on my heel.|J'ai une ampoule au talon.
+toe|orteil|A2|I hit my toe on the door.|Je me suis cogné l'orteil contre la porte.
+skin|peau|A2|Protect your skin from the sun.|Protège ta peau du soleil.
+bone|os|A2|Milk is good for your bones.|Le lait est bon pour les os.
+muscle|muscle|A2|Every muscle in my body aches.|J'ai mal à tous les muscles.
+blood|sang|A2|There was blood on his shirt.|Il y avait du sang sur sa chemise.
+heart|cœur|A1|My heart was beating fast.|Mon cœur battait vite.
+lung|poumon|B1|Smoking damages your lungs.|Fumer abîme les poumons.
+liver|foie|B2|Alcohol is bad for the liver.|L'alcool est mauvais pour le foie.
+kidney|rein|B2|He donated a kidney to his sister.|Il a donné un rein à sa sœur.
+brain|cerveau|A2|The brain uses a lot of energy.|Le cerveau consomme beaucoup d'énergie.
+spine|colonne vertébrale|B2|Sit straight to protect your spine.|Tiens-toi droit pour protéger ta colonne vertébrale.
+rib|côte|B2|I think I broke a rib.|Je crois que je me suis cassé une côte.
+nerve|nerf|B2|A trapped nerve is very painful.|Un nerf coincé, c'est très douloureux.
+to breathe|respirer|B1|Breathe slowly and relax.|Respire lentement et détends-toi.
+breath|souffle, haleine|B1|Take a deep breath.|Prends une grande inspiration.
+to sweat|transpirer|B1|I always sweat a lot when I run.|Je transpire toujours beaucoup quand je cours.
+to blink|cligner des yeux|B2|The light made me blink.|La lumière m'a fait cligner des yeux.
+to yawn|bâiller|B2|I couldn't stop yawning in the meeting.|Je n'arrêtais pas de bâiller en réunion.
+to sneeze|éternuer|B1|Cats make me sneeze.|Les chats me font éternuer.
+to stretch|s'étirer|B1|Always stretch after running.|Étire-toi toujours après avoir couru.
+to swallow|avaler|B1|It hurts when I swallow.|Ça me fait mal quand j'avale.
+# sante|Santé et médecine|corps
+health|santé|A2|Your health comes first.|Ta santé passe avant tout.
+to feel sick|se sentir malade, avoir la nausée|A2|I feel sick when I read in the car.|J'ai la nausée quand je lis en voiture.
+ill|malade|A2|She's been ill for a week.|Elle est malade depuis une semaine.
+headache|mal de tête|A2|I have a terrible headache.|J'ai un terrible mal de tête.
+stomach ache|mal de ventre|A2|He ate too much and got a stomach ache.|Il a trop mangé et a eu mal au ventre.
+toothache|mal de dents|A2|Toothache is the worst pain.|Le mal de dents est la pire des douleurs.
+cold|rhume|A2|I caught a cold last week.|J'ai attrapé un rhume la semaine dernière.
+flu|grippe|A2|He's in bed with the flu.|Il est au lit avec la grippe.
+fever|fièvre|A2|The baby has a high fever.|Le bébé a beaucoup de fièvre.
+cough|toux|B1|That cough sounds bad.|Cette toux n'a pas l'air bonne.
+runny nose|nez qui coule|B1|I have a runny nose and a cough.|J'ai le nez qui coule et je tousse.
+pain|douleur|A2|Where is the pain exactly?|Où est la douleur exactement ?
+painful|douloureux|B1|Is it painful when I press here?|C'est douloureux quand j'appuie ici ?
+sore|endolori, douloureux|B1|My legs are sore after the hike.|J'ai les jambes endolories après la randonnée.
+to hurt|faire mal|A2|Does it hurt?|Ça fait mal ?
+injury|blessure|B1|A knee injury ended his career.|Une blessure au genou a mis fin à sa carrière.
+wound|plaie|B2|Clean the wound with water.|Nettoyez la plaie à l'eau.
+bruise|bleu, ecchymose|B2|I have a big bruise on my arm.|J'ai un gros bleu au bras.
+swollen|enflé|B2|My ankle is swollen.|Ma cheville est enflée.
+to bleed|saigner|B1|Your nose is bleeding.|Tu saignes du nez.
+rash|éruption cutanée|B2|The cream gave me a rash.|La crème m'a provoqué une éruption cutanée.
+dizzy|pris de vertiges|B1|I feel dizzy when I stand up.|J'ai la tête qui tourne quand je me lève.
+to faint|s'évanouir|B2|She fainted because of the heat.|Elle s'est évanouie à cause de la chaleur.
+to throw up|vomir|B1|He threw up during the flight.|Il a vomi pendant le vol.
+to recover|se remettre, guérir|B1|It took him months to recover.|Il a mis des mois à se remettre.
+to get better|aller mieux|A2|I hope you get better soon.|J'espère que tu iras vite mieux.
+to heal|guérir, cicatriser|B2|The cut healed quickly.|La coupure a vite cicatrisé.
+disease|maladie|B1|It's a rare disease.|C'est une maladie rare.
+appointment|rendez-vous|A2|I have an appointment at three.|J'ai un rendez-vous à trois heures.
+GP|médecin généraliste (GB)|B1|You should see your GP.|Tu devrais voir ton médecin traitant.
+nurse|infirmier, infirmière|A2|The nurse took my blood pressure.|L'infirmière a pris ma tension.
+surgeon|chirurgien|B2|The surgeon explained the operation.|Le chirurgien a expliqué l'opération.
+surgery|chirurgie, opération|B1|She needs surgery on her knee.|Elle doit se faire opérer du genou.
+prescription|ordonnance|B1|You need a prescription for this.|Il vous faut une ordonnance pour ça.
+pharmacy|pharmacie|A2|Is there a pharmacy open on Sundays?|Y a-t-il une pharmacie ouverte le dimanche ?
+painkiller|antidouleur|B1|Take a painkiller and rest.|Prends un antidouleur et repose-toi.
+pill|comprimé, pilule|B1|Take one pill twice a day.|Prenez un comprimé deux fois par jour.
+treatment|traitement|B1|The treatment lasts six weeks.|Le traitement dure six semaines.
+side effect|effet secondaire|B2|Drowsiness is a common side effect.|La somnolence est un effet secondaire courant.
+vaccine|vaccin|B1|The vaccine is free for children.|Le vaccin est gratuit pour les enfants.
+bandage|bandage|B1|The nurse changed my bandage.|L'infirmière a changé mon bandage.
+plaster|pansement (GB), plâtre|B1|Put a plaster on that cut.|Mets un pansement sur cette coupure.
+emergency|urgence|A2|Call this number in an emergency.|Appelez ce numéro en cas d'urgence.
+emergency room|urgences (US)|B1|We spent the night in the emergency room.|On a passé la nuit aux urgences.
+ambulance|ambulance|A2|Someone call an ambulance!|Que quelqu'un appelle une ambulance !
+check-up|bilan de santé|B1|I have a check-up every year.|Je fais un bilan de santé tous les ans.
+symptom|symptôme|B1|What are your symptoms?|Quels sont vos symptômes ?
+insurance|assurance|B1|Do you have health insurance?|Vous avez une assurance maladie ?
+to be allergic to|être allergique à|A2|I'm allergic to penicillin.|Je suis allergique à la pénicilline.
+healthy|sain, en bonne santé|A2|He has a healthy lifestyle.|Il a une vie saine.
+to lose weight|perdre du poids|A2|I'd like to lose some weight.|J'aimerais perdre un peu de poids.
+to gain weight|prendre du poids|B1|I gained weight during the holidays.|J'ai pris du poids pendant les vacances.
+to be on a diet|être au régime|B1|No cake for me, I'm on a diet.|Pas de gâteau pour moi, je suis au régime.
+stress|stress|A2|Exercise reduces stress.|Le sport réduit le stress.
+burnout|épuisement professionnel|B2|He took time off after a burnout.|Il s'est arrêté après un burn-out.
+to quit smoking|arrêter de fumer|B1|She quit smoking two years ago.|Elle a arrêté de fumer il y a deux ans.
+under the weather|patraque|C1|I'm feeling a bit under the weather.|Je me sens un peu patraque.
+# apparence|Apparence physique|corps
+tall|grand (taille)|A1|He's tall and thin.|Il est grand et mince.
+short|petit (taille), court|A1|My sister is quite short.|Ma sœur est assez petite.
+slim|mince|B1|She's slim because she runs a lot.|Elle est mince parce qu'elle court beaucoup.
+skinny|maigre|B1|He was skinny as a teenager.|Il était maigre à l'adolescence.
+overweight|en surpoids|B1|The vet says our cat is overweight.|Le vétérinaire dit que notre chat est en surpoids.
+muscular|musclé|B1|Swimmers are often muscular.|Les nageurs sont souvent musclés.
+bald|chauve|B1|My father went bald at forty.|Mon père est devenu chauve à quarante ans.
+beard|barbe|A2|You look older with a beard.|Tu fais plus vieux avec une barbe.
+moustache|moustache|A2|He shaved off his moustache.|Il s'est rasé la moustache.
+curly|bouclé|A2|Their son has curly hair.|Leur fils a les cheveux bouclés.
+straight|raide, droit|A2|Her hair is naturally straight.|Ses cheveux sont naturellement raides.
+blond|blond|A2|He was blond as a child.|Il était blond quand il était enfant.
+to dye|teindre|B2|She dyed her hair red.|Elle s'est teint les cheveux en rouge.
+wrinkle|ride|B2|He has wrinkles around his eyes.|Il a des rides autour des yeux.
+freckle|tache de rousseur|B2|Her freckles come out in summer.|Ses taches de rousseur ressortent en été.
+scar|cicatrice|B1|The operation left a small scar.|L'opération a laissé une petite cicatrice.
+handsome|beau (homme)|A2|What a handsome man!|Quel bel homme !
+pretty|jolie|A1|She's pretty and very funny.|Elle est jolie et très drôle.
+ugly|laid|A2|That building is really ugly.|Ce bâtiment est vraiment laid.
+good-looking|beau, séduisant|B1|Her new boyfriend is good-looking.|Son nouveau copain est séduisant.
+to look like|ressembler à|A2|You look like your mother.|Tu ressembles à ta mère.
+in his thirties|dans la trentaine|B1|The man was in his thirties.|L'homme avait la trentaine.
+middle-aged|d'âge moyen|B1|A middle-aged couple sat next to us.|Un couple d'âge moyen s'est assis à côté de nous.
+glasses|lunettes|A1|I can't read without my glasses.|Je ne peux pas lire sans mes lunettes.
+haircut|coupe de cheveux|A2|I need a haircut.|J'ai besoin d'une coupe de cheveux.
+hairdresser|coiffeur|A2|I'm going to the hairdresser tomorrow.|Je vais chez le coiffeur demain.
+makeup|maquillage|A2|She doesn't wear makeup at work.|Elle ne se maquille pas pour le travail.
+tattoo|tatouage|B1|How many tattoos do you have?|Tu as combien de tatouages ?
+# sens|Les cinq sens|corps
+sight|vue|B1|He's losing his sight.|Il perd la vue.
+hearing|ouïe|B1|Loud music can damage your hearing.|La musique forte peut abîmer l'ouïe.
+smell|odeur, odorat|A2|What's that smell?|C'est quoi cette odeur ?
+to smell|sentir (odeur)|A2|It smells like coffee in here.|Ça sent le café ici.
+to touch|toucher|A2|Don't touch the paint, it's wet.|Ne touche pas la peinture, elle n'est pas sèche.
+to look at|regarder|A1|Look at that sunset!|Regarde ce coucher de soleil !
+to stare|fixer du regard|B1|It's rude to stare at people.|C'est impoli de fixer les gens.
+to glance|jeter un coup d'œil|B2|She glanced at her watch.|Elle a jeté un coup d'œil à sa montre.
+to notice|remarquer|B1|I didn't notice you were there.|Je n'avais pas remarqué que tu étais là.
+to listen to|écouter|A1|I listen to podcasts in the car.|J'écoute des podcasts en voiture.
+to overhear|entendre par hasard|C1|I overheard their conversation.|J'ai entendu leur conversation par hasard.
+loud|fort (bruit)|A2|The music is too loud.|La musique est trop forte.
+quiet|calme, silencieux|A1|It's a quiet neighbourhood.|C'est un quartier calme.
+noise|bruit|A2|Did you hear that noise?|Tu as entendu ce bruit ?
+silent|silencieux|B1|The room went silent.|La pièce est devenue silencieuse.
+to whisper|chuchoter|B1|Why are you whispering?|Pourquoi tu chuchotes ?
+to shout|crier|A2|There's no need to shout.|Ce n'est pas la peine de crier.
+soft|doux, mou|A2|This blanket is so soft.|Cette couverture est tellement douce.
+rough|rugueux, rude|B1|His hands are rough from work.|Ses mains sont rugueuses à cause du travail.
+smooth|lisse|B1|The stone was perfectly smooth.|La pierre était parfaitement lisse.
+sharp|tranchant, pointu|B1|Be careful, the edge is sharp.|Attention, le bord est tranchant.
+blurry|flou|B2|The photo is a bit blurry.|La photo est un peu floue.
+bright|lumineux, vif|A2|I like bright colours.|J'aime les couleurs vives.
+dark|sombre|A1|It gets dark early in winter.|Il fait nuit tôt en hiver.
+blind|aveugle|B1|The dog helps blind people.|Le chien aide les personnes aveugles.
+deaf|sourd|B1|My grandfather is a little deaf.|Mon grand-père est un peu sourd.

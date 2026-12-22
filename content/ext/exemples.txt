@@ -1,0 +1,96 @@
+afternoon|I finish work in the afternoon.|Je finis le travail dans l'après-midi.
+breakfast|I never skip breakfast.|Je ne saute jamais le petit-déjeuner.
+father|My father taught me to swim.|Mon père m'a appris à nager.
+grandfather|My grandfather was a baker.|Mon grand-père était boulanger.
+grandmother|My grandmother makes the best soup.|Ma grand-mère fait la meilleure soupe.
+grandparent|Every grandparent loves to tell stories.|Tous les grands-parents adorent raconter des histoires.
+kite|The kids are flying a kite on the beach.|Les enfants font voler un cerf-volant sur la plage.
+mum|My mum calls me every Sunday.|Ma maman m'appelle tous les dimanches.
+weekend|What are your plans for the weekend?|Quels sont tes projets pour le week-end ?
+daylight|This room needs more daylight.|Cette pièce manque de lumière du jour.
+diet|A balanced diet is important.|Un régime équilibré est important.
+entertainment|There's live entertainment every evening.|Il y a un divertissement tous les soirs.
+grandson|Her grandson lives in Australia.|Son petit-fils vit en Australie.
+granddaughter|His granddaughter is learning Spanish.|Sa petite-fille apprend l'espagnol.
+shot|I heard a shot in the distance.|J'ai entendu un tir au loin.
+snack|I need a snack before training.|Il me faut un en-cas avant l'entraînement.
+assignment|The assignment is due on Friday.|Le devoir est à rendre vendredi.
+assistance|Thank you for your assistance.|Merci de votre aide.
+canteen|We have lunch at the canteen.|On déjeune à la cantine.
+collapse|The collapse of the bridge shocked everyone.|L'effondrement du pont a choqué tout le monde.
+cycle|It's a vicious cycle.|C'est un cercle vicieux.
+delight|To my delight, she said yes.|À ma grande joie, elle a dit oui.
+flow|The flow of traffic is steady.|Le flux de circulation est régulier.
+folk|They're simple country folk.|Ce sont des gens simples de la campagne.
+jewel|The museum has a rare jewel.|Le musée possède un bijou rare.
+lift|Take the lift to the fifth floor.|Prends l'ascenseur jusqu'au cinquième.
+setting|It's a beautiful setting for a wedding.|C'est un cadre magnifique pour un mariage.
+strip|Cut a strip of paper.|Coupe une bande de papier.
+submarine|The submarine stayed underwater for a month.|Le sous-marin est resté un mois sous l'eau.
+treat|Ice cream is a special treat.|La glace est une petite gâterie.
+trumpet|He plays the trumpet in a jazz band.|Il joue de la trompette dans un groupe de jazz.
+bump|I have a bump on my head.|J'ai une bosse sur la tête.
+assumption|That's just an assumption.|Ce n'est qu'une supposition.
+ban|There's a ban on smoking here.|Il y a une interdiction de fumer ici.
+bookmark|I use a postcard as a bookmark.|J'utilise une carte postale comme marque-page.
+brother-in-law|My brother-in-law is a chef.|Mon beau-frère est chef cuisinier.
+mother-in-law|My mother-in-law is coming for dinner.|Ma belle-mère vient dîner.
+cabinet|The glasses are in the cabinet.|Les verres sont dans le placard.
+fate|It must be fate.|Ça doit être le destin.
+feat|Climbing it alone was an amazing feat.|L'escalader seul était un exploit incroyable.
+grasp|She has a good grasp of the subject.|Elle a une bonne compréhension du sujet.
+microwave|Heat it up in the microwave.|Réchauffe-le au micro-ondes.
+motion|The motion of the boat made me sick.|Le mouvement du bateau m'a donné la nausée.
+nuisance|These flies are a real nuisance.|Ces mouches sont une vraie plaie.
+penalty|The referee gave a penalty.|L'arbitre a sifflé un penalty.
+pitch|The players are on the pitch.|Les joueurs sont sur le terrain.
+rack|Put your coat on the rack.|Mets ton manteau sur le support.
+therapist|My therapist gives good advice.|Mon thérapeute donne de bons conseils.
+thrill|I love the thrill of skiing.|J'adore les sensations fortes du ski.
+trainer|Our trainer was very patient.|Notre formateur était très patient.
+windshield|There's a crack in the windshield.|Il y a une fissure dans le pare-brise.
+appliance|Unplug the appliance before cleaning it.|Débranchez l'appareil avant de le nettoyer.
+irony|The irony is that he was right.|L'ironie, c'est qu'il avait raison.
+tantrum|My son had a tantrum at the supermarket.|Mon fils a fait un caprice au supermarché.
+to assign|She was assigned a new project.|On lui a attribué un nouveau projet.
+to associate|I associate this smell with my childhood.|J'associe cette odeur à mon enfance.
+to convey|Photos convey emotions better than words.|Les photos transmettent mieux les émotions que les mots.
+to relate|How does this relate to our problem?|En quoi cela se rapporte-t-il à notre problème ?
+to unite|Music unites people.|La musique unit les gens.
+to glow|The candles glow in the dark.|Les bougies luisent dans le noir.
+to assure|I assure you it's safe.|Je t'assure que c'est sans danger.
+to convert|They converted the barn into a house.|Ils ont converti la grange en maison.
+to overturn|The wind overturned the table.|Le vent a renversé la table.
+to reckon|I reckon it will take an hour.|Je pense que ça prendra une heure.
+to rhyme|These two words rhyme.|Ces deux mots riment.
+to smash|He smashed a plate by accident.|Il a fracassé une assiette par accident.
+to stink|Your socks stink!|Tes chaussettes puent !
+to underestimate|Never underestimate your opponent.|Ne sous-estime jamais ton adversaire.
+to vanish|My keys have vanished.|Mes clés ont disparu.
+to resent|He resents his brother's success.|Il vit mal le succès de son frère.
+elementary|She took an elementary Spanish course.|Elle a suivi un cours élémentaire d'espagnol.
+merry|Merry Christmas to all of you!|Joyeux Noël à vous tous !
+fancy|We ate at a fancy restaurant.|On a mangé dans un restaurant chic.
+proper|You need proper shoes for hiking.|Il te faut des chaussures convenables pour randonner.
+distant|We heard a distant noise.|On a entendu un bruit lointain.
+hasty|Don't make a hasty decision.|Ne prends pas de décision hâtive.
+shiny|He bought a shiny new car.|Il a acheté une voiture neuve toute brillante.
+stunning|The view is stunning.|La vue est superbe.
+unfriendly|The waiter was a bit unfriendly.|Le serveur était un peu inamical.
+vivid|I have a vivid memory of that day.|J'ai un vif souvenir de ce jour-là.
+irritating|He has an irritating habit.|Il a une habitude irritante.
+keen|She's a keen gardener.|C'est une jardinière enthousiaste.
+moving|It was a moving speech.|C'était un discours émouvant.
+posh|He has a posh accent.|Il a un accent snob.
+waterproof|Is this watch waterproof?|Cette montre est-elle étanche ?
+durable|We need a durable material.|Il nous faut un matériau résistant.
+insecure|He feels insecure about his English.|Il manque d'assurance en anglais.
+meaningless|It's a meaningless detail.|C'est un détail dénué de sens.
+stuffy|It's stuffy in here, open the window.|C'est mal aéré ici, ouvre la fenêtre.
+above|Our neighbours live on the floor above.|Nos voisins habitent à l'étage au-dessus.
+meanwhile|Meanwhile, I'll set the table.|Pendant ce temps, je mets la table.
+genuinely|I'm genuinely sorry.|Je suis sincèrement désolé.
+impatiently|He waited impatiently.|Il attendait impatiemment.
+care|I care about all of you.|Je tiens à vous tous.
+to bless|I feel blessed.|Je me sens béni.
+daunting|The task was daunting.|La tâche était intimidante.

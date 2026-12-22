@@ -1,0 +1,1387 @@
+# c-noms|Noms courants|mots courants
+activity|activité|A1|The town was full of activity.|La ville était pleine d'activité.
+address|adresse|A1|How did you get our address?|Comment as-tu eu notre adresse?
+afternoon|après-midi|A1|I finish work in the afternoon.|Je finis le travail dans l'après-midi.
+age|âge|A1|I used to be your age.|J'avais ton âge.
+airplane|avion|A1|I want to travel by airplane.|Je veux voyager en avion.
+apple|pomme|A1|He ate all of the apple.|Il mangea toute la pomme.
+apron|tablier|A1|My mother has a red apron.|Ma mère porte un tablier rouge.
+art|art|A1|Who buys this type of art?|Qui achète ce genre d'œuvre d'art ?
+aunt|tante|A1|My aunt gave me a camera.|Ma tante m'a donné une caméra.
+autumn|automne|A1|Autumn is just around the corner.|L’automne est déjà sur le point d’arriver.
+baby|bébé|A1|My wife just had a baby.|Ma femme vient d'avoir un bébé.
+bag|sac|A1|Can I have a paper bag?|Puis-je avoir un sac en papier ?
+ball|balle, ballon|A1|The ball went in the net.|Le ballon est allé au fond des filets.
+banana|banane|A1|This is me eating a banana.|C'est moi en train de manger une banane.
+bank|banque|A1|We intend to rob a bank.|On a l'intention de braquer une banque.
+bat|chauve-souris, batte|A1|He hit a ball with the bat.|Il a frappé une balle avec la batte.
+bath|bain|A1|I want to take a bath.|Je veux prendre un bain.
+bathroom|salle de bain|A1|No one is in the bathroom.|Personne ne se trouve dans la salle de bain.
+bean|haricot|A1|I'm planting beans in my garden.|Je plante des haricots dans mon jardin.
+bed|lit|A1|Can I go to bed now?|Puis-je aller au lit maintenant ?
+bedroom|chambre|A1|I have a TV in my bedroom.|J'ai une télé dans ma chambre.
+bell|cloche, sonnette|A1|We listened to the bell ring.|On a écouté la cloche sonner.
+bike|vélo|A1|I ride a bike to work.|Je vais au travail à vélo.
+birth|naissance|A1|What is your date of birth?|Quelle est ta date de naissance ?
+biscuit|biscuit|A1|Have a biscuit.|Prends un biscuit !
+boat|bateau|A1|I have a boat and a car.|J'ai un bateau et une voiture.
+body|corps|A1|It's a type of body piercing.|C'est un type de piercing corporel.
+bottle|bouteille|A1|Give me a bottle of wine.|Donne-moi une bouteille de vin.
+bottom|fond, bas|A1|The boat sank to the bottom.|Le bateau a coulé au fond.
+box|boîte, carton|A1|How do you make a box?|Comment réalises-tu une boîte ?
+boy|garçon|A1|What a big boy he is!|Quel grand garçon il est !
+boyfriend|petit ami, copain|A1|I want to be your boyfriend.|Je veux être ton petit ami.
+breakfast|petit-déjeuner|A1|I never skip breakfast.|Je ne saute jamais le petit-déjeuner.
+brother|frère|A1|He has a brother in Tokyo.|Il a un frère à Tokyo.
+brush|brosse|A1|Where can I buy a brush?|Où puis-je me procurer une brosse ?
+cake|gâteau|A1|I want a piece of cake.|Je veux un morceau de gâteau.
+camera|appareil photo|A1|I wish I had a camera.|J'aimerais avoir un appareil photo.
+candy|bonbon|A1|I want a piece of candy.|Je veux un bonbon.
+cap|casquette|A1|The boy took off his cap.|Le garçon a enlevé sa casquette.
+card|carte|A1|I left my card at home.|J'ai oublié ma carte de crédit à la maison.
+care|soin|A1|I care about all of you.|Je tiens à vous tous.
+cartoon|dessin animé|A1|What's your favorite cartoon?|Quel est ton dessin animé préféré ?
+chair|chaise|A1|The boy sat on a chair.|Le garçon était assis sur une chaise.
+child|enfant|A1|Even a child can do it.|Même un enfant peut le faire.
+circle|cercle|A1|We were seated in a circle.|Nous étions assis en cercle.
+city|ville|A1|I live in a big city.|J'habite dans une grande ville.
+classmate|camarade de classe|A1|Her classmates made fun of her.|Ses camarades de classe se sont moquées d'elle.
+classroom|salle de classe|A1|Do you eat in the classroom?|Manges-tu dans la salle de classe ?
+clock|horloge|A1|My clock seems to be broken.|Mon horloge semble cassée.
+cloth|tissu, chiffon|A1|The cloth was dyed bright red.|Le tissu était teinté d'un rouge éclatant.
+clothes|vêtements|A1|Do you like my new clothes?|Est-ce que tu aimes mes nouveaux vêtements ?
+cloud|nuage|A1|Not a cloud was to be seen.|Aucun nuage n'était en vue.
+coat|manteau|A1|My coat is in the car.|Mon manteau est dans la voiture.
+coffee|café|A1|Give me a cup of coffee.|Donne-moi une tasse de café.
+color|couleur|A1|I like your new hair color.|J'aime ta nouvelle couleur de cheveux.
+conversation|conversation|A1|A new topic came up in conversation.|Un nouveau sujet arriva dans la conversation.
+cook|cuisinier|A1|I want to cook for you.|Je veux cuisiner pour vous.
+copy|copie, exemplaire|A1|I need to make a copy.|Je dois faire une copie.
+cover|couverture|A1|Don't judge a book by its cover.|Ne jugez pas un livre à sa couverture.
+cup|tasse|A1|I'd like a cup of tea.|J'aimerais avoir une tasse de thé.
+dad|papa|A1|I don't know where my dad is.|Je sais pas où est mon papa.
+date|date, rendez-vous|A1|What is your date of birth?|Quelle est votre date de naissance ?
+daughter|fille|A1|I have a son and a daughter.|J'ai un fils et une fille.
+day|jour, journée|A1|Can I take a day off?|Puis-je prendre un jour de congé ?
+dictionary|dictionnaire|A1|Look it up in the dictionary.|Cherche-la dans le dictionnaire.
+difference|différence|A1|I fail to see the difference.|Je ne vois pas la différence.
+dinner|dîner|A1|I was on time for dinner.|J'étais à l'heure pour le dîner.
+dish|plat|A1|How many calories are in this dish?|Combien y a-t-il de calories dans ce plat ?
+doctor|médecin|A1|I need to see a doctor.|Je dois voir un médecin.
+doll|poupée|A1|I gave my sister a doll.|J'ai donné une poupée à ma sœur.
+door|porte|A1|My name is on the door.|Mon nom est sur la porte.
+dream|rêve|A1|It may not be a dream.|Il se peut que ce ne soit pas un rêve.
+dress|robe|A1|Help me zip up my dress.|Aide-moi à fermer ma robe.
+drink|boisson|A1|Can I get you a drink?|Puis-je aller vous chercher une boisson ?
+driver|conducteur, chauffeur|A1|I sat next to the driver.|Je me suis assise à côté de la conductrice.
+ear|oreille|A1|Let me whisper in your ear.|Permettez-moi de vous chuchoter à l'oreille.
+end|fin|A1|I think this is the end.|Je pense que c'est la fin.
+evening|soir, soirée|A1|I am at home every evening.|Je suis chaque soir à la maison.
+example|exemple|A1|I had to set an example.|Je devais montrer l'exemple.
+excuse|excuse|A1|Excuse me. May I get by?|Excusez-moi. Puis-je passer ?
+eye|œil|A1|I got sand in my eye.|J'ai du sable dans l'œil.
+fairy|fée|A1|It was like a fairy tale.|C'était comme un conte de fées.
+family|famille|A1|I read it to my family.|Je l'ai lu à ma famille.
+farm|ferme|A1|I grew up on a farm.|J'ai grandi à la ferme.
+farmer|agriculteur, fermier|A1|He wanted to become a farmer.|Il voulait devenir agriculteur.
+father|père|A1|My father taught me to swim.|Mon père m'a appris à nager.
+flag|drapeau|A1|This is the flag of Japan.|Voici le drapeau japonais.
+food|nourriture|A1|I ate all of the food.|J'ai mangé toute la nourriture.
+foreigner|étranger|A1|His wife seems to be a foreigner.|Sa femme semble être étrangère.
+friend|ami|A1|I like you as a friend.|Je vous apprécie en tant qu'ami.
+fruit|fruit|A1|I eat a lot of fruit.|Je mange beaucoup de fruits.
+future|avenir|A1|I have faith in the future.|J'ai confiance en l'avenir.
+game|jeu|A1|Can I watch your next game?|Puis-je regarder ton prochain jeu ?
+garbage|ordures (US)|A1|The garbage disposal is very loud.|Le broyeur d'ordures est très bruyant.
+garden|jardin|A1|I take care of the garden.|Je m'occupe du jardin.
+girl|fille|A1|A girl sat next to me.|Une fille s'est assise à côté de moi.
+girlfriend|petite amie, copine|A1|I knew you had a girlfriend.|Je savais que tu avais une petite amie.
+glass|verre|A1|Get me a glass of milk.|Prends-moi un verre de lait.
+grade|note (US)|A1|Will this count towards my grade?|Est-ce que ça comptera dans le calcul de ma note ?
+grandfather|grand-père|A1|My grandfather was a baker.|Mon grand-père était boulanger.
+grandmother|grand-mère|A1|My grandmother makes the best soup.|Ma grand-mère fait la meilleure soupe.
+grandparent|grand-parent|A1|Every grandparent loves to tell stories.|Tous les grands-parents adorent raconter des histoires.
+ground|sol, terre|A1|I sat down on the ground.|Je me suis assis sur le sol.
+guy|gars, type|A1|A guy nearly ran into us.|Un gars a failli nous rentrer dedans.
+half|moitié|A1|I'd like to buy half a cake.|Je voudrais acheter une moitié de gâteau.
+hat|chapeau|A1|She got him a new hat.|Elle lui dégota un nouveau chapeau.
+hole|trou|A1|I want you to dig a hole.|Je veux que tu creuses un trou.
+holiday|vacances|A1|When do you go on holiday?|Quand pars-tu en vacances ?
+hometown|ville natale|A1|She was buried in her hometown.|On l'a enterrée dans sa ville natale.
+hope|espoir|A1|It may be our only hope.|Ce pourrait être notre seul espoir.
+hospital|hôpital|A1|I woke up in the hospital.|Je me suis réveillé à l'hôpital.
+hour|heure|A1|I got up an hour ago.|Je me suis levé il y a une heure.
+house|maison|A1|I am in a new house.|Je suis dans une nouvelle maison.
+husband|mari|A1|My husband is a good man.|Mon mari est un chic type.
+information|informations, renseignements|A1|At last, we got the information.|Enfin nous avons eu l'information.
+island|île|A1|The island is warm all year.|L'île est chaude toute l'année.
+jacket|veste|A1|He had a blue jacket on.|Il portait une veste bleue.
+kid|gosse, enfant|A1|She bought a toy for the kid.|Elle a acheté un jouet pour le gosse.
+kiss|baiser, bisou|A1|He stole a kiss from her.|Il lui a volé un baiser.
+kitchen|cuisine|A1|Our cat is in the kitchen.|Notre chat est dans la cuisine.
+kite|cerf-volant|A1|The kids are flying a kite on the beach.|Les enfants font voler un cerf-volant sur la plage.
+lady|dame|A1|I know how to treat a lady.|Je sais comment traiter une dame.
+language|langue|A1|I work at a language school.|Je travaille dans une école de langues.
+leader|chef, dirigeant|A1|I'm the leader of this team.|Je suis le chef de cette équipe.
+lesson|leçon|A1|Have you gone over the lesson?|As-tu révisé la leçon?
+letter|lettre|A1|I got a letter from her.|J'ai reçu une lettre d'elle.
+life|vie|A1|I need you in my life.|J'ai besoin de toi dans ma vie.
+line|ligne|A1|Draw a line from A to B.|Tracez une ligne de A à B.
+list|liste|A1|I'll put it on the list.|Je vais le mettre sur la liste.
+love|amour|A1|He is in love with her.|Il est amoureux d'elle.
+lunch|déjeuner|A1|I ate lunch in a hurry.|J'ai déjeuné en hâte.
+mail|courrier|A1|Did I get any mail this morning?|Est-ce que j'ai reçu du courrier ce matin ?
+meal|repas|A1|She served us a good meal.|Elle nous a servi un bon repas.
+meat|viande|A1|I eat a lot of meat.|Je mange beaucoup de viande.
+medicine|médicament|A1|I was forced to take medicine.|Je fus contraint de prendre des médicaments.
+memory|mémoire, souvenir|A1|I have a very good memory.|Je suis doté d'une excellente mémoire.
+message|message|A1|Can I leave him a message?|Puis-je lui laisser un message ?
+milk|lait|A1|Get me a glass of milk.|Va me chercher un verre de lait.
+mind|esprit|A1|I must bear that in mind.|Je dois garder ça à l'esprit.
+minute|minute|A1|I got up a minute ago.|Je me suis levé il y a une minute.
+moment|moment|A1|Can I see you a moment?|Puis-je te voir un moment ?
+money|argent|A1|I owe a lot of money.|Je dois beaucoup d'argent.
+month|mois|A1|I bought it a month ago.|Je l'ai acheté il y a un mois.
+morning|matin|A1|A dog bit me this morning.|Un chien m'a mordu ce matin.
+mother|mère|A1|I am loved by my mother.|Je suis aimé de ma mère.
+mouth|bouche|A1|I need to rinse my mouth.|Il faut que je me rince la bouche.
+movie|film|A1|Are you going to a movie?|Allez-vous voir un film ?
+mum|maman|A1|My mum calls me every Sunday.|Ma maman m'appelle tous les dimanches.
+musician|musicien|A1|He is something of a musician.|C'est un sacré musicien.
+name|nom|A1|He gave it a new name.|Il lui a donné un nouveau nom.
+night|nuit|A1|I can do this all night.|Je peux le faire toute la nuit.
+nose|nez|A1|Does she have a big nose?|A-t-elle un gros nez ?
+note|note, mot|A1|The story ends on a hopeful note.|L'histoire se termine sur une note d'espoir.
+notebook|cahier, carnet|A1|I need to buy a new notebook.|Je dois acheter un nouveau cahier.
+number|nombre, numéro|A1|It is quite a big number.|C'est un nombre plutôt important.
+office|bureau|A1|He is out of the office.|Il n'est pas au bureau.
+owner|propriétaire|A1|I'm the owner of the house.|Je suis le propriétaire de la maison.
+page|page|A1|Open your book to page ten.|Ouvrez votre livre page dix.
+paint|peinture|A1|Stir the paint with a stick.|Remue la peinture avec un bâton !
+pair|paire|A1|I rented a pair of skis.|J'ai loué une paire de skis.
+palace|palais|A1|She guided me to the palace.|Elle me conduisit au palais.
+pants|pantalon (US)|A1|I bought two pairs of pants.|J'ai acheté deux pantalons.
+paper|papier|A1|I need a pen and paper.|Il me faut un stylo et du papier.
+parent|parent|A1|Being a single parent isn't easy.|Être parent isolé n'est pas facile.
+pen|stylo|A1|My pen is out of ink.|Mon stylo est à court d'encre.
+pencil|crayon|A1|Is this a pen or a pencil?|Est-ce un stylo ou un crayon ?
+people|gens, personnes|A1|A lot of people do that.|Beaucoup de gens font ça.
+person|personne|A1|What kind of person are you?|Quel genre de personne es-tu ?
+picture|image, photo|A1|Is that a picture of me?|Est-ce une image de moi ?
+piece|morceau|A1|Give me a piece of chalk.|Donnez-moi un morceau de craie.
+place|endroit, lieu|A1|I had no place to go.|Je n'avais nul endroit où aller.
+plan|plan, projet|A1|Do we need a Plan B?|Avons-nous besoin d'un plan de secours ?
+pleasure|plaisir|A1|It's a pleasure to be here.|C'est un plaisir d'être ici.
+poem|poème|A1|I know the poem by heart.|Je connais le poème par cœur.
+pool|piscine|A1|He is swimming in the pool.|Il nage dans la piscine.
+price|prix|A1|The price of oil went up.|Le prix du pétrole a augmenté.
+prince|prince|A1|I wish I were a prince.|J'aimerais être un prince.
+problem|problème|A1|I don't find it a problem.|Je ne trouve pas que ce soit un problème.
+quarter|quart|A1|It happened at a quarter past eleven.|Ça s'est déroulé à onze heures et quart.
+question|question|A1|Can I ask you a question?|Puis-je vous poser une question ?
+reader|lecteur|A1|I'm a bit of a reader myself.|Je suis moi-même un peu lecteur.
+ride|tour, trajet|A1|Life is like a roller coaster ride.|La vie est comme un tour sur les montagnes russes.
+room|pièce, chambre|A1|No one is in the room.|Personne ne se trouve dans la pièce.
+rose|rose|A1|She has a rose in her hand.|Elle a une rose dans la main.
+row|rangée|A1|We've lost three games in a row.|Nous avons perdu trois jeux dans un rang.
+salad|salade|A1|I ate a salad for lunch.|J'ai mangé une salade pour le déjeuner.
+sailor|marin|A1|The sailors danced on the deck.|Les marins ont dansé sur le pont.
+sale|vente|A1|These new cars are on sale.|Ces nouveaux véhicules sont en vente.
+seat|siège, place|A1|Did you save me a seat?|Est-ce que tu m'as gardé un siège ?
+sentence|phrase|A1|This sentence needs to be checked.|Cette phrase doit être vérifiée.
+ship|navire, bateau|A1|What kind of ship is that?|De quelle sorte de navire s'agit-il ?
+shirt|chemise|A1|I put on my best shirt.|J'ai mis ma plus belle chemise.
+shoe|chaussure|A1|I have a stone in my shoe.|J'ai un caillou dans la chaussure.
+shop|magasin|A1|I have to open my shop.|Je dois ouvrir mon magasin.
+side|côté|A1|I need you on my side.|J'ai besoin de toi à mes côtés.
+singer|chanteur|A1|I want to become a singer.|Je veux devenir chanteur.
+sister|sœur|A1|Why is my sister so mean?|Pourquoi ma sœur est-elle si méchante ?
+skirt|jupe|A1|Your skirt is way too short.|Ta jupe est beaucoup trop courte.
+smoke|fumée|A1|Do you mind if I smoke?|Est-ce que ça vous dérange si je fume ?
+son|fils|A1|I did this for my son.|J'ai fait ceci pour mon fils.
+soup|soupe|A1|Do you have a soup bowl?|Est-ce que tu as un bol pour la soupe ?
+spot|endroit, tache|A1|We met at the designated spot.|Nous nous sommes rencontrés à l'endroit désigné.
+spring|printemps|A1|I like spring better than fall.|Je préfère le printemps à l'automne.
+stone|pierre|A1|He picked up a red stone.|Il ramassa une pierre rouge.
+store|magasin (US)|A1|Could you go to the store?|Pourriez-vous aller au magasin ?
+subway|métro (US)|A1|Do you have a subway map?|Avez-vous une carte du métro ?
+summer|été|A1|I was at home all summer.|J'étais à la maison tout l'été.
+sun|soleil|A1|The sun is in the sky.|Le Soleil est dans le ciel.
+table|table|A1|A book is on the table.|Il y a un livre sur la table.
+tea|thé|A1|I'd like a cup of tea.|Je voudrais une tasse de thé.
+test|test, contrôle|A1|I want to test my limits.|Je veux tester mes limites.
+theater|théâtre|A1|He loves going to the theater.|Il adore se rendre au théâtre.
+thing|chose|A1|Do one thing at a time.|Fais une seule chose à la fois.
+tiger|tigre|A1|A tiger has escaped from the zoo.|Un tigre s'est échappé du zoo.
+time|temps, heure|A1|He ate it in no time.|Il l'a mangé en peu de temps.
+tomato|tomate|A1|Kids love pasta in tomato sauce.|Les enfants aiment bien les pâtes à la sauce tomate.
+top|haut, sommet|A1|You can have the top bunk.|Tu peux prendre le lit du haut.
+town|ville|A1|I want to go to town.|Je veux aller en ville.
+toy|jouet|A1|She got me a tiny toy.|Elle m'a acheté un petit jouet.
+turn|tour|A1|When do I get my turn?|Quand est-ce que c'est mon tour ?
+uncle|oncle|A1|I want to call my uncle.|Je veux téléphoner à mon oncle.
+vacation|vacances (US)|A1|When do you go on vacation?|Quand pars-tu en vacances ?
+visit|visite|A1|I like to visit my uncle.|J'aime rendre visite à mon oncle.
+waitress|serveuse|A1|Ask the waitress for the menu.|Demande le menu à la serveuse.
+walk|promenade|A1|I was out for a walk.|J'étais sorti me promener.
+watch|montre|A1|I had him fix my watch.|Je lui ai fait réparer ma montre.
+water|eau|A1|We use a lot of water.|Nous utilisons beaucoup d'eau.
+way|chemin, façon|A1|I'm on my way to work.|Je suis sur le chemin du travail.
+week|semaine|A1|I saw her a week ago.|Je l'ai vue il y a une semaine.
+weekend|week-end|A1|What are your plans for the weekend?|Quels sont tes projets pour le week-end ?
+wheel|roue|A1|I feel like a fifth wheel.|J'ai l'impression d'être la cinquième roue du carrosse.
+wife|femme, épouse|A1|I have a wife and kids.|J'ai une femme et des enfants.
+window|fenêtre|A1|I saw it from the window.|Je l'ai vu par la fenêtre.
+winter|hiver|A1|He was born in the winter.|Il est né en hiver.
+wish|souhait, vœu|A1|I wish I were a bird.|Je souhaiterais être un oiseau.
+woman|femme|A1|I saw a woman in black.|J'ai vu une femme en noir.
+word|mot|A1|Don't say a word to me.|Ne me dis pas un mot !
+work|travail|A1|I have to go to work.|Je dois aller au travail.
+worker|ouvrier, travailleur|A1|You're a construction worker, aren't you?|Vous êtes ouvrier du bâtiment, n'est-ce pas ?
+world|monde|A1|I want to see the world.|Je veux voir le monde.
+writer|écrivain|A1|I think he's a great writer.|Je pense que c'est un grand écrivain.
+year|année, an|A1|He made a will last year.|Il a fait un testament l'année dernière.
+zoo|zoo|A1|He took us to the zoo.|Il nous a emmenés au zoo.
+ability|capacité|A2|He is confident of his ability.|Il est confiant dans ses capacités.
+accident|accident|A2|I had an accident at work.|J'ai eu un accident au travail.
+account|compte|A2|Do you have a bank account?|As-tu un compte bancaire ?
+act|acte|A2|It was an act of courage.|Ce fut un acte de courage.
+adventure|aventure|A2|I knew it would be an adventure.|Je savais que cela allait être une aventure.
+advertisement|publicité|A2|Thousands of people were deceived by the advertisement.|Des milliers de personnes furent déçues par la publicité.
+agency|agence|A2|I work at a travel agency.|Je travaille dans une agence de voyage.
+agent|agent|A2|The service agent helped me solve my problem.|L'agent de service m'a aidé à résoudre mon problème.
+air|air|A2|I need to get some air.|Je dois prendre l'air.
+amusement|amusement|A2|She looked at me in amusement.|Elle m'a regardé avec amusement.
+angel|ange|A2|Have you ever seen an angel?|Avez-vous jamais vu un ange ?
+appearance|apparence|A2|I was deceived by her appearance.|J'ai été trompé par son apparence.
+area|zone, région|A2|I live in a rural area.|Je vis en zone rurale.
+argument|dispute, argument|A2|Let's not get into an argument.|Ne nous disputons pas.
+athlete|athlète|A2|I was never a very good athlete.|Je n'ai jamais été un très bon athlète.
+attack|attaque|A2|We decided to attack at dawn.|Nous avons décidé d'attaquer à l'aube.
+attempt|tentative|A2|I succeeded in my first attempt.|Je réussis à ma première tentative.
+attention|attention|A2|Pay attention to what I say.|Faites attention à ce que je dis.
+attitude|attitude|A2|She may not like his attitude.|Il se peut qu'elle n'apprécie pas son attitude.
+award|prix, récompense|A2|I heard you received an award last month.|J'ai entendu dire que vous aviez reçu un prix le mois dernier.
+balcony|balcon|A2|Let's go out on the balcony.|Sortons sur le balcon.
+balloon|ballon|A2|The balloon is filled with air.|Le ballon est rempli d'air.
+base|base|A2|There is a military base near here.|Il y a une base militaire à proximité.
+basket|panier|A2|The cat is in its basket.|Le chat est dans son panier.
+bay|baie|A2|The oil spill polluted the bay.|La marée noire a pollué la baie.
+beauty|beauté|A2|She has an eye for beauty.|Elle a l'œil pour le beau.
+beer|bière|A2|Hey, I got you a beer.|Hey, je t'ai pris une bière.
+beginner|débutant|A2|He did well for a beginner.|Il s'en est bien sorti pour un débutant.
+beginning|début|A2|I was nervous at the beginning.|J'étais nerveuse au début.
+being|être|A2|I like being on my own.|J'apprécie d'être seul.
+bench|banc|A2|I dozed on a park bench.|Je me suis assoupi sur un banc dans un parc.
+bit|peu, morceau|A2|I can talk for a bit.|Je peux parler un peu.
+blackboard|tableau noir|A2|What did he draw on the blackboard?|Qu'a-t-il dessiné au tableau ?
+bookcase|bibliothèque (meuble)|A2|Put the books in the bookcase.|Mets les livres dans la bibliothèque.
+breeze|brise|A2|There is usually a cool breeze here in the evening.|Par ici il y a habituellement une brise fraîche le soir.
+bulb|ampoule, bulbe|A2|The light bulb has burned out.|L'ampoule a grillé.
+bush|buisson|A2|The cat lay hidden in the bushes.|Le chat se tapit dans les buissons.
+businessman|homme d'affaires|A2|He is a promising young businessman.|C'est un jeune homme d'affaires prometteur.
+calendar|calendrier|A2|I hung the calendar on the wall.|J’ai accroché le calendrier au mur.
+capital|capitale|A2|The capital of Japan is Tokyo.|La capitale du Japon est Tokyo.
+captain|capitaine|A2|A major is above a captain.|Un major est au-dessus d'un capitaine.
+cereal|céréales|A2|I'll have some cereal and orange juice.|Je prendrai bien des céréales et du jus d'orange.
+chain|chaîne|A2|It started a chain reaction.|Ça a déclenché une réaction en chaîne.
+challenge|défi|A2|It's going to be a challenge.|Ça va être un défi.
+cigarette|cigarette|A2|Can I bum a cigarette off you?|Puis-je te taper une cigarette ?
+clerk|employé|A2|She was formerly a bank clerk.|Elle était auparavant employée de banque.
+clown|clown|A2|The clown made a funny face.|Le clown faisait un drôle de visage.
+clue|indice|A2|That may be an important clue.|Il se peut que ce soit un indice important.
+coast|côte|A2|His cottage is on the coast.|Son cottage est sur la côte.
+comb|peigne|A2|He doesn't bother to comb his hair.|Il ne prend pas la peine de se peigner.
+committee|comité|A2|We should do it by committee.|Nous devrions le faire en comité.
+competition|concurrence, compétition|A2|We face competition from foreign suppliers.|Nous faisons face à la concurrence des fournisseurs étrangers.
+complaint|plainte, réclamation|A2|How can I file a complaint?|Comment puis-je déposer une plainte ?
+concern|inquiétude, préoccupation|A2|I'm not too concerned about it.|Ça ne m'inquiète pas outre mesure.
+condition|condition, état|A2|He is in good physical condition.|Il est en bonne condition physique.
+consequence|conséquence|A2|I didn't think of the consequences.|Je n'ai pas pensé aux conséquences.
+contact|contact|A2|I was told to contact you.|On m'a dit de prendre contact avec vous.
+control|contrôle|A2|I have no control over it.|Je n'en ai aucun contrôle.
+cost|coût|A2|How much did it cost us?|Combien ça nous a coûté ?
+couple|couple|A2|The couple led a happy life.|Le couple vécut une vie heureuse.
+creature|créature|A2|Human beings are social creatures.|Les êtres humains sont des créatures sociales.
+credit|crédit, mérite|A2|Can I use a credit card?|Puis-je utiliser une carte de crédit ?
+cross|croix|A2|Cross out all the wrong answers.|Fais une croix sur toutes les mauvaises réponses.
+crowd|foule|A2|I met him in the crowd.|Je l'ai rencontré dans la foule.
+crown|couronne|A2|The king always wears a crown.|Le roi porte toujours une couronne.
+cruise|croisière|A2|It is a luxury cruise.|C'est une croisière de luxe.
+cupboard|placard|A2|Did you look in the cupboard?|Tu as regardé dans le placard ?
+dam|barrage|A2|I live next to a dam.|Je vis à côté d'un barrage.
+dancer|danseur|A2|I'm not a very good dancer.|Je ne suis pas très bon danseur.
+danger|danger|A2|He is a danger to society.|Il est un danger pour la société.
+daylight|lumière du jour|A2|This room needs more daylight.|Cette pièce manque de lumière du jour.
+death|mort|A2|Is death the only way out?|La mort est-elle la seule délivrance ?
+debate|débat|A2|It wasn't much of a debate.|C'était à peine un débat.
+dentist|dentiste|A2|I've got to see a dentist.|Je dois voir un dentiste.
+description|description|A2|He fits the description in the newspaper.|La description dans le journal lui correspond.
+desert|désert|A2|The Sahara is a big desert.|Le Sahara est un grand désert.
+detail|détail|A2|He explained the rules in detail.|Il a expliqué les règles en détail.
+diamond|diamant|A2|He ran away with the diamond.|Il s'enfuit avec le diamant.
+diary|journal intime, agenda|A2|I used to keep a diary.|J'avais l'habitude de tenir un journal.
+diet|régime|A2|A balanced diet is important.|Un régime équilibré est important.
+difficulty|difficulté|A2|Is he aware of the difficulty?|Est-il conscient des difficultés ?
+direction|direction|A2|She cast an eye in his direction.|Elle jeta un regard dans sa direction.
+disadvantage|inconvénient|A2|City life has advantages and disadvantages.|Vivre en ville a ses avantages et ses inconvénients.
+discussion|discussion|A2|I took part in the discussion.|J'ai participé à la discussion.
+drug|drogue, médicament|A2|The police uncovered a major drug operation.|La police a mis au jour un trafic de drogue de premier plan.
+drugstore|pharmacie (US)|A2|Where's the nearest drugstore?|Où se trouve la pharmacie la plus proche ?
+earth|terre|A2|We all live on planet Earth.|Nous vivons tous sur la planète Terre.
+effect|effet|A2|This medicine has no side effects.|Ce médicament n'a pas d'effets secondaires.
+effort|effort|A2|He made no effort to apologize.|Il ne fit aucun effort pour présenter ses excuses.
+elephant|éléphant|A2|An elephant has a long nose.|L'éléphant a un long nez.
+elevator|ascenseur (US)|A2|The elevator is out of order.|L'ascenseur est hors service.
+entertainment|divertissement|A2|There's live entertainment every evening.|Il y a un divertissement tous les soirs.
+entrance|entrée|A2|How much is the entrance fee?|Combien coûte l'entrée ?
+envelope|enveloppe|A2|Who gave that envelope to you?|Qui t'a donné cette enveloppe ?
+envy|envie, jalousie|A2|I have to say I envy you.|Je dois dire que je t'envie.
+error|erreur|A2|That was an error on my part.|Ce fut une erreur de ma part.
+escape|évasion|A2|His attempt to escape was successful.|Sa tentative d'évasion fut couronnée de succès.
+expert|expert|A2|Are you an expert on this?|Êtes-vous un expert en la matière ?
+explanation|explication|A2|I don't owe you an explanation.|Je ne te dois pas d'explication.
+expression|expression|A2|This expression might come in handy.|Cette expression pourrait s'avérer utile.
+fact|fait|A2|I was aware of that fact.|J'étais au courant de ce fait.
+fare|prix du billet, tarif|A2|What's the bus fare?|Quel est le tarif du bus ?
+fault|faute|A2|Is it your fault or ours?|Est-ce de votre faute ou de la nôtre ?
+feather|plume|A2|The bird was covered with white feathers.|L'oiseau était couvert de plumes blanches.
+fee|frais, honoraires|A2|There's no membership fee for joining.|Il n'y a pas de frais d'adhésion pour devenir membre.
+fiction|fiction|A2|He can't tell fact from fiction.|Il n'arrive pas à distinguer la réalité de la fiction.
+fighter|combattant|A2|Our fighters averaged 430 missions a day.|Nos combattants ont effectué une moyenne de 430 missions par jour.
+figure|chiffre, silhouette|A2|Could you give me a rough figure?|Pourrais-tu me donner un chiffre approximatif ?
+flea|puce|A2|Let's go to the flea market tomorrow.|Allons au marché aux puces, demain !
+fool|idiot, imbécile|A2|Do you think I'm a fool?|Penses-tu que je sois idiot ?
+force|force|A2|You can't force me to go.|Vous ne pouvez pas me forcer à y aller.
+fortune|fortune|A2|He left his son a fortune.|Il a laissé une fortune à son fils.
+frame|cadre|A2|We need a frame for this picture.|Nous avons besoin d'un cadre pour cette photo.
+friendship|amitié|A2|Friendship is a matter of trust.|L'amitié est question de confiance.
+garage|garage|A2|My car is in the garage.|Ma voiture est dans le garage.
+gas|gaz, essence (US)|A2|Did you turn off the gas?|As-tu fermé le gaz ?
+grandson|petit-fils|A2|Her grandson lives in Australia.|Son petit-fils vit en Australie.
+granddaughter|petite-fille|A2|His granddaughter is learning Spanish.|Sa petite-fille apprend l'espagnol.
+guard|garde|A2|I let my guard down momentarily.|J'ai momentanément baissé la garde.
+handbag|sac à main|A2|Will this fit in your handbag?|Ça tiendra dans ton sac à main ?
+happiness|bonheur|A2|Do you know what happiness is?|Sais-tu ce qu'est le bonheur ?
+harvest|récolte, moisson|A2|We all helped with the harvest.|Nous avons tous aidé à la récolte.
+heat|chaleur|A2|Heat is a form of energy.|La chaleur est une forme d'énergie.
+hero|héros|A2|I want to be a hero.|Je veux être un héros.
+highway|autoroute (US)|A2|This highway saves us a lot of time.|Cette autoroute nous fait gagner beaucoup de temps.
+honor|honneur|A2|Our family honor is at stake.|L'honneur de notre famille est en jeu.
+horror|horreur|A2|I'm going to see a horror film.|Je vais regarder un film d'horreur.
+hunter|chasseur|A2|The hunter hunted rabbits with his dog.|Un chasseur chassait des lièvres avec son chien.
+imagination|imagination|A2|It could just be your imagination.|Ce pourrait n'être que votre imagination.
+impact|impact|A2|The car bumper absorbed some of the impact.|Le pare-chocs de la voiture a absorbé une partie de l'impact.
+importance|importance|A2|It is of the utmost importance.|C'est de la plus haute importance.
+independence|indépendance|A2|Kenya gained its independence in 1963.|Le Kenya a accédé à l'indépendance en 1963.
+influence|influence|A2|I don't want to influence your decision.|Je ne veux pas influencer ta décision.
+insect|insecte|A2|She has a strong dislike of insects.|Elle déteste les insectes.
+intelligence|intelligence|A2|Apes rank above dogs in intelligence.|Les grands singes ont un niveau d'intelligence supérieur à celui des chiens.
+interest|intérêt|A2|Do any of these interest you?|Est-ce que certains d’entre eux vous intéressent ?
+invention|invention|A2|Necessity is the mother of invention.|La nécessité est mère de l'invention.
+junk|camelote|A2|It's a piece of junk.|C'est une camelote.
+kingdom|royaume|A2|He was banished from the kingdom.|Il fut banni du royaume.
+lack|manque|A2|I'm tired from lack of sleep.|Je suis fatigué par manque de sommeil.
+landscape|paysage|A2|The landscape is unfamiliar to me.|Ce paysage ne m'est pas familier.
+lane|voie, ruelle|A2|Don't change lanes without signaling.|Ne change pas de voie sans mettre ton clignotant.
+laziness|paresse|A2|I'm fed up with her laziness.|J'en ai assez de sa paresse.
+lead|avance, plomb|A2|This is as heavy as lead.|C'est aussi lourd que du plomb.
+learner|apprenant|A2|I'm a fast learner.|J'apprends vite.
+leisure|loisirs|A2|She spends her leisure time making dolls.|Elle passe son temps de loisirs à faire des poupées.
+lemonade|limonade|A2|If life deals you lemons, make lemonade.|Si la vie vous donne des citrons, faites-en de la limonade.
+level|niveau|A2|The water level is very high.|Le niveau de l'eau est très élevé.
+lifestyle|mode de vie|A2|Their traditional lifestyle was destroyed.|Leur mode de vie traditionnel a été détruit.
+load|charge|A2|Help me to load the truck.|Aide-moi à charger le camion.
+lover|amant|A2|The lovers exchanged numerous letters.|Les amants échangèrent de nombreuses lettres.
+male|mâle|A2|Is that dog male or female?|Ce chien est-il un mâle ou une femelle?
+mall|centre commercial (US)|A2|I can't go to the mall.|Je ne peux pas me rendre à la galerie commerciale.
+manner|manière|A2|He is careful about his manners.|Il fait attention à ses manières.
+material|matériau, matière|A2|She's collecting material for a book.|Elle rassemble du matériel pour un livre.
+meaning|sens, signification|A2|Tell me the meaning of life.|Dites-moi le sens de la vie.
+medal|médaille|A2|He won a gold medal.|Il a emporté une médaille d'or.
+member|membre|A2|I'm a member of the team.|Je suis membre de l'équipe.
+metal|métal|A2|This box is made of metal.|Cette boîte est en métal.
+method|méthode|A2|This is the very best method.|Ceci est la meilleure méthode.
+midnight|minuit|A2|He rang me up at midnight.|Il m'a téléphoné à minuit.
+model|modèle|A2|The sales of this model took off.|Les ventes de ce modèle se sont envolées.
+mug|tasse, mug|A2|The mug shattered into a thousand pieces.|La tasse haute s'est brisée en mille morceaux.
+mystery|mystère|A2|This is a mystery to us.|C'est un mystère pour nous.
+napkin|serviette (de table)|A2|I wrote it down on a napkin.|Je l'ai écrit sur une serviette.
+nation|nation|A2|Japan has become a powerful nation.|Le Japon est devenu une nation puissante.
+noon|midi|A2|We are to meet at noon.|Nous avons rendez-vous à midi.
+oak|chêne|A2|This oak tree is very old.|Ce chêne est très vieux.
+occupation|profession, métier|A2|Her occupation is teaching.|Sa profession est d'enseigner.
+offer|offre|A2|Can I offer you a drink?|Puis-je vous offrir un verre ?
+omelet|omelette|A2|I can't even cook an omelet.|Je ne sais même pas cuisiner une omelette.
+opportunity|occasion, opportunité|A2|I know it's a great opportunity.|Je sais qu'il s'agit d'une occasion en or.
+orphan|orphelin|A2|The couple decided to adopt an orphan.|Le couple décida d'adopter un orphelin.
+painter|peintre|A2|He was born to be a painter.|Il était né pour être peintre.
+pal|copain|A2|They were talking together like old pals.|Ils se parlaient comme de vieux copains.
+pan|poêle, casserole|A2|Take the pan off the fire.|Retire la poêle du feu.
+panic|panique|A2|This is no time to panic.|Ce n'est pas le moment de paniquer.
+passage|passage|A2|Translate the passage word for word.|Traduis le passage mot à mot.
+passenger|passager|A2|How many passengers are on board?|Combien de passagers sont à bord ?
+path|chemin, sentier|A2|He cleared the path of snow.|Il dégagea la neige du chemin.
+performance|performance, représentation|A2|I'm not satisfied with your performance.|Je ne suis pas satisfait de ta performance.
+perfume|parfum|A2|I decided not to buy perfume.|J'ai décidé de ne pas acheter de parfum.
+permission|permission|A2|She got permission to use the car.|Elle eut la permission d'utiliser la voiture.
+personality|personnalité|A2|She has a very strong personality.|Elle a une très forte personnalité.
+photograph|photographie|A2|The photograph is black and white.|La photographie est en noir et blanc.
+photographer|photographe|A2|I want to be a nature photographer.|Je veux être photographe de la nature.
+pile|pile, tas|A2|Whose pile of junk is this?|À qui est ce tas de ferraille ?
+pilot|pilote|A2|He decided to become a pilot.|Il a décidé de devenir pilote.
+pity|pitié, dommage|A2|I don't want to be pitied.|Je ne veux pas qu'on ait pitié de moi.
+planet|planète|A2|What planet do you live on?|Sur quelle planète vis-tu ?
+playground|aire de jeux, cour de récréation|A2|Every playground has its bully.|Toutes les cours de récréation ont leur tyran.
+police|police|A2|I can't go to the police.|Je ne peux pas aller à la police.
+policeman|policier|A2|A policeman came up to me.|Un policier vint à moi.
+position|position|A2|Let me make my position clear.|Permettez-moi d'exprimer clairement ma position.
+power|pouvoir, puissance|A2|I'll do everything in my power.|Je ferai tout ce qui est en mon pouvoir.
+prediction|prédiction|A2|His prediction has come true.|Sa prédiction s'est réalisée.
+pressure|pression|A2|I don't want to pressure you.|Je ne veux pas te mettre la pression.
+pride|fierté, orgueil|A2|You are my pride and joy.|Tu es ma fierté et ma joie.
+product|produit|A2|This product is fun to use.|Ce produit est marrant à utiliser.
+production|production|A2|We made a resolution to increase production.|Nous avons pris la résolution d'augmenter la production.
+pronunciation|prononciation|A2|Why's your French pronunciation so good?|Pourquoi ta prononciation française est si bonne ?
+public|public|A2|He made fun of me in public.|Il s'est moqué de moi en public.
+purpose|but, objectif|A2|What is the purpose of life?|Quel est le but de la vie ?
+quality|qualité|A2|If you want quality, pay for it.|Si vous voulez de la qualité, payez-en le prix !
+raincoat|imperméable|A2|You'd better put on a raincoat.|Tu ferais mieux de mettre un imperméable.
+range|gamme, portée|A2|It's only effective at close range.|Ce n'est efficace qu'à courte portée.
+ray|rayon|A2|Ultraviolet rays are harmful to us.|Les rayons ultraviolets nous sont nuisibles.
+refrigerator|réfrigérateur|A2|My refrigerator is out of order.|Mon réfrigérateur est en panne.
+repair|réparation|A2|My bicycle is in need of repair.|Mon vélo a besoin de réparations.
+request|demande|A2|I have a request to make.|J'ai une demande à faire.
+response|réponse|A2|I'm sorry for the late response.|Je suis désolé de la réponse tardive.
+road|route|A2|May I have a road map?|Puis-je avoir une carte routière ?
+roll|petit pain, rouleau|A2|How many rolls did Tom make?|Combien de petits pains Tom a-t-il préparés ?
+romance|romance, idylle|A2|I thought you didn't like romance movies.|Je pensais que tu n'aimais pas les films romantiques.
+rope|corde|A2|I let go of the rope.|J'ai lâché la corde.
+sake|intérêt, bien|A2|I did so for the sake of my health.|Je l'ai fait pour le bien de ma santé.
+salt|sel|A2|Do I need to add salt?|Est-ce que je dois ajouter du sel ?
+sample|échantillon|A2|They sent me a free sample.|Ils m'ont envoyé un échantillon gratuit.
+sauce|sauce|A2|I'd like the sauce on the side.|Mettez la sauce séparément s'il vous plait.
+sausage|saucisse|A2|They don't eat sausage or ham.|Ils ne mangent ni saucisse ni jambon.
+scale|échelle, balance|A2|The factories are producing on a large scale.|Les usines produisent à grande échelle.
+scenery|paysage|A2|We gazed at the beautiful scenery.|Nous avons contemplé le beau paysage.
+scissors|ciseaux|A2|I need a pair of scissors.|J'ai besoin d'une paire de ciseaux.
+scream|cri, hurlement|A2|Scream as loud as you can.|Crie aussi fort que possible.
+search|recherche|A2|I need to search for my pen.|Je dois rechercher mon stylo.
+seaside|bord de mer|A2|The travelers stayed at a seaside hotel.|Les voyageurs séjournèrent dans un hôtel au bord de la mer.
+secret|secret|A2|Can I tell you a secret?|Puis-je te confier un secret ?
+secretary|secrétaire|A2|My secretary said it was urgent.|Mon secrétaire a dit que c'était urgent.
+semester|semestre|A2|She is working hard this semester.|Elle travaille dur, ce semestre.
+sense|sens|A2|It is true in a sense.|C'est vrai, en un sens.
+shade|ombre, abat-jour|A2|Let's go sit in the shade.|Allons nous asseoir à l'ombre.
+shadow|ombre|A2|He is afraid of his own shadow.|Il a peur de son ombre.
+shape|forme|A2|I saw a shape in the dark.|Je vis une forme dans l'obscurité.
+shell|coquillage, coquille|A2|They collected shells on the beach.|Ils ramassèrent des coquillages sur la plage.
+shock|choc|A2|It was a shock to me.|Ça a été un choc pour moi.
+shot|coup de feu, tir|A2|I heard a shot in the distance.|J'ai entendu un tir au loin.
+silence|silence|A2|I like to eat in silence.|J'aime dîner en silence.
+situation|situation|A2|I know what the situation is.|Je sais quelle est la situation.
+snack|en-cas, casse-croûte|A2|I need a snack before training.|Il me faut un en-cas avant l'entraînement.
+society|société|A2|We live in a civilized society.|Nous vivons dans une société civilisée.
+soldier|soldat|A2|Have you ever been a soldier?|Avez-vous déjà été soldat ?
+solution|solution|A2|I have a solution in mind.|J'ai une solution en tête.
+sound|son, bruit|A2|When did you hear the sound?|Quand avez-vous entendu le son ?
+space|espace, place|A2|I need a little more space.|J'ai besoin d'un peu plus d'espace.
+speaker|orateur, enceinte|A2|He was not a good speaker.|Il n'a pas été un bon orateur.
+stair|marche|A2|She quickly went up the stairs.|Elle a monté les marches quatre à quatre.
+stamp|timbre|A2|I need to get a stamp.|J'ai besoin d'un timbre.
+state|état|A2|I'm in a state of shock.|Je suis en état de choc.
+statement|déclaration, affirmation|A2|I want to make a statement.|Je veux faire une déclaration.
+statue|statue|A2|The statue is missing its head.|La tête manque à la statue.
+stove|cuisinière, poêle|A2|This stove is easy to use.|Cette cuisinière est facile à utiliser.
+strategy|stratégie|A2|I think we need a new strategy.|Je pense que nous avons besoin d'une nouvelle stratégie.
+string|ficelle, corde|A2|He bound the package with a string.|Il attacha le paquet avec une ficelle.
+stuff|trucs, affaires|A2|Do you use all this stuff?|Utilises-tu tous ces trucs ?
+style|style|A2|What style of furniture would you like?|Quel style de meubles vous plairait ?
+success|succès, réussite|A2|I owe my success to him.|Je lui dois mon succès.
+sunflower|tournesol|A2|Be careful when carrying sunflower oil.|Soyez prudents lorsque vous transportez de l'huile de tournesol.
+sunglasses|lunettes de soleil|A2|I bought a pair of sunglasses.|J'ai acheté une paire de lunettes de soleil.
+sunlight|lumière du soleil|A2|Sunlight ripens and sweetens the grapes.|La lumière du soleil fait mûrir les raisins et les rend plus sucrés.
+supper|souper, dîner|A2|What time do you eat supper?|À quelle heure soupez-vous ?
+swimsuit|maillot de bain|A2|That swimsuit looks really good on you.|Ce maillot de bain va vraiment bien sur toi.
+symbol|symbole|A2|A dove is a symbol of peace.|Une colombe est un symbole de paix.
+system|système|A2|I know how the system works.|Je sais comment fonctionne le système.
+talent|talent|A2|He had a talent for painting.|Il était doté d'un talent pour la peinture.
+tape|ruban adhésif, bande|A2|Do you have any tape?|As-tu du ruban adhésif ?
+tear|larme|A2|A tear ran down her cheek.|Une larme coula le long de sa joue.
+text|texte|A2|Text me when you get home.|Envoie-moi un texto quand tu rentres.
+textbook|manuel|A2|That textbook is out of date.|Ce manuel est obsolète.
+timetable|horaires, emploi du temps|A2|May I have a timetable?|Puis-je disposer d'un horaire ?
+title|titre|A2|What's the title of the book?|Quel est le titre du livre ?
+toast|toast, pain grillé|A2|I'd like to make a toast.|J'aimerais porter un toast.
+tone|ton|A2|Don't take that tone with me.|Ne prends pas ce ton avec moi.
+toothbrush|brosse à dents|A2|I brush my teeth with a toothbrush.|Je me brosse les dents avec une brosse à dents.
+tour|visite, tournée|A2|We toured all the major cities.|Nous avons visité toutes les villes importantes.
+tourist|touriste|A2|I would like a tourist visa.|J'aimerais un visa touristique.
+trade|commerce, métier|A2|The two nations have strong trade ties.|Les deux nations ont de forts liens commerciaux.
+traffic|circulation|A2|There was a lot of traffic.|Il y avait beaucoup de circulation.
+trap|piège|A2|Do you think it's a trap?|Tu penses que c'est un piège ?
+treasure|trésor|A2|This ball is that boy's treasure.|Ce ballon est le trésor de ce garçon.
+trick|tour, ruse|A2|She played a trick on my sister.|Elle a joué un tour à ma sœur.
+trouble|ennuis, problème|A2|I'm in a lot of trouble.|J'ai de gros ennuis.
+tune|air, mélodie|A2|He began to whistle a tune.|Il commença à siffler un air.
+value|valeur|A2|This article is of no value.|Cet article n'a aucune valeur.
+view|vue|A2|It wasn't much of a view.|C'était plutôt limité, comme point de vue.
+visitor|visiteur|A2|The visitor sat across from me.|Le visiteur s'assit en face de moi.
+vocabulary|vocabulaire|A2|I want to build up my vocabulary.|Je veux enrichir mon vocabulaire.
+voice|voix|A2|I thought I heard a voice.|J'ai pensé entendre une voix.
+wealth|richesse|A2|He owes his wealth to good luck.|Il doit sa richesse à la bonne fortune.
+website|site web|A2|This is not a dating website.|Ce n'est pas un site de rencontres.
+wheelchair|fauteuil roulant|A2|Does an electric wheelchair require a driver's license?|Un fauteuil roulant électrique requiert-il un permis de conduire ?
+wine|vin|A2|I drink a lot of wine.|Je bois beaucoup de vin.
+winner|gagnant, vainqueur|A2|What does the winner get?|Qu'est-ce que le gagnant reçoit ?
+wisdom|sagesse|A2|My wisdom teeth are coming in.|Mes dents de sagesse poussent.
+youth|jeunesse|A2|It reminds me of my youth.|Ça me rappelle ma jeunesse.
+education|éducation|A2|Education is the key to success.|L'éducation est la clé du succès.
+ambition|ambition|A2|He was a man of great ambition.|C'était un homme d'une grande ambition.
+eyes|yeux|B1|I got soap in my eyes.|Je me suis pris du savon dans les yeux.
+comfort|confort, réconfort|B1|I want to live in comfort.|Je souhaite vivre dans le confort.
+maximum|maximum|B1|That's the maximum.|C'est le maximum.
+absence|absence|B1|His absence was due to illness.|Son absence a été causée par une maladie.
+access|accès|B1|How do you access the Internet?|Comment fais-tu pour avoir accès à l'internet ?
+accountant|comptable|B1|I know you hired an accountant.|Je sais que vous avez engagé un comptable.
+accuracy|précision, exactitude|B1|We need to check this report for accuracy.|Nous devons vérifier l'exactitude de ce rapport.
+ache|douleur|B1|I have a dull ache here.|J'ai une douleur sourde ici.
+achievement|réussite, exploit|B1|What do you consider your greatest achievement?|Que considères-tu comme ta plus grande réussite ?
+actress|actrice|B1|I want to be an actress.|Je veux devenir actrice.
+admission|admission, aveu|B1|Admission to the library is free.|L'admission à la bibliothèque est gratuite.
+affection|affection|B1|He tried to gain her affection.|Il tenta de gagner son affection.
+agreement|accord|B1|I thought we had an agreement.|Je pensais que nous avions un accord.
+agriculture|agriculture|B1|Agriculture consumes a great amount of water.|L'agriculture consomme une grande quantité d'eau.
+aid|aide|B1|I think I need a hearing aid.|Je pense que j'ai besoin d'une aide auditive.
+aim|but, objectif|B1|My aim is to be a doctor.|Mon but est de devenir médecin.
+alcohol|alcool|B1|Is it OK if I drink alcohol?|Est-il autorisé que je boive de l'alcool ?
+allowance|argent de poche, allocation|B1|I am given a monthly allowance of fifty thousand yen.|Je reçois une allocation mensuelle de cinquante mille yens.
+analysis|analyse|B1|Thank you for the incisive analysis.|Merci pour cette analyse perspicace.
+announcement|annonce|B1|I have an announcement to make.|J'ai une annonce à vous faire.
+anxiety|anxiété|B1|She could not cope with anxiety.|Elle ne pouvait faire face à l'anxiété.
+apology|excuses|B1|I owe you a big apology.|Je vous dois de plates excuses.
+appeal|appel, attrait|B1|He appealed to us for help.|Il a fait appel à nous pour avoir de l'aide.
+appetite|appétit|B1|I have a good appetite today.|J'ai bon appétit aujourd'hui.
+applause|applaudissements|B1|Hold your applause, please.|Retenez vos applaudissements, je vous prie.
+approach|approche|B1|The president is difficult to approach.|Le président est difficile à approcher.
+architect|architecte|B1|I hope to become an architect.|J'espère devenir architecte.
+arrangement|arrangement, disposition|B1|The arrangement proved highly profitable.|Cet arrangement s'est avéré très rentable.
+arrival|arrivée|B1|I informed her of my arrival.|Je l'ai informée de mon arrivée.
+arrow|flèche|B1|I took an arrow in the knee.|J'ai pris une flèche dans le genou.
+artist|artiste|B1|I want to be an artist.|Je veux être artiste.
+aspect|aspect|B1|Imagination affects every aspect of our lives.|L'imagination affecte tous les aspects de notre vie.
+assignment|devoir, mission|B1|The assignment is due on Friday.|Le devoir est à rendre vendredi.
+assistance|aide, assistance|B1|Thank you for your assistance.|Merci de votre aide.
+atmosphere|atmosphère, ambiance|B1|Mars has a very thin atmosphere.|Mars est pourvue d'une atmosphère raréfiée.
+attraction|attraction, attirance|B1|The coral reef is the region's prime attraction.|Le récif corallien est la principale attraction de la région.
+authority|autorité|B1|I have no authority to do that.|Je ne dispose pas de l'autorité pour faire ça.
+avenue|avenue|B1|They are at 229 Broadway Avenue.|Ils sont au 229 Broadway Avenue.
+awareness|prise de conscience, conscience|B1|It takes time to develop political awareness.|Développer une conscience politique prend du temps.
+backache|mal de dos|B1|I have a backache.|J’ai mal au dos.
+baker|boulanger|B1|I know the baker.|Je connais le boulanger.
+balance|équilibre|B1|I'm trying to regain my balance.|J'essaye de regagner mon équilibre.
+barrel|tonneau, baril|B1|We used a barrel for a makeshift table.|Nous utilisâmes un tonneau en guise de table de fortune.
+basis|base|B1|What is the basis for the argument?|Sur quoi se base cet argument ?
+battle|bataille|B1|Are you ready for the battle?|Es-tu prêt pour la bataille ?
+beast|bête|B1||
+behalf|nom, part|B1|He is acting on his own behalf.|Il agit en son nom propre.
+belief|croyance|B1|They are fanatical in their beliefs.|Ils sont fanatiques dans leurs croyances.
+benefit|avantage, bienfait|B1|What are the benefits of your method?|Quels sont les avantages de votre méthode ?
+blessing|bénédiction|B1|Is immortality a blessing or a curse?|L'immortalité est-elle une bénédiction ou une malédiction ?
+bond|lien|B1|There is a strong bond between the brothers.|Il y a un lien fort entre les frères.
+boot|botte|B1|The dog chewed up my boot.|Le chien a rongé ma botte.
+bow|arc, nœud|B1|A bow is no use without arrows.|Un arc est inutile sans flèches.
+bracelet|bracelet|B1|I'll buy that bracelet for you.|Je vais t'acheter ce bracelet.
+brass|laiton, cuivres|B1|Gold is similar in color to brass.|L'or a une couleur similaire au cuivre.
+brick|brique|B1|I threw a brick over the wall.|J'ai jeté une brique sur le mur.
+bubble|bulle|B1|Life is like a soap bubble.|La vie est comme une bulle de savon.
+buddy|pote, copain|B1|You made a big mistake, buddy.|T'as fait une grosse erreur, mon pote.
+bull|taureau|B1|The bull escaped from the ring.|Le taureau s'est échappé de l'arène.
+bullet|balle (d'arme)|B1|That bullet was meant for me.|La balle m'était destinée.
+bunch|bouquet, bande|B1|What a bunch of weaklings!|Quelle bande de mauviettes !
+burden|fardeau|B1|I don't want to be a burden.|Je ne veux pas être un fardeau.
+butcher|boucher|B1|This used to be a butcher shop.|C'était une boucherie avant.
+buyer|acheteur|B1|I found a buyer for your house.|J'ai trouvé un acheteur pour votre maison.
+cabin|cabane, cabine|B1|We rented a cabin by a lake.|On a loué une cabane près d'un lac.
+cage|cage|B1|This cage is made of wire.|Cette cage est en fil de fer.
+calculator|calculatrice|B1|I left my calculator on my desk.|J'ai laissé ma calculatrice sur mon bureau.
+canal|canal|B1|The frogman jumped into the canal.|L'homme-grenouille s'est jeté dans le canal.
+cancer|cancer|B1|He is afraid of getting lung cancer.|Il craint d'avoir un cancer du poumon.
+canteen|cantine|B1|We have lunch at the canteen.|On déjeune à la cantine.
+capacity|capacité|B1|This elevator's capacity is ten people.|La capacité de cet ascenseur est de dix personnes.
+carelessness|négligence, inattention|B1|I'll excuse your carelessness this time.|Pour cette fois j'excuse votre négligence.
+cattle|bétail|B1|I have 1,500 head of cattle.|J'ai quinze-cents têtes de bétail.
+caution|prudence|B1|We should proceed with great caution.|Nous devrions procéder avec une grande prudence.
+celebrity|célébrité|B1|He is something of a celebrity.|Il est une sorte de célébrité.
+ceremony|cérémonie|B1|I won't be at the opening ceremony.|Je ne serai pas à la cérémonie d'ouverture.
+champion|champion|B1|He is a potential world champion.|C'est un champion du monde en puissance.
+chaos|chaos|B1|Only strict adherence to the rules will prevent chaos.|Seule une observation stricte des règles évitera le chaos.
+charm|charme|B1|I believe she is a charming girl.|Je pense que c'est une fille charmante.
+chase|poursuite|B1|The police chased the stolen car.|La police poursuivit la voiture volée.
+choir|chœur, chorale|B1|I used to sing in the choir.|Je chantais dans la chorale.
+circus|cirque|B1|I've never been to a circus.|Je n'ai jamais été au cirque.
+civilization|civilisation|B1|Education is the bedrock of civilization.|L'éducation est le fondement de la civilisation.
+climate|climat|B1|Climate change is not a hoax.|Le changement climatique n'est pas un canular.
+coal|charbon|B1|A crow is as black as coal.|Le corbeau est aussi noir que du charbon.
+cod|morue, cabillaud|B1|Haddock are closely related to cod.|L'aiglefin est un proche parent de la morue.
+coffin|cercueil|B1|The coffin was loaded into the hearse.|Le cercueil fut chargé dans le corbillard.
+collapse|effondrement|B1|The collapse of the bridge shocked everyone.|L'effondrement du pont a choqué tout le monde.
+collar|col, collier|B1|He grabbed me by the collar.|Il m'agrippa par le col.
+combination|combinaison|B1|What's the combination for the safe?|Quelle est la combinaison du coffre ?
+companion|compagnon|B1|A good book is a great companion.|Un bon bouquin fait un merveilleux compagnon.
+comparison|comparaison|B1|That isn't a valid comparison.|Ce n'est pas une comparaison valable.
+compliment|compliment|B1|I take that as a compliment.|Je prends cela comme un compliment.
+compromise|compromis|B1|I don't think we should compromise.|Je ne pense pas que nous devrions faire des compromis.
+concentration|concentration|B1|Concentration is a very simple thing.|La concentration est une chose très simple.
+concept|concept|B1|It's an easy concept to understand.|C'est un concept facile à comprendre.
+conclusion|conclusion|B1|What led you to this conclusion?|Qu'est-ce qui vous a conduit à cette conclusion ?
+confidence|confiance|B1|We've got a lot of confidence.|Nous sommes très confiants.
+conflict|conflit|B1|The bloody European conflict was over.|Le sanglant conflit européen était terminé.
+connection|lien, connexion|B1|There's no connection between the two things.|Il n'y a aucun lien entre les deux.
+consideration|considération|B1|You must treat them with more consideration.|Vous devez les traiter avec davantage de considération.
+construction|construction|B1|A new road is under construction.|Une nouvelle rue est en construction.
+consumer|consommateur|B1|In general, consumers prefer quantity to quality.|En général les consommateurs préfèrent la quantité à la qualité.
+consumption|consommation|B1|Japan's consumption of rice is decreasing.|La consommation en riz du Japon décroît.
+content|contenu|B1|He is content with the simple life.|Il est content de sa vie simple.
+contribution|contribution|B1|You made a great contribution.|Vous avez fait une importante contribution.
+council|conseil|B1|Why don't you run for student council?|Pourquoi ne vous portez-vous pas candidat au conseil des élèves ?
+courage|courage|B1|I was amazed at his courage.|Son courage m'a surprise.
+criminal|criminel|B1|The criminal is still at large.|Le criminel est toujours en fuite.
+crisis|crise|B1|How can we get past this crisis?|Comment pouvons-nous surmonter cette crise ?
+critic|critique|B1|The critics are raving about that movie.|Les critiques sont dithyrambiques sur ce film.
+crop|récolte, culture|B1|We had a bumper crop this year.|Nous avons eu une récolte exceptionnelle cette année.
+crow|corbeau|B1|It isn't a crow. It's a raven.|Ce n'est pas une corneille. C'est un corbeau.
+cure|remède|B1|Let's try and find a cure.|Essayons de trouver un remède.
+curiosity|curiosité|B1|I did it out of curiosity.|Je l'ai fait par curiosité.
+currency|monnaie, devise|B1|European currencies weakened against the dollar.|Les monnaies européennes se sont affaiblies face au dollar.
+curve|courbe, virage|B1|The road curves gently toward the lake.|La route courbe légèrement en direction du lac.
+cushion|coussin|B1|There are three blue cushions on the sofa.|Il y a trois coussins bleus sur le canapé.
+cycle|cycle|B1|It's a vicious cycle.|C'est un cercle vicieux.
+damage|dégâts, dommages|B1|We are liable for the damage.|Nous sommes responsables en cas de dégâts.
+darkness|obscurité|B1|Darkness is the absence of light.|L'obscurité est l'absence de lumière.
+dealer|vendeur, revendeur|B1||
+decline|déclin, baisse|B1|He gathered the courage to decline the offer.|Il rassembla le courage de décliner la proposition.
+defense|défense|B1|The best defense is a good offense.|La meilleure défense est une bonne attaque.
+delight|joie, délice|B1|To my delight, she said yes.|À ma grande joie, elle a dit oui.
+delivery|livraison|B1|I have a delivery for you.|J'ai une livraison à votre intention.
+democracy|démocratie|B1|Democracy is one form of government.|La démocratie est une forme de gouvernement.
+departure|départ|B1|I informed her of my departure.|Je l'ai informée de mon départ.
+deposit|acompte, dépôt|B1|Do you require a deposit?|Exigez-vous un acompte ?
+depression|dépression|B1|What's the best way to overcome depression?|Quelle est la meilleure façon de surmonter la dépression ?
+designer|concepteur, styliste|B1|Mary is a fashion designer.|Marie est styliste.
+desire|désir|B1|I have no desire to hurt you.|Je n'ai aucun désir de vous faire du mal.
+destination|destination|B1|At last, we reached our destination.|Nous avons finalement atteint notre destination.
+destruction|destruction|B1|The destruction of the rainforests affects our environment.|La destruction des forêts tropicales affecte notre environnement.
+detective|détective|B1|You'd make a good private detective.|Tu ferais une bonne détective privée.
+determination|détermination|B1|I admire your perseverance and determination.|J'admire votre persévérance et votre détermination.
+development|développement|B1|Economic development is important for Africa.|Le développement économique est important pour l'Afrique.
+diaper|couche (US)|B1|The baby needs a diaper change.|Le bébé a besoin qu'on lui change sa couche.
+dirt|saleté, terre|B1|That bottle is in the dirt.|Cette bouteille est dans la saleté.
+disability|handicap|B1|People with physical disabilities abhor being pitied.|Les gens avec des handicaps physiques détestent qu'on les prenne en pitié.
+disagreement|désaccord|B1|We had a minor disagreement.|Nous avons eu un léger désaccord.
+disaster|catastrophe|B1|Everything I do turns into a disaster.|Tout ce que je fais tourne à la catastrophe.
+discrimination|discrimination|B1|I consider that racial discrimination.|Je considère cela comme de la discrimination raciale.
+distance|distance|B1|I recommend we keep our distance.|Je recommande que nous gardions nos distances.
+district|quartier, district|B1|We wandered aimlessly around the shopping district.|Nous nous sommes baladés dans le quartier commerçant.
+document|document|B1|I told you to sign the document.|Je vous ai dit de signer le document.
+dozen|douzaine|B1|We buy eggs by the dozen.|On achète les œufs à la douzaine.
+duty|devoir|B1|I had to do my duty.|J'ai dû faire mon devoir.
+earache|mal d'oreille|B1|Do you have frequent earaches?|Avez-vous fréquemment mal aux oreilles ?
+economics|économie (discipline)|B1|I don't know anything about economics.|Je n'y connais rien en économie.
+economy|économie|B1|I hope the economy picks up soon.|J'espère que l'économie se redressera bientôt.
+edge|bord|B1|Will you please hold this edge?|Pouvez-vous tenir ce bord ?
+embarrassment|gêne, embarras|B1|She wanted to spare him embarrassment.|Elle voulait lui éviter l'embarras.
+emotion|émotion|B1|He showed signs of great emotion.|Il montra des signes de grande émotion.
+emperor|empereur|B1|Julius Caesar was a Roman emperor.|Jules César était un empereur romain.
+employment|emploi|B1|She found employment as a typist.|Elle a trouvé un emploi de dactylo.
+encouragement|encouragement|B1|Thank you for your encouragement.|Je te remercie pour tes encouragements.
+enemy|ennemi|B1|I know who my enemy is.|Je sais qui est mon ennemi.
+enjoyment|plaisir|B1|Music and art can greatly contribute to the enjoyment of life.|La musique et l'art peuvent grandement contribuer au plaisir de vivre.
+enthusiasm|enthousiasme|B1|She played the piano with enthusiasm.|Elle jouait du piano avec enthousiasme.
+equipment|équipement, matériel|B1|It's a necessary piece of equipment.|C'est un élément nécessaire de l'équipement.
+era|ère, époque|B1|The revolution ushered in a new era.|La révolution fut le début d'une nouvelle ère.
+eternity|éternité|B1|Eternity is a really long time.|L'éternité, c'est très long.
+excitement|excitation, enthousiasme|B1|I could barely contain my excitement.|Je pouvais à peine contenir mon excitation.
+existence|existence|B1|She is trying to prove the existence of ghosts.|Elle tente de prouver l'existence des fantômes.
+exit|sortie|B1|The exit is on the left.|La sortie est à gauche.
+explosion|explosion|B1|I thought I heard an explosion.|J'ai cru entendre une explosion.
+extent|mesure, étendue|B1|I agree with you to some extent.|Je suis d'accord avec vous, dans une certaine mesure.
+eyesight|vue|B1|Carrots are good for the eyesight.|Les carottes sont bonnes pour la vue.
+farewell|adieu|B1|We organized a farewell party for her.|Nous organisâmes une fête d'adieu pour elle.
+fellow|type, gars|B1|He is a mean fellow.|C'est un type cruel.
+finding|résultat, découverte|B1|My findings suggest that isn't the case.|Mes découvertes suggèrent que ce n'est pas le cas.
+firefighter|pompier|B1|My dream is to become a firefighter.|Mon rêve est de devenir pompier.
+flavor|goût, saveur|B1|The cough syrup has a licorice flavoring.|Le sirop pour la toux a un goût de réglisse.
+flock|troupeau, volée|B1|I saw a flock of sheep.|Je vis un troupeau de moutons.
+flow|flux, débit|B1|The flow of traffic is steady.|Le flux de circulation est régulier.
+flute|flûte|B1|He is able to play the flute.|Il sait jouer de la flûte.
+folk|gens|B1|They're simple country folk.|Ce sont des gens simples de la campagne.
+foundation|fondation|B1|This house has a solid foundation.|Cette maison a de solides fondations.
+fountain|fontaine|B1|They took turns drinking from the water fountain.|Ils ont bu à la fontaine à tour de rôle.
+frequency|fréquence|B1|The recent frequency of earthquakes makes us nervous.|La récente fréquence des tremblements de terre nous rend nerveux.
+fright|peur, frayeur|B1|He turned pale with fright.|Il devint blême de peur.
+frost|gel, givre|B1|We might have frost next week.|Il se peut qu'il gèle la semaine prochaine.
+frustration|frustration|B1|There has been frustration.|Il y a eu de la frustration.
+fund|fonds|B1|IMF stands for International Monetary Fund.|FMI signifie « Fonds Monétaire International ».
+fuss|histoires, agitation|B1|What is all the fuss about?|C'est quoi toutes ces histoires ?
+gap|écart, trou|B1|The gap between them has narrowed.|L'écart entre eux s'est réduit.
+gene|gène|B1|Some diseases are caused by a defective gene.|Certaines maladies sont causées par un gène défectueux.
+gentleman|monsieur, gentleman|B1|He is every inch a gentleman.|Il a tout d'un monsieur.
+geography|géographie|B1|A map helps us study geography.|Une carte nous aide à étudier la géographie.
+gesture|geste|B1|He made a gesture of impatience.|Il fit un geste d'impatience.
+giraffe|girafe|B1|The giraffes were at the waterhole.|Les girafes étaient au point d'eau.
+glimpse|aperçu|B1|I caught a glimpse of him from the bus.|Je l'ai aperçu du bus.
+goods|marchandises, biens|B1|The goods were transported by ship.|Les marchandises furent transportées par bateau.
+graduation|remise des diplômes|B1|What are you wearing to graduation?|Que vas-tu mettre pour la cérémonie de remise des diplômes ?
+gratitude|gratitude, reconnaissance|B1|I'd like to express my gratitude.|Je voudrais exprimer ma gratitude.
+grave|tombe|B1|He is digging his own grave.|Il creuse sa propre tombe.
+gravy|sauce (au jus de viande)|B1|Would you like some more gravy?|Vous voulez un peu plus de sauce ?
+greenhouse|serre|B1|I grow orchids in my greenhouse.|Je cultive des orchidées dans ma serre.
+guarantee|garantie|B1|I want a money back guarantee.|Je veux une garantie de remboursement.
+guidance|conseils, orientation|B1|I need guidance.|J'ai besoin de conseils.
+guilt|culpabilité|B1|He was unconscious of his guilt.|Il était inconscient de sa culpabilité.
+habitat|habitat|B1|Their habitat is threatened by deforestation.|Leur habitat est menacé par la déforestation.
+handkerchief|mouchoir|B1|I have a handkerchief in my pocket.|J'ai un mouchoir dans ma poche.
+handwriting|écriture|B1|Your handwriting is hard to read.|Ton écriture est difficile à lire.
+harbor|port|B1|The ship is now in the harbor.|Le bateau est maintenant au port.
+hatred|haine|B1|She looked at him with hatred.|Elle l'a regardé avec haine.
+heater|radiateur, chauffage|B1|The heater is warming up the room.|Le radiateur réchauffe la pièce.
+heaven|paradis, ciel|B1|I just want to go to heaven.|Je veux simplement aller au paradis.
+herd|troupeau|B1|The cowboys rounded up the herd of cattle.|Les cow-boys ont rassemblé le troupeau de bovins.
+historian|historien|B1|What kind of historian are you?|Quelle sorte d'historien es-tu ?
+honesty|honnêteté|B1|I am sure of his honesty.|Je suis certaine de son honnêteté.
+horizon|horizon|B1|The moon was above the horizon.|La lune était au-dessus de l'horizon.
+horn|corne, klaxon|B1|Buffaloes have big horns.|Les bisons ont de grandes cornes.
+household|ménage, foyer|B1|She was busy with household work.|Elle était occupée aux tâches ménagères.
+housework|ménage|B1|She was busy with the housework.|Elle était occupée aux tâches ménagères.
+humanity|humanité|B1|War is a crime against humanity.|La guerre est un crime contre l'humanité.
+hunger|faim|B1|Let's eat now. I'm dying of hunger.|Mangeons maintenant. Je meurs de faim.
+hut|hutte, cabane|B1|We built a hut out of branches.|On a construit une cabane avec des branches.
+identity|identité|B1|His identity must be kept secret.|Son identité doit être gardée secrète.
+illness|maladie|B1|He feels weak after his illness.|Il se sent faible après sa maladie.
+impression|impression|B1|Try to make a good impression.|Essaie de faire bonne impression.
+improvement|amélioration|B1|I wouldn't call that an improvement.|Je ne qualifierais pas ça une amélioration.
+incident|incident|B1|I do remember the incident quite well.|Je me souviens très bien de l'incident.
+income|revenu|B1|I must manage on a small income.|Je dois me débrouiller pour vivre d'un petit revenu.
+industry|industrie|B1|He works in the car industry.|Il travaille dans l'industrie automobile.
+infection|infection|B1|I think I have a gum infection.|Je crois que mes gencives sont infectées.
+inhabitant|habitant|B1|The town was deserted by its inhabitants.|La ville fut désertée par ses habitants.
+ink|encre|B1|My printer is low on ink.|Mon imprimante est à court d'encre.
+insight|aperçu, perspicacité|B1|The exhibition offers profound insights into ancient civilization.|L'exposition propose un aperçu complet de la civilisation antique.
+instruction|instruction, consigne|B1|I tried to follow the instructions.|J'ai essayé de suivre les instructions.
+intention|intention|B1|I had no intention of doing so.|Je n'avais pas l'intention de faire ça.
+intermission|entracte|B1|I went to the restroom during the intermission.|Je suis allé aux toilettes pendant l'entracte.
+investigation|enquête|B1|There's going to be an investigation.|Il va y avoir une enquête.
+invitation|invitation|B1|I didn't even get an invitation.|Je n'ai même pas reçu d'invitation.
+ivory|ivoire|B1|Ivory Coast is the world's biggest cocoa producer.|La Côte d'Ivoire est le premier producteur mondial de cacao.
+jail|prison|B1|He will end up in jail.|Il finira en prison.
+jar|bocal, pot|B1|The lid screws onto the jar.|Le couvercle se visse sur le bocal.
+jewel|bijou, joyau|B1|The museum has a rare jewel.|Le musée possède un bijou rare.
+judgment|jugement|B1|I let my emotions cloud my judgment.|J'ai laissé mes émotions troubler mon jugement.
+jungle|jungle|B1|This is the law of the jungle.|C'est la loi de la jungle.
+justice|justice|B1|Don't you have a sense of justice?|N'as-tu donc pas le sens de la justice ?
+kettle|bouilloire|B1|The kettle is whistling on the stove.|La bouilloire siffle sur la cuisinière.
+kindness|gentillesse, bonté|B1|He did it out of kindness.|Il l'a fait par gentillesse.
+laughter|rire|B1|Laughter is good for your health.|Le rire est bon pour la santé.
+leadership|leadership, direction|B1|Lincoln is admired because of his leadership.|Lincoln est admiré pour son leadership.
+liar|menteur|B1|He's a cheat and a liar.|C'est un tricheur et un menteur.
+librarian|bibliothécaire|B1|We need to hire three more librarians.|Il nous faut embaucher trois bibliothécaires supplémentaires.
+lift|ascenseur (GB)|B1|Take the lift to the fifth floor.|Prends l'ascenseur jusqu'au cinquième.
+lighter|briquet|B1|Don't forget your cigarettes and lighter.|N'oublie pas tes cigarettes et ton briquet.
+limit|limite|B1|What is the speed limit here?|Quelle est la limite de vitesse, ici ?
+link|lien|B1|There is no link between these two.|Il n'y a aucun lien entre les deux.
+literature|littérature|B1|He is well read in English literature.|Il est calé en littérature anglaise.
+log|bûche, journal|B1|Put another log on the fire.|Mets une autre bûche sur le feu.
+logic|logique|B1|Where is the logic in that?|Où est donc la logique là-dedans ?
+lottery|loterie|B1|Are you still buying lottery tickets?|Achètes-tu toujours des tickets de loterie ?
+loyalty|loyauté|B1|Can I count on your loyalty?|Puis-je compter sur votre loyauté ?
+luxury|luxe|B1|He led a life of luxury.|Il menait une vie de luxe.
+magician|magicien|B1|I want to be a magician.|Je veux devenir magicien.
+mailbox|boîte aux lettres (US)|B1|Is there a mailbox near here?|Y a-t-il une boîte aux lettres près d'ici ?
+majority|majorité|B1|A majority of students dislike history.|Une majorité d'étudiants n'apprécient pas l'histoire.
+management|gestion, direction|B1|The union bargained with the management.|Le syndicat a négocié avec la direction.
+mankind|humanité|B1|I fear for the future of mankind.|Je crains pour l'avenir de l'humanité.
+marble|marbre, bille|B1|The columns were made of marble.|Les colonnes étaient en marbre.
+mathematics|mathématiques|B1|I am not good at mathematics.|Je ne suis pas bon en mathématiques.
+mayor|maire|B1|He was sworn in as mayor.|Il a prêté serment en tant que maire.
+mechanic|mécanicien|B1|Who's going to pay the mechanic?|Qui va payer le mécanicien ?
+merchant|marchand|B1|The pirates captured a merchant ship.|Les pirates se sont emparés d'un navire marchand.
+mess|désordre, pagaille|B1|My brother's room is always a mess.|La chambre de mon frère est toujours en désordre.
+mile|mile, mille|B1|A mile is about 1,600 meters.|Un mile fait environ 1600 mètres.
+minority|minorité|B1|I'm afraid we're in the minority.|Je crains que nous soyons en minorité.
+miracle|miracle|B1|Only a miracle can save us now.|Seul un miracle peut nous sauver maintenant.
+mischief|bêtises|B1|Boys are fond of mischief.|Les garçons aiment bien faire des bêtises.
+misery|misère, malheur|B1|Misery loves company.|Le malheur ne vient jamais seul.
+mission|mission|B1|I have a mission for you.|J'ai une mission pour vous.
+misunderstanding|malentendu|B1|It seems to be a misunderstanding.|Il semble qu'il s'agisse d'un malentendu.
+monk|moine|B1|The monk took a vow of silence.|Le moine a fait vœu de silence.
+monster|monstre|B1|A hideous monster used to live there.|Un monstre hideux vivait là-bas auparavant.
+monument|monument|B1|They're going to knock down that monument.|Ils vont démolir ce monument.
+motivation|motivation|B1|Motivation is the key to success.|La motivation est la clé du succès.
+motive|motif, mobile|B1|There was no motive.|Il n'y avait pas de motif.
+movement|mouvement|B1|Many famous people are behind the movement.|De nombreuses célébrités soutiennent le mouvement.
+mud|boue|B1|He was knee deep in mud.|Il était dans la boue jusqu'aux genoux.
+mule|mule|B1|Have you ever ridden a mule?|Êtes-vous jamais monté à dos de mule ?
+myth|mythe|B1|Do you know any Greek myths?|Connaissez-vous quelques mythes grecs ?
+necklace|collier|B1|My grandma gave me this necklace.|Ma mamie m'a donné ce collier.
+needle|aiguille|B1|I pricked my thumb with a needle.|Je me suis piqué le pouce avec une aiguille.
+negotiation|négociation|B1|It was a very delicate negotiation.|Ce fut une négociation très délicate.
+neighborhood|quartier (US)|B1|I grew up in that neighborhood.|J'ai grandi dans ce quartier.
+nickname|surnom|B1|How did you get that nickname?|Comment avez-vous reçu ce surnom ?
+nonsense|absurdité, n'importe quoi|B1|It's a bunch of nonsense.|C'est un paquet d'absurdités.
+object|objet|B1|Tell me the object of your plan.|Faites-moi part de l'objet de votre plan.
+objection|objection|B1|I have no objection to that.|Je n'y vois pas d'objection.
+observation|observation|B1|Science is based on very careful observations.|La science est basée sur des observations très minutieuses.
+obstacle|obstacle|B1|We pushed ahead despite the obstacles.|Nous avons continué malgré les obstacles.
+occasion|occasion|B1|I met him on several occasions.|Je l'ai rencontré à plusieurs occasions.
+ocean|océan|B1|I grew up near the ocean.|J'ai grandi près de l'océan.
+opening|ouverture|B1|I wasn't invited to the opening ceremony.|Je n'ai pas été invité à la cérémonie d'ouverture.
+operation|opération|B1|I had an operation last summer.|J'ai subi une opération, l'été dernier.
+opposition|opposition|B1|Opposition to the bill was strong.|L'opposition au texte de loi était forte.
+option|option|B1|I am in favor of the option.|Je suis en faveur de cette option.
+orchestra|orchestre|B1|I'm going to join the school orchestra.|Je vais rejoindre l'orchestre de l'école.
+organization|organisation|B1|We must beef up our organization.|Nous devons renforcer notre organisation.
+origin|origine|B1|The origin of the fire is unknown.|L'origine de l'incendie est inconnue.
+oxygen|oxygène|B1|There's no oxygen on the moon.|Il n'y a pas d'oxygène sur la lune.
+pace|rythme, allure|B1|He walked at a quick pace.|Il marchait à un rythme rapide.
+package|paquet, colis|B1|I have a package for you.|J'ai un paquet pour vous.
+palm|paume, palmier|B1|I have a splinter in the palm of my hand.|J'ai une écharde dans la paume de la main.
+paradise|paradis|B1|This island is a tropical paradise.|Cette île est un paradis tropical.
+parrot|perroquet|B1|She keeps a parrot as a pet.|Elle a un perroquet comme animal de compagnie.
+participant|participant|B1|Do you have the list of participants?|As-tu la liste des participants ?
+passion|passion|B1|It was a crime of passion.|C'était un crime passionnel.
+patience|patience|B1|I have a lot of patience.|J'ai beaucoup de patience.
+pattern|motif, schéma|B1|This rug has a nice pattern.|Ce tapis a un joli motif.
+peanut|cacahuète|B1|If you pay peanuts, you get monkeys.|Lorsqu'on paie avec des cacahuètes, on obtient des singes.
+phenomenon|phénomène|B1|A rainbow is a natural phenomenon.|Un arc-en-ciel est un phénomène naturel.
+philosopher|philosophe|B1|Many philosophers come from Greece.|Beaucoup de philosophes viennent de Grèce.
+philosophy|philosophie|B1|Ethics is a branch of philosophy.|L'éthique est une branche de la philosophie.
+phrase|expression|B1|This phrase might come in handy.|Cette expression peut se révéler utile.
+pie|tarte, tourte|B1|I ate a slice of pie.|J'ai mangé une part de tarte.
+poet|poète|B1|Not everyone can be a poet.|Tout le monde ne peut pas être poète.
+poetry|poésie|B1|I write poetry in my free time.|J'écris de la poésie pendant mon temps libre.
+poison|poison|B1|What kind of poison was it?|Quel genre de poison était-ce ?
+pond|étang, mare|B1|The pond is 3 meters deep.|L'étang fait 3 mètres de profondeur.
+port|port|B1|He lives in a port town.|Il habite une ville portuaire.
+possession|possession, bien|B1|Our health is our most precious possession.|Notre santé est notre bien le plus précieux.
+possibility|possibilité|B1|I knew there was a possibility.|Je savais qu'il y avait une possibilité.
+postcard|carte postale|B1|I didn't even get a postcard.|Je n'ai même pas eu de carte postale.
+postman|facteur|B1|The postman was bitten by that dog.|Le facteur a été mordu par ce chien.
+pot|pot, marmite|B1|The flower pot crashed to the sidewalk.|Le pot de fleurs s'est écrasé sur le trottoir.
+potential|potentiel|B1|You have so much potential.|Vous avez tellement de potentiel.
+powder|poudre|B1|I'm just going to go powder my nose.|Je vais juste aller me poudrer le nez.
+praise|éloges, louange|B1|The novel is worthy of praise.|Le roman mérite des éloges.
+prayer|prière|B1|I was only saying my prayers.|Je ne faisais que dire mes prières.
+prejudice|préjugé|B1|He has a prejudice against foreigners.|Il a des préjugés contre les étrangers.
+preparation|préparation|B1|He is making preparations for a trip.|Il fait les préparatifs pour un voyage.
+presence|présence|B1|I feel awkward in his presence.|Je me sens gêné en sa présence.
+priest|prêtre|B1|My brother has become a priest.|Mon frère est devenu prêtre.
+principle|principe|B1|Why doesn't the same principle apply here?|Pourquoi le même principe ne s'applique-t-il pas ici ?
+prisoner|prisonnier|B1|He is prisoner, but he is innocent.|Il est prisonnier, mais innocent.
+prize|prix, récompense|B1|He won the prize last week.|Il a gagné le prix la semaine passée.
+probability|probabilité|B1|In all probability it won't snow today.|Selon toute probabilité, il ne va pas neiger aujourd'hui.
+profession|profession|B1|He is a lawyer by profession.|Il fait profession d'avocat.
+professor|professeur (d'université)|B1|The professor is making a phone call.|Le professeur est en train de téléphoner.
+promotion|promotion|B1|I just got a promotion.|Je viens d'avoir une promotion.
+proof|preuve|B1|I have no proof of that.|Je n'en ai aucune preuve.
+property|propriété, bien|B1|Who's the owner of this property?|Qui est propriétaire de ce bien ?
+proposal|proposition|B1|Do you agree to our proposal?|Acceptez-vous notre proposition ?
+prosperity|prospérité|B1|I wish you both happiness and prosperity.|Je vous souhaite à tous les deux bonheur et prospérité.
+protection|protection|B1|I am responsible for her protection.|Je suis responsable de sa protection.
+proverb|proverbe|B1|As the proverb says, time is money.|Comme dit le proverbe, le temps, c'est de l'argent.
+publisher|éditeur|B1|That publisher specialises in children's books.|Cet éditeur est spécialisé dans les livres pour enfants.
+punishment|punition|B1|I'm ready to accept my punishment.|Je suis prêt à accepter ma punition.
+quantity|quantité|B1|What quantity of paper do you need?|De quelle quantité de papier avez-vous besoin ?
+rage|rage, fureur|B1|The storm raged for a few days.|La tempête fit rage durant quelques jours.
+railway|chemin de fer|B1|The red lines on the map represent railways.|Les lignes rouges sur la carte représentent les chemins de fer.
+rank|rang, grade|B1|He holds the rank of colonel.|Il tient le rang de colonel.
+razor|rasoir|B1|I cut myself with a razor.|Je me suis coupé avec un rasoir.
+reality|réalité|B1|His dream has become a reality.|Son rêve est devenu une réalité.
+recording|enregistrement|B1|I think that recording is important.|Je pense que cet enregistrement est important.
+recovery|guérison, reprise|B1|Is there any chance of recovery?|Y a-t-il une chance de guérison ?
+reduction|réduction|B1|We cannot offer a further price reduction under the current circumstances.|Nous ne pouvons concéder de réduction de prix supplémentaire dans les conditions actuelles.
+reflection|reflet, réflexion|B1|I saw my reflection in the window.|Je vis mon reflet dans la vitre.
+refreshments|rafraîchissements|B1|Thank you for the refreshments.|Merci pour les rafraîchissements.
+refusal|refus|B1|I interpreted her silence as a refusal.|J'ai interprété son silence comme un refus.
+region|région|B1|Food is still scarce in the region.|La nourriture est toujours insuffisante dans cette région.
+regulation|règlement, réglementation|B1|We should do away with this regulation.|Nous devrions en finir avec ce règlement.
+relation|relation, rapport|B1|Japan has diplomatic relations with China.|Le Japon a des relations diplomatiques avec la Chine.
+relationship|relation|B1|I just got out of a relationship.|Je viens de sortir d'une relation.
+religion|religion|B1|Don't talk to me about religion.|Ne me parle pas de religion !
+remedy|remède|B1|This is an effective remedy for crime.|C'est un remède efficace contre le crime.
+representative|représentant|B1|We appointed him as our representative.|Nous l'avons désigné comme notre représentant.
+republic|république|B1|After the revolution, France became a republic.|Après la Révolution, la France devint une République.
+reputation|réputation|B1|That man has a bad reputation.|Cet homme a mauvaise réputation.
+rescue|sauvetage, secours|B1|We're attempting a rescue operation.|Nous tentons une opération de sauvetage.
+reservation|réservation|B1|I have a reservation for today.|J'ai une réservation pour aujourd'hui.
+reserve|réserve|B1|I'd like to reserve a seat.|J'aimerais réserver une place.
+respect|respect|B1|You have no respect for me.|Tu n'as aucun respect pour moi.
+responsibility|responsabilité|B1|I take full responsibility for this.|J'en prends l'entière responsabilité.
+reward|récompense|B1|I'll get my reward one day.|Je serai récompensé un jour.
+robot|robot|B1|An android is a kind of robot.|Un androïde est une sorte de robot.
+routine|routine|B1|I've changed my daily routine.|J'ai changé ma routine quotidienne.
+rubber|caoutchouc, gomme|B1|The rubber gloves are under the sink.|Les gants en caoutchouc sont sous l'évier.
+rubbish|ordures (GB), bêtises|B1|That's a load of rubbish.|C'est un tas de bêtises.
+sadness|tristesse|B1|Her eyes were full of sadness.|Ses yeux étaient remplis de tristesse.
+salesman|vendeur|B1|I was taken in by the salesman.|Je me suis fait avoir par le vendeur.
+satisfaction|satisfaction|B1|Customer satisfaction is our number one priority.|La satisfaction client est notre priorité numéro un.
+saucer|soucoupe|B1|We saw a flying saucer.|On a vu une soucoupe volante.
+scholar|érudit, universitaire|B1|He is something of a scholar.|Il a quelque chose d'un érudit.
+scratch|égratignure, rayure|B1|It's just a scratch, OK?|C'est juste une égratignure, d'accord ?
+sculpture|sculpture|B1|I just don't get modern sculpture.|Je ne comprends vraiment pas la sculpture moderne.
+seaweed|algues|B1|Do you eat seaweed in your country?|Est-ce que vous mangez des algues dans ton pays ?
+server|serveur|B1|The server is down again.|Le serveur est encore en panne.
+setting|cadre, réglage|B1|It's a beautiful setting for a wedding.|C'est un cadre magnifique pour un mariage.
+shame|honte|B1|There's no shame in being poor.|Être pauvre n'est pas une honte.
+shelter|abri, refuge|B1|We took shelter under a tree.|Nous nous abritâmes sous un arbre.
+sidewalk|trottoir (US)|B1|The sidewalk is still a bit slippery.|Le trottoir est encore un peu glissant.
+sigh|soupir|B1|We all breathed a sigh of relief.|Nous soupirâmes tous de soulagement.
+signal|signal|B1|He gave us the signal to begin.|Il nous a donné le signal pour commencer.
+signature|signature|B1|May I have your signature here, please?|Puis-je avoir votre signature ici, je vous prie ?
+skeleton|squelette|B1|He looks just like a skeleton.|Il a l'air d'un squelette.
+slope|pente|B1|He stared at the steep slope.|Il fixa la pente raide.
+smoker|fumeur|B1|Most smokers say they want to quit.|La plupart des fumeurs disent vouloir arrêter.
+snowstorm|tempête de neige|B1|We were caught in a snowstorm.|Nous fûmes pris dans une tempête de neige.
+sorrow|chagrin, tristesse|B1|My heart was filled with sorrow.|Mon cœur était rempli de chagrin.
+sort|sorte, type|B1|What sort of play is it?|Quel sorte de jeu est-ce ?
+soul|âme|B1|I bared my soul to her.|Je lui ai dévoilé mon âme.
+specialist|spécialiste|B1|You should talk to a specialist.|Vous devriez parler à un spécialiste.
+spectator|spectateur|B1|The spectators cheered the players on.|Les spectateurs encouragèrent les joueurs.
+spelling|orthographe|B1|I'm not very good at spelling.|Je suis pas très bon en orthographe.
+spirit|esprit|B1|He can talk to spirits.|Il sait parler aux esprits.
+status|statut|B1|An expensive car is a status symbol.|Une voiture chère est un symbole de statut social.
+straw|paille|B1|May I have a straw, please?|Est-ce que je pourrais avoir une paille, s'il vous plaît ?
+strip|bande|B1|Cut a strip of paper.|Coupe une bande de papier.
+stripe|rayure|B1|Why do zebras have stripes?|Pourquoi les zèbres ont-ils des rayures ?
+submarine|sous-marin|B1|The submarine stayed underwater for a month.|Le sous-marin est resté un mois sous l'eau.
+substitute|remplaçant, substitut|B1|This fluid can be substituted for glue.|Ce fluide peut remplacer la colle.
+summit|sommet|B1|At last, we reached the summit.|Enfin, nous atteignîmes le sommet.
+supply|provision, stock|B1|Their supply of grub was gone.|Ils n'avaient plus de provisions de bouffe.
+surface|surface|B1|This table has a smooth surface.|La surface de cette table est lisse.
+survival|survie|B1|I gave up all hope of survival.|J'ai abandonné tout espoir de survie.
+survivor|survivant|B1|He's the only survivor in the village.|Il est le seul survivant du village.
+suspicion|soupçon|B1|Her unusual behavior caused our suspicions.|Son comportement inhabituel a éveillé nos soupçons.
+swarm|essaim|B1|A swarm of hornets attacked the children.|Un essaim de frelons s'en prit aux enfants.
+swimmer|nageur|B1|My sister is a good swimmer.|Ma sœur est une bonne nageuse.
+switch|interrupteur|B1|Tom installed a new light switch.|Tom a installé un nouvel interrupteur.
+sword|épée|B1|That sword is fit for a prince.|Cette épée convient à un Prince.
+sympathy|compassion, sympathie|B1|I want to convey my sympathy.|Je veux transmettre ma compassion.
+tale|conte, récit|B1|It reads like a fairy tale.|Cela semble être un conte de fées.
+tank|réservoir, char|B1|Is there gas in the tank?|Il y a de l'essence dans le réservoir ?
+technique|technique|B1|He's got the new technique down pat.|Il maîtrise parfaitement la nouvelle technique.
+telegram|télégramme|B1|I received a telegram from her.|J'ai reçu un télégramme d'elle.
+tendency|tendance|B1|You have a tendency to exaggerate.|Tu as tendance à exagérer.
+tension|tension|B1|Tensions are growing between the two countries.|La tension monte entre les deux pays.
+term|terme, trimestre|B1|This is a short term solution.|C'est une solution à court terme.
+theft|vol (délit)|B1|How do I report a theft?|Comment est-ce que je déclare un vol ?
+threat|menace|B1|There is a threat of a storm.|Il y a une menace d'orage.
+tin|boîte de conserve, étain|B1|This box is made of tin.|Cette boîte est en étain.
+tissue|mouchoir en papier, tissu|B1|Could I have a tissue?|Pourrais-je avoir un mouchoir ?
+tobacco|tabac|B1|Tobacco was one of their major crops.|Le tabac était l'une de leurs principales cultures.
+toothpaste|dentifrice|B1|Where can I buy some toothpaste?|Où puis-je acheter du dentifrice ?
+tornado|tornade|B1|The tornado destroyed the whole village.|La tornade a détruit tout le village.
+tourism|tourisme|B1|Tourism is very important for us.|Le tourisme est très important pour nous.
+tournament|tournoi|B1|Twenty teams entered the tournament.|Vingt équipes se sont inscrites au tournoi.
+trace|trace|B1|There was no trace of him.|Il n'y avait pas trace de lui.
+tragedy|tragédie|B1|His sudden death was a tragedy.|Sa mort subite fut une tragédie.
+trail|sentier, piste|B1|The trail was not clearly marked.|Le sentier n'était pas bien balisé.
+transport|transport|B1|The goods were transported by ship.|Les marchandises ont été transportées par bateau.
+trash|poubelle, déchets (US)|B1|Did you take the trash out?|Tu as sorti la poubelle ?
+treat|gâterie, friandise|B1|Ice cream is a special treat.|La glace est une petite gâterie.
+trend|tendance|B1|It's time to reverse the trend.|Il est temps d'inverser la tendance.
+trumpet|trompette|B1|He plays the trumpet in a jazz band.|Il joue de la trompette dans un groupe de jazz.
+twin|jumeau|B1|Do you have a twin sister?|As-tu une sœur jumelle ?
+uncertainty|incertitude|B1|I couldn't live with that kind of uncertainty.|Je ne pourrais pas vivre dans une telle incertitude.
+union|syndicat, union|B1|The labor union called a strike.|Le syndicat a appelé à une grève.
+urge|envie, besoin|B1|I have an urge to buy something.|J'ai une envie irrépressible d'acheter quelque chose.
+variety|variété|B1|He grew a variety of crops.|Il faisait pousser une variété de cultures.
+vehicle|véhicule|B1|Cars, buses, and trucks are all vehicles.|Les voitures, bus ou camions sont tous des véhicules.
+vein|veine|B1|Blood poured from the cut vein.|Le sang s'écoulait de la veine sectionnée.
+victory|victoire|B1|The people expected a victory speech.|Les gens attendaient un discours de victoire.
+violence|violence|B1|We must do away with violence.|Nous devons nous débarrasser de la violence.
+virus|virus|B1|The virus is starting to mutate.|Le virus commence à muter.
+visa|visa|B1|How do I apply for a visa?|Comment puis-je faire une demande de visa ?
+vision|vision|B1|He is a man of vision.|Il est un homme de vision.
+volcano|volcan|B1|I want to see a volcano.|Je veux voir un volcan !
+volume|volume|B1|Can you turn the volume down?|Peux-tu baisser le volume ?
+warmth|chaleur|B1|I remember the warmth of his arms.|Je me rappelle la chaleur de ses bras.
+warning|avertissement|B1|He took no notice of our warning.|Il a ignoré notre avertissement.
+waterfall|cascade, chute d'eau|B1|This place is famous for its waterfalls.|Cet endroit est célèbre pour ses cascades.
+wax|cire|B1|The car is waxed and shining.|La voiture est cirée et toute brillante.
+whistle|sifflet|B1|Do you know how to whistle?|Savez-vous siffler ?
+wire|fil, câble|B1|The field is surrounded by barbed wire.|Il y a un fil de fer barbelé autour de la prairie.
+bump|bosse|B1|I have a bump on my head.|J'ai une bosse sur la tête.
+crew|équipage|B2|The tanker has a small crew.|Le pétrolier a un équipage réduit.
+abuse|abus, maltraitance|B2|It's an abuse of power.|C'est un abus de pouvoir.
+accusation|accusation|B2|That's a very serious accusation to make.|C'est une accusation très grave.
+acid|acide|B2|Acid rain isn't a natural phenomenon.|La pluie acide n'est pas un phénomène naturel.
+addict|accro, toxicomane|B2|I've never been addicted to anything.|Je n'ai jamais été accro à quoi que ce soit.
+addiction|dépendance|B2|Stopgap measures won't make a dent in drug addiction.|Les mesures de courte durée n'entameront pas la dépendance à la drogue.
+ally|allié|B2|I'll be your ally this time.|Je serai votre allié pour cette fois.
+ambassador|ambassadeur|B2|He was ambassador to the United Nations.|Il était ambassadeur aux Nations Unies.
+applicant|candidat|B2|The applicant impressed the examiner favorably.|Le candidat a favorablement impressionné l'examinateur.
+archaeologist|archéologue|B2|My grandfather was an archaeologist.|Mon grand-père était archéologue.
+ash|cendre|B2|After the fire, only ash was left.|Après l'incendie, il ne restait plus que de la cendre.
+assumption|supposition, hypothèse|B2|That's just an assumption.|Ce n'est qu'une supposition.
+astonishment|étonnement|B2|We were struck dumb with astonishment.|Nous étions sans voix d'étonnement.
+attendance|présence, fréquentation|B2|Attendance is compulsory for all members.|La présence de tous les membres est requise.
+backyard|jardin (derrière la maison)|B2|We had a picnic in the backyard.|On a fait un pique-nique dans le jardin.
+badge|badge, insigne|B2|The police officer flashed his badge.|Le policier montra rapidement son insigne.
+ban|interdiction|B2|There's a ban on smoking here.|Il y a une interdiction de fumer ici.
+banker|banquier|B2|Aren't you a banker?|N'es-tu pas banquier ?
+bankruptcy|faillite|B2|The company is on the verge of bankruptcy.|La compagnie est au bord de la faillite.
+barn|grange|B2|The barn is full of hay.|La grange est pleine de foin.
+bartender|barman|B2|I'm working as a bartender now.|Je travaille comme barman maintenant.
+beak|bec|B2|Pelicans have large beaks.|Les pélicans ont de grands becs.
+beam|poutre, rayon|B2|Is the beam solid or hollow?|La poutre est-elle pleine ou creuse ?
+belongings|affaires, effets personnels|B2|They are all my personal belongings.|Ce sont toutes mes affaires personnelles.
+billion|milliard|B2|Approximately seven billion people inhabit our planet.|Environ sept milliards de personnes habitent notre planète.
+blade|lame|B2|How often do you change your razor blade?|À quelle fréquence changes-tu tes lames de rasoir ?
+blaze|incendie, brasier|B2|The firemen quickly extinguished the blaze.|Les pompiers ont rapidement éteint l'incendie.
+blossom|fleur (d'arbre)|B2|The apricot trees are in full blossom.|Les abricotiers sont tout en fleurs.
+bookmark|marque-page|B2|I use a postcard as a bookmark.|J'utilise une carte postale comme marque-page.
+boxer|boxeur|B2|The boxer was pressured to throw the fight.|Le boxeur fut contraint de s'allonger.
+bravery|courage|B2|Tom admired Mary for her bravery.|Tom admirait Marie pour son courage.
+breakdown|panne, dépression|B2|I had a breakdown.|J'avais une panne.
+brochure|brochure|B2|Call 1-800-828-6322 for a free brochure.|Appelez le 1-800-828-6322 pour une brochure gratuite.
+brother-in-law|beau-frère|B2|My brother-in-law is a chef.|Mon beau-frère est chef cuisinier.
+mother-in-law|belle-mère|B2|My mother-in-law is coming for dinner.|Ma belle-mère vient dîner.
+bud|bourgeon|B2|The trees are beginning to bud.|Les arbres commencent à bourgeonner.
+cabinet|meuble, placard|B2|The glasses are in the cabinet.|Les verres sont dans le placard.
+cable|câble|B2|This TV doesn't come with an HDMI cable.|Ce téléviseur est livré sans câble HDMI.
+candidate|candidat|B2|We pledged our support to the candidate.|Nous nous sommes engagés à soutenir le candidat.
+cane|canne|B2|Is sugar cane a fruit?|Est-ce-que la canne à sucre est un fruit ?
+carbon|carbone|B2|Carbon fiber is lighter than steel.|La fibre de carbone est plus légère que l'acier.
+cardboard|carton|B2|This box is made of cardboard.|Cette boîte est faite de carton.
+cast|plâtre, distribution|B2|She has her arm in a cast.|Elle a le bras dans le plâtre.
+catastrophe|catastrophe|B2|It was a catastrophe for me.|Ce fut une catastrophe pour moi.
+cathedral|cathédrale|B2|Where is the cathedral located?|Où est située la cathédrale ?
+cellar|cave|B2|There's a washing machine in the cellar.|Il y a une machine à laver dans la cave.
+cemetery|cimetière|B2|They're painting the cemetery wall.|Ils peignent le mur du cimetière.
+chimney|cheminée|B2|This chimney is made of brick.|Cette cheminée est de briques.
+circumstance|circonstance|B2|You have to adapt to circumstances.|On doit se plier aux circonstances.
+client|client|B2|My client wants to plead guilty.|Mon client souhaite plaider coupable.
+coincidence|coïncidence|B2|It might just be a coincidence.|Ce n'est peut-être qu'une coïncidence.
+commander|commandant|B2|The soldiers obeyed their commander without question.|Les soldats obéirent à leur commandant sans poser de questions.
+community|communauté|B2|Approximately how large is the community?|Quelle est la taille approximative de la communauté ?
+complexion|teint|B2|She has a fair complexion.|Elle a le teint clair.
+component|composant|B2|Discipline is the most important component of success.|La discipline est la composante la plus importante de la réussite.
+conference|conférence|B2|The conference ended two hours ago.|La conférence s'est achevée il y a deux heures.
+confession|aveu, confession|B2|Why did you sign the confession?|Pourquoi avez-vous signé l'aveu ?
+conscience|conscience (morale)|B2|Do you have a guilty conscience?|Tu as quelque chose sur la conscience ?
+consciousness|conscience, connaissance|B2|He has not yet recovered consciousness.|Il n'a pas encore repris conscience.
+consent|consentement|B2|I interpreted your silence as consent.|J'ai interprété ton silence comme un signe de consentement.
+consultant|consultant|B2|I'd like to hire you as a consultant.|J'aimerais vous engager comme consultant.
+contempt|mépris|B2|Familiarity breeds contempt and children.|La familiarité nourrit le mépris et les enfants.
+cooperation|coopération|B2|I expected a bit more cooperation.|Je m'attendais à un peu plus de coopération.
+copper|cuivre|B2|Copper and silver are both metals.|Le cuivre et l'argent sont deux métaux.
+corruption|corruption|B2|We won't condone any corruption.|Nous ne tolérerons pas la corruption.
+cottage|petite maison de campagne|B2|His cottage is on the coast.|Sa maison de campagne est sur la côte.
+courtesy|courtoisie, politesse|B2|Thank you for your courtesy.|Je vous remercie pour votre courtoisie.
+coward|lâche|B2|He is a bit of a coward.|C'est un peu un lâche.
+crack|fissure|B2|There's a crack in this bowl.|Il y a une fissure dans ce bol.
+creation|création|B2|Is this one of your creations?|Est-ce là l'une de tes créations ?
+criticism|critique|B2|He is very sensitive to criticism.|Il est très sensible à la critique.
+crocodile|crocodile|B2|His leg was bitten by a crocodile.|Un crocodile lui a mordu la jambe.
+cruelty|cruauté|B2|Human cruelty has no limits.|La cruauté humaine est dénuée de limites.
+cyclist|cycliste|B2|The cyclist climbed the hill.|Le cycliste a monté la colline.
+dandelion|pissenlit|B2|Dandelions are taking over my lawn.|Les pissenlits envahissent ma pelouse.
+dash|tiret, soupçon|B2||
+dawn|aube|B2|We had to get up at dawn.|On devait se lever à l'aube.
+daytime|journée|B2|My grandmother looks after the children during the daytime.|Ma grand-mère s'occupe des enfants durant la journée.
+decoration|décoration|B2|He studied interior decoration.|Il a étudié la décoration d'intérieur.
+deficit|déficit|B2|Eliminating the deficit will be a very difficult job.|Éliminer le déficit sera un travail difficile.
+destiny|destin|B2|It is man's destiny to suffer.|La souffrance est la destinée des hommes.
+devil|diable|B2|I sold my soul to the devil.|J’ai vendu mon âme au diable.
+dictator|dictateur|B2|Spain was ruled by a dictator until 1975.|L'Espagne fut dirigée par un dictateur jusqu'en mille-neuf-cent-soixante-quinze.
+dignity|dignité|B2|I've lost my dignity.|J'ai perdu ma dignité.
+dilemma|dilemme|B2|I face a dilemma.|Je fais face à un dilemme.
+diplomat|diplomate|B2|I want to become a diplomat.|Je veux devenir diplomate.
+disappearance|disparition|B2|The police are looking into his disappearance.|La police est en train d'enquêter sur sa disparition.
+discipline|discipline|B2|Discipline is the most important component of success.|La discipline est l'élément le plus important du succès.
+disgrace|honte|B2|There's no disgrace in being poor.|Il n'y a pas de honte à être pauvre.
+disguise|déguisement|B2|Quite a few people couldn't recognize him in that disguise.|Beaucoup de gens ne pouvaient pas le reconnaître sous ce déguisement.
+disorder|désordre, trouble|B2|That psychiatrist specialized in eating disorders.|Ce psychiatre s'est spécialisé dans les désordres alimentaires.
+dispute|dispute, conflit|B2|They did not wish to become embroiled in the dispute.|Ils ne souhaitaient pas être impliqués dans le conflit.
+dock|quai|B2|The ship hasn't even docked yet.|Le navire n'est même pas encore à quai.
+donation|don|B2|Thank you for the donation.|Merci pour le don.
+dormitory|dortoir|B2|Boys can't enter the girls' dormitories.|Les garçons ne peuvent pénétrer dans les dortoirs des filles.
+dove|colombe|B2|A white dove is on the roof.|Une colombe blanche se trouve sur le toit.
+draft|brouillon, courant d'air (US)|B2|I made a draft of my speech.|J'ai fait un brouillon de mon discours.
+eagle|aigle|B2|The eagle is about to land.|L'aigle est sur le point d'atterrir.
+ease|aisance, facilité|B2|He solved the problem with ease.|Il a résolu le problème avec aisance.
+economist|économiste|B2|Many economists are ignorant of that fact.|De nombreux économistes ignorent ce fait.
+embassy|ambassade|B2|I need to call the embassy.|Il faut que j'appelle l'ambassade.
+employer|employeur|B2|His employer dismissed him yesterday.|Son employeur l'a limogé hier.
+engagement|fiançailles|B2|I'm looking for an engagement ring.|Je suis à la recherche d'une bague de fiançailles.
+equation|équation|B2|I didn't factor those variables into the equation.|Je n'ai pas pris en compte ces variables dans l'équation.
+estate|domaine, biens|B2|He has an estate in the country.|Il possède un domaine à la campagne.
+exaggeration|exagération|B2|What he said was a slight exaggeration.|Ce qu'il a dit constituait une légère exagération.
+exception|exception|B2|I'll make an exception for you.|Je vais faire une exception pour toi.
+exhaust|pot d'échappement|B2||
+exile|exil|B2|He was exiled from his country.|Il a été exilé de son pays.
+expectation|attente|B2|It fell short of my expectation.|Ce ne fut pas à la mesure de mes attentes.
+expedition|expédition|B2|He never returned from that expedition.|Il n'est jamais revenu de cette expédition.
+explorer|explorateur|B2|The explorers finally reached their goal.|Les exploratrices atteignirent finalement leur but.
+factor|facteur|B2|Health is an important factor of happiness.|La santé est un facteur essentiel du bonheur.
+fame|célébrité, renommée|B2|The downside of fame is scrutiny.|Le mauvais côté de la célébrité, c'est d'être scruté à la loupe.
+fate|destin, sort|B2|It must be fate.|Ça doit être le destin.
+feat|exploit|B2|Climbing it alone was an amazing feat.|L'escalader seul était un exploit incroyable.
+fiber|fibre|B2|You need to eat more fiber.|Vous devez manger plus de fibres.
+fingernail|ongle|B2|I can't find my fingernail clippers.|Je ne trouve pas mon coupe-ongles.
+flame|flamme|B2|Sulfur burns with a blue flame.|Le soufre brûle avec une flamme bleue.
+flaw|défaut|B2|Are you suggesting it's a design flaw?|Suggérez-vous qu'il s'agit d'un défaut de conception ?
+fragrance|parfum|B2|This flower gives off a strong fragrance.|Cette fleur exhale un puissant parfum.
+gambling|jeux d'argent|B2|Gambling is legal in Nevada.|Les jeux d'argent sont légaux au Nevada.
+gang|gang, bande|B2|The gang bungled the robbery and got caught.|Le gang a foiré le braquage et s'est fait prendre.
+gardener|jardinier|B2|I had the gardener plant some trees.|J'ai fait planter quelques arbres par le jardinier.
+gear|équipement, vitesse|B2|We spent the afternoon cleaning our gear.|Nous avons passé l'après-midi à nettoyer notre équipement.
+genius|génie|B2|It was a stroke of genius.|Ça a été un éclair de génie.
+glare|éblouissement, regard noir|B2|The sudden glare hurt his eyes.|L'éblouissement soudain lui a fait mal aux yeux.
+grain|grain, céréale|B2|The barns are full of grain.|Les granges sont pleines de grains.
+grasp|prise, compréhension|B2|She has a good grasp of the subject.|Elle a une bonne compréhension du sujet.
+grief|chagrin, deuil|B2|As time goes on, grief fades away.|Avec le temps, le chagrin s'estompe.
+grin|large sourire|B2|He grinned broadly at us.|Il nous fit un large sourire.
+guideline|directive|B2|I'm following the guidelines.|Je suis les lignes directrices.
+guts|cran, tripes|B2|That took a lot of guts.|Il a fallu beaucoup de cran.
+haste|hâte|B2|Haste makes waste.|Hâte-toi lentement.
+hay|foin|B2|We stored the hay in the barn.|Nous stockâmes le foin dans la grange.
+headquarters|siège, quartier général|B2|Protesters were picketing outside the company's headquarters.|Les protestataires faisaient le piquet à l'extérieur du siège de la société.
+heap|tas|B2|She left the old newspapers lying in a heap.|Elle laissa les vieux journaux qui s'amoncelaient en tas.
+hedge|haie|B2|The cat crept under the hedge.|Le chat s'est faufilé sous la haie.
+hesitation|hésitation|B2|He sold his own car without hesitation.|Il a vendu son automobile sans hésitation.
+hint|indice, allusion|B2|Let me give you a hint.|Laisse-moi te donner un indice.
+hood|capuche, capot (US)|B2|How do I open the hood?|Comment est-ce que je déploie la capote ?
+hook|crochet, hameçon|B2|I put bait on the hook.|J'ai mis un appât sur l'hameçon.
+hospitality|hospitalité|B2|Thank you very much for your hospitality.|Merci beaucoup pour votre hospitalité.
+housewife|femme au foyer|B2|I would hate to become just a housewife.|Je détesterais devenir juste une femme au foyer.
+hunting|chasse|B2|He went hunting in the woods.|Il est allé chasser dans les bois.
+idiot|idiot|B2||
+ignorance|ignorance|B2|He made fun of our ignorance.|Il se moqua de notre ignorance.
+imitation|imitation|B2|This is an imitation diamond.|Ce diamant est une imitation.
+immigrant|immigré|B2|America is a land of immigrants.|L'Amérique est une terre d'immigrants.
+impulse|impulsion|B2|She bought the dress on impulse.|Elle a acheté la robe par impulsion.
+injection|injection, piqûre|B2|I need to give you an injection.|Je dois vous faire une injection.
+inspector|inspecteur|B2|The inspector arrived at the school late on Monday morning.|L'inspecteur est arrivé à l'école le lundi en fin de matinée.
+instinct|instinct|B2|Birds learn to fly by instinct.|Les oiseaux apprennent à voler instinctivement.
+institution|institution|B2|This undermined my trust in state institutions.|Cela a sapé ma confiance envers les institutions de l'État.
+interior|intérieur|B2|The interior of the house was very attractive.|L'intérieur de la maison était très joli.
+interpretation|interprétation|B2|It's open to interpretation.|C'est ouvert à interprétation.
+interpreter|interprète|B2|She hired him as an interpreter.|Elle l'engagea comme interprète.
+interruption|interruption|B2|We are sorry for the interruption.|Nous sommes désolés pour l'interruption.
+intersection|carrefour (US)|B2|Turn right at the next intersection.|Tourne à droite au prochain carrefour.
+investment|investissement|B2|Education is an investment in the future.|L'éducation est un investissement pour le futur.
+investor|investisseur|B2|Foreign investors withdrew their money from America.|Les investisseurs étrangers ont retiré leur argent des États-Unis.
+jury|jury|B2|Has the jury reached a verdict?|Le jury a-t-il rendu son verdict?
+knot|nœud|B2|I can't untie this knot.|Je ne parviens pas à défaire ce nœud.
+label|étiquette|B2|Attach labels to all the bags.|Mettez une étiquette sur tous les sacs.
+lap|genoux, tour de piste|B2|Can I sit on your lap?|Je peux m'asseoir sur tes genoux ?
+laundry|lessive, linge|B2|Doing the laundry is my job.|Faire la lessive est mon travail.
+lawn|pelouse|B2|I mowed the lawn last week.|J'ai tondu la pelouse la semaine dernière.
+learning|apprentissage|B2|Repetition is the mother of learning.|Répétition est mère d'apprentissage.
+leash|laisse|B2|The dog pulled on the leash.|Le chien a tiré sur la laisse.
+legend|légende|B2|This is an urban legend.|C'est une légende urbaine.
+lifetime|vie, durée de vie|B2|This is the chance of a lifetime.|C'est l'occasion d'une vie.
+lighting|éclairage|B2|I hate fluorescent lighting.|J'ai horreur de l'éclairage fluorescent.
+linen|lin, linge|B2|Don't wash your dirty linen in public.|Ne lave pas ton linge sale en public.
+litter|détritus, litière|B2|Don't forget to change the cat litter.|N'oublie pas de changer la litière du chat.
+loneliness|solitude|B2|What's the best cure for loneliness?|Quel est le meilleur remède contre la solitude ?
+mansion|manoir, demeure|B2|They live in a mansion.|Ils vivent dans un manoir.
+marathon|marathon|B2|She can run a full marathon.|Elle est capable de courir un marathon.
+mask|masque|B2|Why are you wearing a mask?|Pourquoi portez-vous un masque ?
+master|maître|B2|They are loyal to their master.|Ils sont loyaux envers leur maître.
+means|moyen|B2|Does the end justify the means?|Est-ce que la fin justifie les moyens ?
+melody|mélodie|B2|This song has a catchy melody.|Cette chanson a une mélodie entraînante.
+mercy|pitié, clémence|B2|Don't expect any mercy from me.|Ne t'attends à aucune pitié de ma part.
+messenger|messager|B2|Instead of going myself, I sent a messenger.|Au lieu d'y aller moi-même, j'ai envoyé un messager.
+metaphor|métaphore|B2|I thought it was just a metaphor.|Je pensais que c'était juste une métaphore.
+microphone|micro|B2|For some reason the microphone didn't work earlier.|Pour une raison quelconque, le microphone ne fonctionnait pas tout à l'heure.
+microscope|microscope|B2|He was looking through a microscope.|Il regardait au microscope.
+microwave|micro-ondes|B2|Heat it up in the microwave.|Réchauffe-le au micro-ondes.
+mill|moulin|B2|A water wheel powers the mill.|Une roue à eau actionne le moulin.
+millionaire|millionnaire|B2|I wish I were a millionaire.|J'aimerais être millionnaire.
+mine|mine|B2|That business was a gold mine.|Cette entreprise était une mine d'or.
+minister|ministre|B2|I spoke with the minister myself.|J'ai moi-même parlé avec le ministre.
+mist|brume|B2|A mist hung over the river.|Une brume planait au-dessus de la rivière.
+mixture|mélange|B2|Air is a mixture of gases.|L'air est un mélange de gaz.
+mold|moisissure, moule|B2|Mold grew on the boots.|De la moisissure a poussé sur les bottes.
+moonlight|clair de lune|B2|The moonlight reflected on the lake.|Le clair de lune se reflétait sur le lac.
+motion|mouvement|B2|The motion of the boat made me sick.|Le mouvement du bateau m'a donné la nausée.
+murmur|murmure|B2|The shy boy murmured his name.|Le garçon timide murmura son nom.
+navy|marine|B2|He joined the United States Navy.|Il s'enrôla dans la marine des États-Unis.
+necessity|nécessité|B2|Art isn't a luxury, but a necessity.|L'art n'est pas un luxe, mais une nécessité.
+nerves|nerfs|B2|Her remark got on my nerves.|Sa remarque m'a tapé sur les nerfs.
+nightmare|cauchemar|B2|I had a nightmare last night.|J'ai fait un cauchemar la nuit dernière.
+nuisance|désagrément, plaie|B2|These flies are a real nuisance.|Ces mouches sont une vraie plaie.
+oath|serment|B2|Doctors take an oath not to harm anyone.|Les docteurs font le serment de ne blesser personne.
+obligation|obligation|B2|We have an obligation to try.|Nous avons l'obligation d'essayer.
+offense|infraction, offense|B2|Tampering with evidence is a serious offense.|La falsification de preuves est une infraction grave.
+olive|olive|B2|Add a tablespoon of olive oil.|Ajouter une cuillère d'huile d'olive.
+opponent|adversaire|B2|He defeated his opponent in the election.|Il a battu son adversaire électoral.
+optimism|optimisme|B2|I don't share your optimism.|Je ne partage pas votre optimisme.
+optimist|optimiste|B2|I'm an optimist by nature.|Je suis optimiste de nature.
+outcome|résultat, issue|B2|Let's see what the outcome is.|Voyons le résultat.
+outlet|prise (US), débouché|B2|My computer is connected to a properly grounded outlet.|Mon ordinateur est connecté à une prise de courant correctement mise à la terre.
+overcoat|pardessus|B2|He took off his overcoat.|Il retira son pardessus.
+pad|bloc, coussinet|B2|I need a writing pad.|J'ai besoin d'un bloc-notes.
+pajamas|pyjama|B2|I ate breakfast in my pajamas.|Je petit-déjeunais en pyjama.
+pancake|crêpe|B2|We ate pancakes with maple syrup.|Nous avons mangé des crêpes avec du sirop d'érable.
+paperwork|paperasse|B2|I've still got paperwork to do.|Il me reste encore de la paperasse à faire.
+parade|défilé|B2|A crowd of people gathered to see the parade.|Une multitude de personnes se réunirent pour voir le défilé.
+parliament|parlement|B2|Parliament approved the new law last week.|Le parlement a approuvé la nouvelle loi la semaine dernière.
+paw|patte|B2|The cat was licking its paws.|Le chat se léchait les pattes.
+payment|paiement|B2|We only accept cash payment.|Nous n'acceptons que les paiements en espèces.
+peak|sommet, pic|B2|The mountain peak was covered with snow.|Le sommet de la montagne était couvert de neige.
+pearl|perle|B2|Mary claims you stole her pearls.|Marie prétend que tu lui as volé ses perles.
+peer|pair|B2|Don't give in to peer pressure.|Ne cède pas à la pression des pairs.
+penalty|sanction, penalty|B2|The referee gave a penalty.|L'arbitre a sifflé un penalty.
+penguin|pingouin, manchot|B2|Do penguins live at the North Pole?|Est-ce que les pingouins vivent au pôle Nord ?
+perseverance|persévérance|B2|I was surprised by his perseverance.|Je fus surpris par sa persévérance.
+perspective|perspective|B2|Let me put this in perspective for you.|Permettez-moi de vous mettre ceci en perspective.
+pharmacist|pharmacien|B2|The pharmacist passed himself off as a doctor.|Le pharmacien s'est fait passer pour un médecin.
+phase|phase|B2|We are entering a new phase in the war.|Nous entrons dans une nouvelle phase de la guerre.
+pine|pin|B2|I like the smell of pine trees.|J'aime l'odeur des pins.
+pirate|pirate|B2|You really shouldn't use pirated software.|Vous ne devriez vraiment pas utiliser des logiciels piratés.
+pitch|terrain (GB)|B2|The players are on the pitch.|Les joueurs sont sur le terrain.
+pneumonia|pneumonie|B2|My wife is suffering from pneumonia.|Ma femme souffre d'une pneumonie.
+polish|cirage, vernis|B2|I'm looking for a lipstick to go with this nail polish.|Je cherche du rouge à lèvres qui s'accorde avec ce vernis à ongles.
+politeness|politesse|B2|They mistook my politeness for friendship.|Ils prirent ma politesse pour de l'amitié.
+popularity|popularité|B2|Popularity has nothing to do with it.|Ça n’a rien à voir avec la popularité.
+portion|portion|B2|Reduce the size of your portions.|Réduis la taille de tes portions.
+prevention|prévention|B2|This week is Fire Prevention Week.|Cette semaine, c'est la semaine de prévention contre les incendies.
+priority|priorité|B2|Could we make this a priority?|Pourrions-nous en faire une priorité ?
+privilege|privilège|B2|It's a privilege, not a right.|C'est un privilège, non un droit.
+procedure|procédure|B2|I explained the procedure to him.|Je lui ai expliqué la procédure.
+programmer|programmeur|B2|She hired him as a programmer.|Elle l'embaucha comme programmeur.
+prospect|perspective|B2|She has a job with good prospects.|Elle a un emploi avec de bonnes perspectives.
+psychology|psychologie|B2|She majors in child psychology.|Elle est diplômée en psychologie infantile.
+publicity|publicité|B2|We don't want any bad publicity.|Nous ne voulons pas de publicité négative.
+pudding|dessert, pudding|B2|Here's your pudding.|Voici votre pudding.
+pulse|pouls|B2|I need to take your pulse.|Je dois vous prendre le pouls.
+pumpkin|citrouille|B2|I bought a pumpkin for Halloween.|J'ai acheté une citrouille pour Halloween.
+punch|coup de poing|B2|I want to punch you in the face.|Je veux vous mettre mon poing à la figure.
+punctuality|ponctualité|B2|He prided himself on his punctuality.|Il faisait de sa ponctualité une fierté.
+qualification|qualification, diplôme|B2|Proper qualifications are required for the position.|Des qualifications appropriées sont requises pour le poste.
+quarrel|querelle, dispute|B2|I've got no quarrel with you two.|Je n'ai pas de querelle avec vous deux.
+racist|raciste|B2|I know Tom is a racist.|Je sais que Tom est raciste.
+rack|étagère, support|B2|Put your coat on the rack.|Mets ton manteau sur le support.
+rag|chiffon|B2|This rag is filthy.|Ce chiffon est dégoûtant.
+reaction|réaction|B2|I just wanted to see your reaction.|Je voulais juste voir ta réaction.
+rebel|rebelle|B2|He had called the rebels traitors.|Il avait appelé des traîtres, les rebelles.
+recession|récession|B2|The world economy is in recession now.|L'économie mondiale est maintenant en récession.
+recognition|reconnaissance|B2|He gave me a smile of recognition.|Il me fit un sourire reconnaissant.
+recommendation|recommandation|B2|My teacher wrote a recommendation for me.|Mon instituteur a écrit une recommandation pour moi.
+reference|référence|B2|He made reference to my book.|Il a fait référence à mon livre.
+relief|soulagement|B2|Everyone breathed a sigh of relief.|Tout le monde a poussé un soupir de soulagement.
+resignation|démission|B2|This is my letter of resignation.|Ceci est ma lettre de démission.
+resistance|résistance|B2|We didn't expect so much resistance.|Nous ne nous attendions pas à une telle résistance.
+resolution|résolution|B2|That's one of my New Year's resolutions.|C'est l'une de mes bonnes résolutions pour la nouvelle année.
+retreat|retraite, repli|B2|The general gave the order to retreat.|Le général a donné l'ordre de battre en retraite.
+revelation|révélation|B2|It was a revelation to me.|Ce fut une révélation pour moi.
+revenge|vengeance|B2|They were motivated by revenge.|Elles étaient mues par la vengeance.
+revolution|révolution|B2|The revolution ushered in a new era.|La révolution a marqué l'entrée dans une nouvelle ère.
+roommate|colocataire|B2|I didn't know you had a roommate.|Je ne savais pas que tu avais un colocataire.
+route|itinéraire, route|B2|Tom is en route to Boston.|Tom est en route vers Boston.
+rubble|décombres|B2|Rescue workers searched through the rubble.|Les secouristes ont fouillé les décombres.
+scandal|scandale|B2|The exhibition caused a minor scandal.|L'exposition a provoqué un petit scandale.
+scent|parfum, odeur|B2|The scent of cedar repels moths.|L'odeur du cèdre repousse les mites.
+servant|domestique, serviteur|B2|That rich family has many servants.|Cette famille riche a beaucoup de domestiques.
+shed|cabane, abri de jardin|B2|I built a shed behind my house.|J'ai construit un abri de jardin derrière ma maison.
+shopkeeper|commerçant|B2|The shopkeeper gave me a nice discount.|Le commerçant m'a fait une belle remise.
+sincerity|sincérité|B2|I question your sincerity.|Je mets votre sincérité en doute.
+slang|argot|B2|Don't use slang if you can help it.|N'utilise pas d'argot, si possible.
+slap|gifle|B2|I got slapped on both cheeks.|J'ai été giflé sur les deux joues.
+snowball|boule de neige|B2|There was a big snowball fight.|Il y a eu une grosse bataille de boules de neige.
+spark|étincelle|B2|Sparks were coming out of the chimney.|Des étincelles sortaient de la cheminée.
+specialty|spécialité|B2|This is not my specialty.|Ce n'est pas ma spécialité.
+species|espèce|B2|The crocodile is a protected species.|Le crocodile est une espèce protégée.
+spite|dépit|B2|He came in spite of bad weather.|Il est venu en dépit du mauvais temps.
+squad|équipe, brigade|B2|My brother is a member of the rescue squad.|Mon frère est membre de l'équipe de secours.
+stake|enjeu|B2|Too much is at stake.|L'enjeu est capital.
+statistics|statistiques|B2|The statistics gave ammunition to her argument.|Les statistiques fournirent de l'eau à son moulin.
+stew|ragoût|B2|Don't forget to stir the stew.|N'oublie pas de remuer le ragoût.
+stool|tabouret|B2|Bring a stool from the kitchen.|Apporte un tabouret de la cuisine.
+stroke|AVC, coup|B2|My grandmother had a stroke.|Ma grand-mère a eu un AVC.
+substance|substance|B2|Do you use any illegal substances?|Consommez-vous des substances illicites ?
+suffering|souffrance|B2|Why is life so full of suffering?|Pourquoi la vie est-elle si remplie de souffrance ?
+supervisor|responsable, superviseur|B2|I need to call my supervisor.|Je dois appeler mon superviseur.
+swan|cygne|B2|Not all swans are white.|Tous les cygnes ne sont pas blancs.
+swing|balançoire|B2|Tom is swinging on a swing.|Tom se balance sur une balançoire.
+syllable|syllabe|B2|This word has three syllables.|Ce mot a trois syllabes.
+tablecloth|nappe|B2|The tablecloth is in the cabinet.|La nappe est dans l'armoire.
+tag|étiquette|B2|Attach this tag to your suitcase.|Attache cette étiquette à ta valise.
+telescope|télescope|B2|I got a telescope for my birthday.|J'ai reçu un téléscope pour mon anniversaire.
+temptation|tentation|B2|He gave in to the temptation.|Il a cédé à la tentation.
+territory|territoire|B2|The dog is marking its territory.|Le chien marque son territoire.
+theme|thème|B2|What's the theme of the novel?|Quel est le thème du roman ?
+therapist|thérapeute|B2|My therapist gives good advice.|Mon thérapeute donne de bons conseils.
+therapy|thérapie|B2|I don't believe in group therapy.|Je ne crois pas à la thérapie de groupe.
+thermometer|thermomètre|B2|Put the thermometer under your arm.|Mets le thermomètre sous ton bras.
+thread|fil|B2|She sews with a needle and thread.|Elle coud avec une aiguille et du fil.
+thrill|frisson, sensation forte|B2|I love the thrill of skiing.|J'adore les sensations fortes du ski.
+toll|péage, bilan|B2|We must pay a toll to drive on this road.|Nous devons payer le péage pour rouler sur cette route.
+tomb|tombe, tombeau|B2|I wonder who's buried in that tomb.|Je me demande qui est enterré dans cette tombe.
+ton|tonne|B2|I've got a ton of homework.|J'ai une tonne de devoirs.
+trainer|entraîneur, formateur|B2|Our trainer was very patient.|Notre formateur était très patient.
+traitor|traître|B2|We have a traitor among us.|Il y a un traître parmi nous.
+translation|traduction|B2|I think this translation is incorrect.|Je pense que cette traduction est incorrecte.
+translator|traducteur|B2|He works as a translator.|Il travaille comme traducteur.
+tray|plateau|B2|She stacked the trays in the cupboard.|Elle empila les plateaux dans le placard.
+treaty|traité|B2|The two sides signed a peace treaty.|Les deux parties signèrent un traité de paix.
+triangle|triangle|B2|Measure each angle of the triangle.|Mesure chaque angle du triangle.
+tribe|tribu|B2|Members of that tribe settled along the river.|Les membres de cette tribu se sont établis le long du fleuve.
+troop|troupe|B2|I think we need more troops.|Je pense qu'il nous faut plus de troupes.
+trophy|trophée|B2|He held the trophy up high.|Il brandit bien haut le trophée.
+trunk|coffre (US), tronc|B2|Put your bag in the trunk.|Mets ton sac dans le coffre.
+tulip|tulipe|B2|Tulips are in full bloom now.|Les tulipes sont maintenant en pleine floraison.
+tumor|tumeur|B2|The tumor proved to be benign.|La tumeur s'avéra bénigne.
+tunnel|tunnel|B2|The train passed through the tunnel.|Le train a traversé le tunnel.
+unrest|troubles, agitation|B2|The unrest lasted three days.|Les troubles ont perduré pendant trois jours.
+upbringing|éducation (familiale)|B2|His behavior spoke volumes about his upbringing.|Son comportement en disait long sur son éducation.
+user|utilisateur|B2|I need the user manual.|J'ai besoin du manuel d'utilisation.
+venture|entreprise risquée|B2|We have a substantial stake in the venture.|Nous avons une participation substantielle dans l'entreprise.
+version|version|B2|Have you seen the uncensored version?|As-tu vu la version non approuvée ?
+veteran|ancien combattant, vétéran|B2|Most of us were veterans.|La plupart d'entre nous était des vétérans.
+virtue|vertu|B2|Patience is a rare virtue these days.|La patience est une vertu rare de nos jours.
+vitamin|vitamine|B2|Carrots are rich in vitamin A.|Les carottes sont riches en vitamines A.
+voter|électeur|B2|Some voters waited hours to vote.|Certains électeurs ont attendu des heures pour voter.
+vow|vœu, serment|B2|They renewed their vows on their 25th wedding anniversary.|Ils renouvelèrent leurs vœux à l'occasion de leur vingt-cinquième anniversaire de mariage.
+weed|mauvaise herbe|B2|The garden is full of weeds.|Le jardin est envahi de mauvaises herbes.
+welfare|bien-être, aide sociale|B2|I'm not living on welfare.|Je ne vis pas de l'aide sociale.
+wheat|blé|B2|Can you tell barley from wheat?|Reconnaissez-vous l'orge du blé?
+windshield|pare-brise (US)|B2|There's a crack in the windshield.|Il y a une fissure dans le pare-brise.
+worm|ver|B2|The bird is looking for worms.|L'oiseau cherche des vers.
+wreck|épave|B2|He confirmed that it was the wreck of the Titanic.|Il a confirmé que c'était l'épave du Titanic.
+yacht|yacht|B2|The yacht sailed around a buoy.|Le yacht a navigué autour d'une bouée.
+zebra|zèbre|B2|I saw a zebra at the zoo.|J'ai vu un zèbre au zoo.
+amateur|amateur|C1|My uncle is an amateur cricket player.|Mon oncle est un joueur de cricket amateur.
+appliance|appareil électroménager|C1|Unplug the appliance before cleaning it.|Débranchez l'appareil avant de le nettoyer.
+aquarium|aquarium|C1|There are five fish in my aquarium.|Il y a cinq poissons dans mon aquarium.
+blister|ampoule (peau)|C1|I have a blister on my foot.|J'ai une ampoule au pied.
+calorie|calorie|C1|How many calories have you had today?|Combien de calories as-tu consommées aujourd'hui ?
+carpenter|charpentier, menuisier|C1|The carpenter brought his tools along.|Le charpentier a apporté ses outils.
+conviction|conviction, condamnation|C1|Nothing could sway his conviction.|Rien ne pouvait changer ses convictions.
+credibility|crédibilité|C1|We don't want to lose our credibility.|Nous ne voulons pas perdre notre crédibilité.
+daydream|rêverie|C1||
+diversity|diversité|C1|Globalization destroys the diversity of languages.|La mondialisation ruine la diversité linguistique.
+flattery|flatterie|C1|Flattery will get you nowhere.|La flatterie ne te mènera nulle part.
+goose|oie|C1||
+grounds|motifs, terrain|C1||
+hypocrite|hypocrite|C1|How dare you call me a hypocrite!|Comment oses-tu me traiter d'hypocrite ?
+irony|ironie|C1|The irony is that he was right.|L'ironie, c'est qu'il avait raison.
+likelihood|probabilité|C1|Is there any likelihood of his coming?|Y a-t-il la moindre probabilité qu'il vienne ?
+mechanism|mécanisme|C1|The locking mechanism has jammed.|Le mécanisme de fermeture s'est coincé.
+orchard|verger|C1|How many trees are in your orchard?|Combien d'arbres y a-t-il dans votre verger ?
+pigeon|pigeon|C1|I like to feed the pigeons.|J'aime nourrir les pigeons.
+premises|locaux|C1|The employee was escorted off the premises.|L'employé fut escorté hors des locaux.
+prophet|prophète|C1|I am not a prophet.|Je ne suis pas un prophète.
+sacrifice|sacrifice|C1|Your sacrifice was not in vain.|Ton sacrifice ne fut pas vain.
+sarcasm|sarcasme|C1|Do I detect sarcasm?|Dois-je entendre un sarcasme ?
+scenario|scénario|C1|That scenario is unlikely.|Ce scénario est improbable.
+simplicity|simplicité|C1|Simplicity is the key.|La simplicité est un atout.
+snail|escargot|C1|You shouldn't eat raw snails.|Tu ne devrais pas manger des escargots crus.
+tailor|tailleur|C1|I'd like to become a tailor.|Je voudrais devenir tailleur.
+tantrum|caprice, colère|C1|My son had a tantrum at the supermarket.|Mon fils a fait un caprice au supermarché.
+verdict|verdict|C1|A verdict and a sentence are different things.|Un verdict et une peine sont des choses différentes.
+antidote|antidote|C2|I have to find the antidote.|Je dois trouver l'antidote.
+hypothesis|hypothèse|C2|I think your hypothesis is correct.|Je pense que ton hypothèse est correcte.
