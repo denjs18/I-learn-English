@@ -1,7 +1,7 @@
 // Enchaînements plein écran : placement, séance, modules, bilan, conversation avec Claude.
 import { $, $$, e, ic, md, toast, modal, copy, plural } from './ui.js';
-import * as M from './media.js'; import * as E from './engine.js'; import * as X from './exercises.js'; import { store, save } from './store.js';
-let IX, home; export const setup = (ix, h) => { IX = ix; home = h; };
+import * as M from './media.js'; import * as E from './engine.js'; import * as X from './exercises.js'; import { store, save } from './store.js'; import * as Talk from './talk.js';
+let IX, home; export const setup = (ix, h) => { IX = ix; home = h; Talk.setup(ix, h); };
 const now = () => Date.now();
 class Quit extends Error { }
 /** Cadre d'exercice : barre de progression, sortie, minuteur. */
@@ -15,7 +15,7 @@ function stage(title) {
   return s;
 }
 const minutesOf = t0 => Math.min(90, (now() - t0) / 6e4);
-function logTime(P, t0, strand) { const m = minutesOf(t0), d = E.dayKey(); P.days[d] = +((P.days[d] || 0) + m).toFixed(2); if (strand) P.strand[strand] = +(P.strand[strand] * 0.985 + m).toFixed(2); }
+export function logTime(P, t0, strand) { const m = minutesOf(t0), d = E.dayKey(); P.days[d] = +((P.days[d] || 0) + m).toFixed(2); if (strand) P.strand[strand] = +(P.strand[strand] * 0.985 + m).toFixed(2); }
 async function guard(f, back = home) { try { return await f(); } catch (x) { if (!(x instanceof Quit)) { console.error(x); toast('Un souci est survenu. Ta progression est enregistrée.'); } await save(true); back(); } }
 const intro = (box, html, label) => { box.innerHTML = html; return X.foot('', { label }); };
 
@@ -66,6 +66,7 @@ export const session = (opts = {}) => guard(async () => {
   }
   while (mods.length) await runMod();
   const solid = Object.entries(P.cards).filter(([id, c]) => c.s > 6 && IX.byId.has(id)).map(([id]) => IX.byId.get(id));
+  if (!opts.plan || opts.daily) for (const x of E.dueFixes(P, now()).slice(0, 3)) { const r = await s.run(b => X.fixQ(b, x)); E.gradeFix(x, r.ok, now()); save(); }
   if (!opts.quick && S.minutes >= 15 && solid.length >= 20) { logTime(P, tw, 'study'); tw = now(); await sprint(s, P, solid); logTime(P, tw, 'fluency'); tw = now(); }
   logTime(P, tw, 'study'); P.sessions++; P.sinceCheck++; E.adaptPace(P); await save(true); s.prog(1);
   const mins = Math.max(1, Math.round(minutesOf(t0))), due = E.checkDue(P, now());
@@ -149,7 +150,7 @@ async function topic(s, T, P) {
   }
   const v = await s.run(b => { b.innerHTML = '<h1>Comment tu t\'es senti ?</h1><p>Ta réponse aide à choisir le prochain sujet.</p>'; return X.foot('', { label: 'Plutôt à l\'aise', extra: '<button class="btn ghost full" data-v="mid">J\'ai cherché mes mots</button><button class="btn ghost full" data-v="hard">C\'était trop dur</button>' }); });
   P.lv.speak = E.nudge(P.lv.speak, T.lv + 0.5, v === 'go', 0.1, v === 'mid' ? 0.01 : 0.04); markDone(P, T.id, v === 'go' ? 1 : v === 'mid' ? 0.6 : 0.3);
-  const c = await s.run(b => { b.innerHTML = '<h1>Envie de vraie conversation ?</h1><p>Claude peut continuer sur ce sujet avec toi, à ton niveau, et corriger tes phrases au fil de l\'échange.</p>'; return X.foot('', { label: 'Continuer avec Claude', extra: '<button class="btn txt" data-v="no">Pas maintenant</button>' }); }); if (c === 'go') { await save(true); setTimeout(() => talk(E.topicPrompt(P, T), T.title)); throw new Quit(); }
+  const c = await s.run(b => { b.innerHTML = '<h1>Envie de vraie conversation ?</h1><p>Claude peut continuer sur ce sujet avec toi, à ton niveau, et corriger tes phrases au fil de l\'échange.</p>'; return X.foot('', { label: 'Continuer avec Claude', extra: '<button class="btn txt" data-v="no">Pas maintenant</button>' }); }); if (c === 'go') { await save(true); const scene = Talk.topicScene(T); setTimeout(() => Talk.start(scene)); throw new Quit(); }
 }
 
 // ---------- Bilan ----------
@@ -172,7 +173,7 @@ function checkResult(P, r) {
 // ---------- Claude ----------
 let sampler; /** Demandé dès l'ouverture : la réponse peut mettre du temps à venir, et n'existe que dans la version ouverte dans Claude. */
 export const askSample = () => sampler ||= (async () => { try { return window.claude?.use ? await window.claude.use('sample') : null; } catch { return null; } })();
-const sampleReady = () => Promise.race([askSample(), new Promise(r => setTimeout(r, 12000, null))]);
+export const sampleReady = () => Promise.race([askSample(), new Promise(r => setTimeout(r, 12000, null))]);
 export const coach = () => talk(E.claudeReport(store.P, IX, now()), 'Bilan avec Claude', true);
 export async function talk(prompt, title, isCheck = false) {
   M.stop(); $('.foot')?.remove(); const P = store.P, back = () => { M.stop(); M.stopListening(); home(); };

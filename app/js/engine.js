@@ -321,26 +321,52 @@ AISANCE{"adj":{"vocab":0,"grammar":0,"listen":0,"speak":0},"g":[],"t":[],"words"
 - words : 5 à 10 mots ou expressions qui m'ont manqué pendant notre échange
 Commence maintenant par la première question.`;
 }
-export function topicPrompt(P, topic) {
-  return `Let's practise my spoken English. I'm a French speaker, around level ${levelName(P.lv.speak)}. Topic: "${topic.title}". Questions to explore: ${topic.q.join(' ')}
-Act as a friendly English speaker, not a teacher. Ask me one question at a time, react naturally, and keep the conversation going for about 10 exchanges. Use vocabulary slightly above my level. After each of my answers, add one short line starting with "✎" with the most useful correction or a more natural way to say it (only if needed). At the end, give me in French: 3 things I did well, 3 to improve, and 5 useful expressions I was missing.`;
-}
 /** Applique le code renvoyé par Claude. Tout est borné et vérifié : un code abîmé ne casse rien. */
-export function applyClaude(P, ix, text, now) {
+export function applyClaude(P, ix, text, now, max = 0.5) {
   const at = text.indexOf('AISANCE'); if (at < 0) throw new Error('Je ne trouve pas de code « AISANCE{…} » dans ce texte.');
   const raw = text.slice(at + 7).trim(); let depth = 0, end = -1, str = false;
   for (let i = 0; i < raw.length; i++) { const c = raw[i]; if (str) { if (c === '\\') i++; else if (c === '"') str = false; continue; } if (c === '"') str = true; else if (c === '{') depth++; else if (c === '}' && --depth === 0) { end = i + 1; break; } }
   let o; try { o = JSON.parse(raw.slice(0, end).replace(/[“”]/g, '"')); } catch { throw new Error('Le code est incomplet. Copie toute la ligne, de AISANCE jusqu\'à la dernière accolade.'); }
-  const res = { adj: {}, g: [], t: [], words: 0, note: '' };
-  for (const k of Object.keys(SKILLS)) { const d = clamp(Number(o.adj?.[k]) || 0, -0.5, 0.5); if (d) { P.lv[k] = clamp(P.lv[k] + d, 0, 6); res.adj[k] = d; } }
+  const res = { adj: {}, g: [], t: [], words: 0, fixes: 0, note: '' };
+  for (const k of Object.keys(SKILLS)) { const d = clamp(Number(o.adj?.[k]) || 0, -max, max); if (d) { P.lv[k] = clamp(P.lv[k] + d, 0, 6); res.adj[k] = d; } }
   const arr = x => Array.isArray(x) ? x : [];
   res.g = arr(o.g).filter(id => ix.grammar.some(g => g.id === id)).slice(0, 3); res.t = arr(o.t).filter(id => ix.themeById.has(id)).slice(0, 3);
   if (res.g.length) { P.focus.g = res.g; for (const g of res.g) if (P.gram[g]) P.gram[g].due = now; } if (res.t.length) P.focus.t = res.t;
   for (const w of arr(o.words).slice(0, 15)) if (Array.isArray(w) && w[0] && w[1] && addWord(P, ix, w[0], w[1], w[2], w[3])) res.words++;
+  for (const x of arr(o.fix).slice(0, 15)) if (Array.isArray(x) && x[0] && x[1]) { addFix(P, { a: x[0], b: x[1], w: x[2] || '' }, now); res.fixes++; }
   res.note = String(o.note || '').slice(0, 300); if (res.note) P.notes.unshift({ t: now, n: res.note });
   P.history.push({ t: now, kind: 'claude', lv: { ...P.lv }, kept: null, known: Object.keys(P.cards).length, pace: P.pace });
   return res;
 }
+// ---------- Conversation ----------
+/** Lit une réponse balisée (SAY, TR, FIX, BETTER, WORD, HELP), même incomplète pendant qu'elle s'écrit. */
+export function parseTalk(text) {
+  const r = { say: '', tr: '', fixes: [], better: '', words: [], help: [] }; let last = null;
+  const cut = s => s.replace(/^["“”«\s]+|["“”»\s]+$/g, '');
+  for (const raw of String(text).replace(/[*`]/g, '').split('\n')) {
+    const m = raw.match(/^\s*(SAY|TR|FIX|BETTER|WORD|HELP)\s*:\s*(.*)$/); const k = m ? m[1] : last, v = (m ? m[2] : raw).trim(); if (m) last = k; if (!v) continue;
+    if (k === 'SAY') r.say = (r.say + ' ' + v).trim(); else if (k === 'TR') r.tr = (r.tr + ' ' + v).trim(); else if (k === 'BETTER') r.better = (r.better + ' ' + v).trim();
+    else if (k === 'FIX' && m) { const [ab, w = ''] = v.split('||'), i = ab.search(/=>|→/); if (i > 0) { const a = cut(ab.slice(0, i)), b = cut(ab.slice(i).replace(/^(=>|→)/, '')); if (a && b && norm(a) !== norm(b)) r.fixes.push({ a, b, w: w.trim() }); } }
+    else if (k === 'WORD' && m) { const p = v.split('|').map(s => s.trim()); if (p[0] && p[1]) r.words.push([p[0], p[1], p[2] || '', p[3] || '']); }
+    else if (k === 'HELP' && m) r.help.push(v.split('|').map(s => s.trim()));
+    else if (!k) r.say = (r.say + ' ' + v).trim();
+  }
+  if (/^(S|SA|SAY)$/.test(r.say)) r.say = ''; return r;
+}
+/** Code à recopier d'une version de l'app à l'autre après une conversation. */
+const uniq = (L, key) => [...new Map(L.map(x => [norm(key(x)), x])).values()].slice(0, 15);
+export const talkCode = ({ words = [], fixes = [] }) => 'AISANCE' + JSON.stringify({ words: uniq(words, w => w[0]), fix: uniq(fixes, x => x.b).map(x => [x.a, x.b, x.w]) });
+/** Niveau passé dans l'adresse (#parler-25-20-22-30) : la version ouverte dans Claude parle tout de suite au bon niveau. */
+const ORDER = ['vocab', 'grammar', 'listen', 'speak'];
+export const talkHash = P => '#parler-' + ORDER.map(k => Math.round(P.lv[k] * 10)).join('-');
+export function levelsFromHash(h) { const m = /^#parler-(\d\d?)-(\d\d?)-(\d\d?)-(\d\d?)$/.exec(h || ''); return m ? Object.fromEntries(ORDER.map((k, i) => [k, clamp(m[i + 1] / 10, 0, 6)])) : null; }
+/** Phrases corrigées : elles reviennent après 1, 3, 8 puis 21 jours, jusqu'à être acquises. */
+export function addFix(P, { a, b, w = '' }, now) {
+  P.fixes ??= []; const old = P.fixes.find(x => norm(x.b) === norm(b)), c = s => String(s).slice(0, 200);
+  if (old) { old.n = 0; old.u = now + DAY / 2; return; } P.fixes.unshift({ a: c(a), b: c(b), w: c(w), n: 0, u: now + DAY / 2 }); if (P.fixes.length > 80) P.fixes.length = 80;
+}
+export const dueFixes = (P, now) => (P.fixes || []).filter(x => x.n < 4 && x.u <= now).sort((a, b) => a.u - b.u);
+export function gradeFix(x, ok, now) { x.n = ok ? x.n + 1 : 0; x.u = now + [1, 3, 8, 21, 60][Math.min(4, x.n)] * DAY; }
 export function addWord(P, ix, en, fr, ex = '', exfr = '') {
   const c = s => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, 160); en = c(en); fr = c(fr); if (!en || !fr) return false;
   const id = 'perso:' + norm(en).replace(/[^a-z0-9]+/g, '-'); if (P.custom.some(w => w.id === id)) return false;

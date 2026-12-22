@@ -105,6 +105,8 @@ function typed(box, w, { ask, head, answers, hint, sound, quiet, full }) {
     };
   });
 }
+/** Retrouver la bonne forme d'une phrase corrigée par Claude. */
+export async function fixQ(box, x) { const r = await typed(box, { exfr: x.w }, { ask: 'Corrige ce que tu avais dit', head: `<p class="phrase" lang="en">${e(x.a)}</p>${x.w ? `<p class="mute">${e(x.w)}</p>` : ''}`, answers: [x.b], hint: x.b, full: true }); return r; }
 /** Remettre les mots dans l'ordre. */
 export function buildSentence(box, fr, en, play) {
   return new Promise(res => {

@@ -63,3 +63,19 @@ test('le code de Claude est borné et vérifié', () => {
   assert.equal(P.lv.vocab, 2.5); assert.deepEqual(r.g, ['g12']); assert.deepEqual(r.t, ['reunions']); assert.equal(r.words, 1); assert.ok(ix.byId.has('perso:to-nail-it'));
   assert.throws(() => E.applyClaude(P, ix, 'rien', T0)); assert.throws(() => E.applyClaude(P, ix, 'AISANCE{"adj":', T0));
 });
+test('les réponses de conversation sont lues, même abîmées ou en cours d\'écriture', () => {
+  const r = E.parseTalk('SAY: Oh nice! What did you cook?\nTR: Oh super ! Qu\'as-tu cuisiné ?\nFIX: I have cook yesterday => I cooked yesterday || prétérit avec yesterday\nFIX: "I am agree" → "I agree" || agree est un verbe\nFIX: same => same || rien\nBETTER: I made dinner yesterday.\nWORD: a stew | un ragoût | We had a stew. | On a mangé un ragoût.\nWORD: vide');
+  assert.equal(r.say, 'Oh nice! What did you cook?'); assert.equal(r.fixes.length, 2); assert.deepEqual(r.fixes[1], { a: 'I am agree', b: 'I agree', w: 'agree est un verbe' }); assert.equal(r.words.length, 1); assert.equal(r.better, 'I made dinner yesterday.');
+  assert.equal(E.parseTalk('SA').say, ''); assert.equal(E.parseTalk('SAY: Hel').say, 'Hel'); assert.equal(E.parseTalk('Just plain text').say, 'Just plain text'); assert.equal(E.parseTalk('**SAY:** Hi').say, 'Hi'); assert.equal(E.parseTalk('HELP: Well, I… | Eh bien, je…').help[0][1], 'Eh bien, je…');
+});
+test('les phrases corrigées reviennent, s\'espacent et finissent acquises', () => {
+  const P = E.newProfile('T'); let now = T0; E.addFix(P, { a: 'I am agree', b: 'I agree', w: '' }, now); E.addFix(P, { a: 'I\'m agree', b: 'I agree.', w: '' }, now);
+  assert.equal(P.fixes.length, 1); assert.equal(E.dueFixes(P, now).length, 0); let seen = 0; for (let d = 0; d < 60; d++) { now += E.DAY; for (const x of E.dueFixes(P, now)) { seen++; E.gradeFix(x, true, now); } }
+  assert.equal(seen, 4); E.gradeFix(P.fixes[0], false, now); assert.equal(E.dueFixes(P, now + 2 * E.DAY).length, 1);
+});
+test('le niveau et les corrections passent d\'une version de l\'app à l\'autre', () => {
+  const ix = load(), P = E.newProfile('A'); P.lv = { vocab: 2.54, grammar: 6, listen: 0.3, speak: 1.8 }; assert.deepEqual(E.levelsFromHash(E.talkHash(P)), { vocab: 2.5, grammar: 6, listen: 0.3, speak: 1.8 });
+  for (const h of ['', '#parler', '#parler-1-2-3', '#parler-x-1-1-1']) assert.equal(E.levelsFromHash(h), null);
+  const code = E.talkCode({ words: [['a gizmo', 'un bidule', 'Nice gizmo.', 'Joli bidule.']], fixes: [{ a: 'I am agree', b: 'I agree', w: 'verbe {agree}' }] }), B = E.newProfile('B'), r = E.applyClaude(B, ix, 'Voici ' + code, T0);
+  assert.equal(r.words, 1); assert.equal(r.fixes, 1); assert.equal(B.fixes[0].w, 'verbe {agree}'); assert.deepEqual(r.adj, {});
+});

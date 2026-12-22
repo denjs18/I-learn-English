@@ -5,6 +5,7 @@ Application pour apprendre l'anglais quand on est francophone, du tout début ju
 - **4 840 mots et expressions** en 57 thèmes, avec traduction, phrase d'exemple et voix
 - **28 leçons de grammaire**, 18 dialogues, 10 textes à écouter, 12 leçons de prononciation, 15 sujets de conversation, 102 verbes irréguliers
 - **Test de niveau adaptatif**, séances composées chaque jour, bilan environ une fois par semaine qui réajuste le niveau et le rythme
+- **Parler** : on raconte sa journée ou on joue une scène ; Claude répond, corrige et explique en français. Les phrases corrigées et les mots manquants reviennent dans les séances. Cette conversation utilise le compte Claude de la personne et se passe dans la version ouverte dans Claude
 - **Claude en coach** : l'app prépare un bilan de conversation ; la réponse de Claude contient un code qui règle l'app et ajoute les mots qui ont manqué
 
 Les choix pédagogiques et leurs sources sont dans [docs/METHODE.md](docs/METHODE.md).

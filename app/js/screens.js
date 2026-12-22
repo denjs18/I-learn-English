@@ -1,6 +1,6 @@
 // Les quatre onglets, les pages de détail, l'accueil des nouveaux et les réglages.
 import { $, $$, e, ic, chev, toast, modal, copy, plural, md } from './ui.js';
-import * as M from './media.js'; import * as E from './engine.js'; import * as F from './flows.js'; import { lit } from './exercises.js';
+import * as M from './media.js'; import * as E from './engine.js'; import * as F from './flows.js'; import { lit } from './exercises.js'; import * as Talk from './talk.js';
 import { store, save, use, remove, exportText, importText } from './store.js';
 let IX; let plan = null, planKey = ''; let tab = 'day';
 export const setup = ix => { IX = ix; };
@@ -35,15 +35,14 @@ function day() {
   <main class="wrap">${due ? `<section class="section"><div class="call"><h2>C'est l'heure du bilan</h2><p>Six minutes pour vérifier que l'app te donne le bon niveau, et la régler si besoin.</p><button class="btn" data-check>Faire le bilan</button></div></section>` : ''}
   <section class="section stack"><div class="row sp"><h2>Ta semaine</h2>${nDays ? `<span class="mute">${plural(nDays, 'jour')} au total</span>` : ''}</div>${weekHtml(p)}</section>
   <section class="section"><h2>Tu as un moment ?</h2><button class="item" data-quick><span class="grow"><b>Pause de 5 minutes</b><br><span class="mute">Révisions et quelques mots, sans module</span></span>${chev}</button>
-  <button class="item" data-talk><span class="grow"><b>Discuter avec Claude</b><br><span class="mute">Un sujet que tu n'as jamais abordé en anglais</span></span>${chev}</button>
+  <button class="item" data-talk><span class="grow"><b>Parler avec Claude</b><br><span class="mute">Raconte ta journée : il répond et te corrige</span></span>${chev}</button>
   ${hard.length >= 3 ? `<button class="item" data-hard><span class="grow"><b>Mots qui te résistent</b><br><span class="mute" lang="en">${hard.slice(0, 4).map(x => e(x.w.en)).join(', ')}</span></span><span class="tag hot">${hard.length}</span></button>` : ''}</section>
   ${p.notes[0] ? `<section class="section"><div class="note"><b>Le conseil de Claude</b><br>${e(p.notes[0].n)}</div></section>` : ''}</main>`, {
-    '[data-start]': () => start(() => F.session({ plan: S })), '[data-check]': () => start(F.check),
+    '[data-start]': () => start(() => F.session({ plan: S, daily: true })), '[data-check]': () => start(F.check),
     '[data-quick]': () => start(() => F.session({ plan: E.planSession(p, IX, Date.now(), { minutes: 5 }), quick: true })),
-    '[data-hard]': () => start(() => F.session({ quick: true, plan: { reviews: hard.slice(0, 15), words: [], mods: [], minutes: 5 } })), '[data-talk]': () => surprise(),
+    '[data-hard]': () => start(() => F.session({ quick: true, plan: { reviews: hard.slice(0, 15), words: [], mods: [], minutes: 5 } })), '[data-talk]': () => start(Talk.menu),
   });
 }
-function surprise() { const p = P(), t = E.nextTopic(p, IX); start(() => F.talk(E.topicPrompt(p, t), t.title)); }
 
 // ---------- Parcours ----------
 const COL = { quotidien: ['#1d3fbb', '#8fa6ff'], cuisine: ['#c2410c', '#ff9a5c'], corps: ['#b3164f', '#ff86ad'], esprit: ['#7a2fb0', '#cf9bff'], monde: ['#0b7a50', '#4fd6a0'], loisirs: ['#8a6400', '#f0c64a'], travail: ['#3d4a73', '#b3bfe6'], 'société': ['#0b7285', '#5fd0e6'], langue: ['#9c3a1e', '#f2a288'], 'parler vrai': ['#a3228f', '#f394e2'], 'mots courants': ['#4a5a1f', '#bcd06a'], 'mes mots': ['#d43d1a', '#ff7a55'] };
@@ -77,11 +76,11 @@ const LISTS = { grammar: ['Grammaire', 'Les règles qui font la différence, exp
 const listOf = k => ({ grammar: IX.grammar, dialogue: IX.dialogues, text: IX.texts, topic: IX.topics, sound: IX.sounds })[k];
 function train() {
   page(`<header class="field flat"><div class="wrap stack" style="gap:14px"><h1>Pratiquer</h1><form role="search" id="sf"><input class="inp" id="q" type="search" style="color:var(--ink)" placeholder="Chercher un mot" aria-label="Chercher un mot" autocomplete="off" autocapitalize="off"></form></div></header><main class="wrap"><section class="section" id="res" hidden></section><section class="section" id="menu">
-  <button class="item" data-talk><span class="grow"><b>Conversation avec Claude</b><br><span class="mute">Sur un sujet choisi pour te dépayser</span></span>${chev}</button>
+  <button class="item" data-talk><span class="grow"><b>Parler avec Claude</b><br><span class="mute">Raconte ta journée, joue une scène, sois corrigé</span></span>${chev}</button>${P().fixes?.length ? `<button class="item" data-fixes><span class="grow"><b>Mes phrases corrigées</b><br><span class="mute">Tes erreurs de conversation, à transformer en réflexes</span></span><span class="mute">${P().fixes.length}</span>${chev}</button>` : ''}
   ${Object.entries(LISTS).map(([k, [t, d]]) => { const L = listOf(k), n = L.filter(x => P().done[x.id]).length; return `<button class="item" data-list="${k}"><span class="grow"><b>${t}</b><br><span class="mute">${d}</span></span><span class="mute">${n ? n + ' / ' : ''}${L.length}</span>${chev}</button>`; }).join('')}
   <button class="item" data-irr><span class="grow"><b>Verbes irréguliers</b><br><span class="mute">be, was, been : à écouter et à réciter</span></span><span class="mute">${IX.irregular.length}</span>${chev}</button>
   <button class="item" data-add><span class="grow"><b>Ajouter un mot</b><br><span class="mute">Croisé au travail ou dans une série ? Mets-le dans tes révisions</span></span>${chev}</button></section></main>`, {
-    '[data-talk]': surprise, '[data-list]': b => list(b.dataset.list), '[data-irr]': irregular, '[data-add]': () => addForm(''), '[data-addq]': b => addForm(b.dataset.addq), ...wordActs,
+    '[data-talk]': () => start(Talk.menu), '[data-fixes]': () => start(Talk.fixes), '[data-list]': b => list(b.dataset.list), '[data-irr]': irregular, '[data-add]': () => addForm(''), '[data-addq]': b => addForm(b.dataset.addq), ...wordActs,
   });
   const q = $('#q'); $('#sf').onsubmit = ev => { ev.preventDefault(); q.blur(); };
   q.oninput = () => { const s = E.norm(q.value), r = $('#res'); $('#menu').hidden = !!s; r.hidden = !s; if (!s) return; r.innerHTML = found(s); };
@@ -174,4 +173,9 @@ export function onboard(extra = false) {
   };
   extra ? show() : welcome();
 }
-export function boot() { if (!store.P) return onboard(); E.addCustom(IX, store.P.custom); if (!store.P.placed) return app().onclick = null, F.placement(); home(); }
+/** Arrivée depuis l'app installée, par « Ouvrir Parler » : pas de questions, on parle au niveau reçu. */
+async function guest(lv) {
+  app().innerHTML = '<div class="boot"><strong>Aisance</strong><p>Je prépare la conversation…</p></div>'; await F.sampleReady(); await new Promise(r => setTimeout(r, 1500)); if (store.P) return;
+  const p = E.newProfile('Moi'); Object.assign(p, { lv, placed: true, guest: true, lastCheck: Date.now() }); p.history.push({ t: Date.now(), kind: 'placement', lv: { ...lv }, kept: null, known: 0, pace: 1 }); store.P = p; await save(true); boot();
+}
+export function boot() { const lv = E.levelsFromHash(location.hash); if (!store.P) return lv && window.claude?.use ? guest(lv) : onboard(); E.addCustom(IX, store.P.custom); if (!store.P.placed) return app().onclick = null, F.placement(); home(); if (Talk.resume()) return; if (/^#parler/.test(location.hash)) { if (lv && store.P.guest) store.P.lv = lv; try { history.replaceState(null, '', location.pathname); } catch { } start(Talk.menu); } }

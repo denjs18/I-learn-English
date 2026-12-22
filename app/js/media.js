@@ -21,11 +21,20 @@ async function playClip(c, speed) {
   el.src = urlNow; el.playbackRate = speed; el.preservesPitch = true;
   return new Promise((ok, no) => { el.onended = () => ok(true); el.onerror = no; el.onpause = () => { if (my !== token) ok(false); }; el.play().catch(no); });
 }
-function synth(text, british, speed) {
+const NOVELTY = /Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley/;
+/** La meilleure voix anglaise du téléphone : les voix fantaisie d'Apple sont écartées. */
+function bestVoice(want) {
+  const s = v => (v.lang.replace('_', '-') === want ? 4 : 0) + (/premium|enhanced|natural|neural/i.test(v.name + v.voiceURI) ? 3 : 0) + (/Samantha|Ava|Zoe|Evan|Nathan|Daniel|Kate|Serena|Google/.test(v.name) ? 1 : 0) - (NOVELTY.test(v.name) ? 9 : 0);
+  return speechSynthesis.getVoices().filter(v => v.lang.startsWith('en')).sort((a, b) => s(b) - s(a))[0] || null;
+}
+/** iPhone n'autorise la voix qu'après un toucher : on l'ouvre au moment de l'envoi. */
+export function unlockVoice() { if (unlockVoice.done || !('speechSynthesis' in window)) return; unlockVoice.done = true; try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } catch { } }
+export async function sayLong(text, british = false) { stop(); for (const p of text.match(/[^.!?]+[.!?]*["”']?\s*/g) || [text]) if (p.trim() && !await synth(p.trim(), british, 1, true)) return; }
+function synth(text, british, speed, chain = false) {
   return new Promise(ok => {
-    if (!('speechSynthesis' in window)) return ok(false); const my = ++token; speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text.replace(/\(.*?\)/g, '')), want = british ? 'en-GB' : 'en-US', vs = speechSynthesis.getVoices().filter(v => v.lang.replace('_', '-').startsWith('en'));
-    u.lang = want; u.voice = vs.find(v => v.lang.replace('_', '-') === want) || vs[0] || null; u.rate = speed * 0.95; u.onend = u.onerror = () => ok(my === token); speechSynthesis.speak(u); setTimeout(() => ok(false), 15000);
+    if (!('speechSynthesis' in window)) return ok(false); const my = ++token; if (!chain) speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text.replace(/\(.*?\)/g, '')), want = british ? 'en-GB' : 'en-US';
+    u.lang = want; u.voice = bestVoice(want); u.rate = speed * 0.95; u.onend = u.onerror = () => ok(my === token); speechSynthesis.speak(u); setTimeout(() => ok(false), 15000);
   });
 }
 export function stop() { token++; el.pause(); try { speechSynthesis.cancel(); } catch { } }
@@ -48,6 +57,13 @@ export function listenOnce({ lang = 'en-US', max = 9000, onPartial } = {}) {
     const t = setTimeout(() => { try { r.stop(); } catch { } setTimeout(() => end(best.length ? { heard: best } : { error: 'timeout' }), 900); }, max);
     try { r.start(); } catch { end({ error: 'start' }); }
   });
+}
+/** Dictée longue : on parle aussi longtemps qu'on veut, jusqu'à .stop(). */
+export function dictate({ lang = 'en-US', onPartial } = {}) {
+  stop(); live?.abort(); const r = live = new SR(); let text = '', over = false, res; const done = new Promise(ok => res = ok), end = x => { if (!over) { over = true; res(text ? { text } : x); } };
+  r.lang = lang; r.interimResults = true; r.continuous = true; r.onresult = v => { text = [...v.results].map(q => q[0].transcript.trim()).join(' ').trim(); onPartial?.(text); };
+  r.onerror = v => { if (['not-allowed', 'service-not-allowed', 'audio-capture', 'language-not-supported'].includes(v.error)) srOff = true; end({ error: v.error }); }; r.onend = () => end({ error: 'no-speech' });
+  try { r.start(); } catch { end({ error: 'start' }); } return { done, stop: () => { try { r.stop(); } catch { } setTimeout(() => end({ error: 'aborted' }), 1500); } };
 }
 export const stopListening = () => { try { live?.stop(); } catch { } };
 /** S'enregistrer puis se réécouter (quand la reconnaissance vocale n'est pas disponible). */

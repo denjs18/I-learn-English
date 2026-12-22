@@ -48,4 +48,5 @@ Pas de vies, de points ni de classement. Ce qui motive : une séance finie en te
 ## Ce que l'app ne fait pas
 
 - Elle ne note pas finement la prononciation. Là où la reconnaissance vocale existe, elle vérifie que les mots sont compris. Sur iPhone, elle est [peu fiable dans une app de l'écran d'accueil](https://bugs.webkit.org/show_bug.cgi?id=321436) : on s'enregistre et on se compare au modèle.
+- Dans « Parler », les corrections viennent de Claude : au plus trois par message, les plus utiles d'abord, pour ne pas couper l'envie de parler. Chaque phrase corrigée revient après un demi-jour, puis 3, 8 et 21 jours.
 - Elle ne remplace pas la conversation. C'est le rôle des échanges avec Claude, et surtout des vraies personnes.

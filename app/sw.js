@@ -1,6 +1,6 @@
 // Hors ligne : l'app et les leçons sont prises en ligne si possible, sinon dans le téléphone. Les voix sont gardées dès la première écoute.
 const SHELL = 'aisance-shell', AUDIO = 'aisance-audio';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/cabin.woff2', 'fonts/cabin-ext.woff2', 'data/content.json', 'data/audio.json', 'icons/icon-192.png', 'icons/icon-180.png', ...['app', 'ui', 'store', 'media', 'engine', 'exercises', 'flows', 'screens'].map(f => `js/${f}.js`)];
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/cabin.woff2', 'fonts/cabin-ext.woff2', 'data/content.json', 'data/audio.json', 'icons/icon-192.png', 'icons/icon-180.png', ...['app', 'ui', 'store', 'media', 'engine', 'exercises', 'flows', 'talk', 'screens'].map(f => `js/${f}.js`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil((async () => { await self.clients.claim(); await tidy(); })()));
 /** Enlève du cache les paquets de voix qui n'existent plus dans la version actuelle. */
