@@ -4,6 +4,7 @@ Relançable à volonté : seuls les textes sans fichier sont synthétisés."""
 import os, subprocess, sys, time
 import numpy as np, onnxruntime as ort
 from kokoro_onnx import Kokoro
+from dire_fr import phonemes
 from voicelib import jobs
 model, cache, w, n = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 os.makedirs(cache, exist_ok=True)
@@ -19,7 +20,8 @@ while idle < int(os.environ.get("VOIX_ATTENTE", "40")):
         short = len(text.split()) < 4
         say = text if text[-1] in ".!?" else text + "."
         try:
-            s, sr = k.create(say, voice=voice, speed=1.0 if voice[0] == "f" else 0.9 if short else 0.95, lang={"b": "en-gb", "f": "fr-fr"}.get(voice[0], "en-us"))
+            if voice[0] == "f": s, sr = k.create(phonemes(k.tokenizer, text), voice=voice, speed=1.0, is_phonemes=True)
+            else: s, sr = k.create(say, voice=voice, speed=0.9 if short else 0.95, lang="en-gb" if voice[0] == "b" else "en-us")
         except Exception as e:
             print("ECHEC", key, text, e, flush=True); open(f"{cache}/{key}.mp3", "w").close(); continue
         s = np.concatenate([np.zeros(int(sr*.06)), s, np.zeros(int(sr*.12))])
