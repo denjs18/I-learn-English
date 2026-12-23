@@ -4,7 +4,7 @@ try { const t = localStorage.getItem('aisance:theme'); if (t) S.setTheme(t); } c
 const nb = n => { const w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT); let t; while ((t = w.nextNode())) if (/ [:;!?»]|« /.test(t.data) && !t.parentElement?.closest('[lang=en],textarea')) t.data = t.data.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0'); };
 new MutationObserver(L => { for (const m of L) for (const n of m.addedNodes) if (n.nodeType === 1) nb(n); }).observe(document.body, { childList: true, subtree: true });
 addEventListener('pointerdown', M.unlock, { once: true });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { save(true); M.stop(); } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { save(true); if (!M.isTrack()) M.stop(); } });
 try {
   const [r] = await Promise.all([fetch('data/content.json').then(x => { if (!x.ok) throw new Error(x.status); return x.json(); }), open()]);
   const ix = E.indexContent(r); await M.initAudio(ix); S.setup(ix); F.setup(ix, S.home); S.boot(); F.askSample();

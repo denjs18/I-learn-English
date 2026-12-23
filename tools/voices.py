@@ -11,7 +11,7 @@ o = ort.SessionOptions(); o.intra_op_num_threads = 1; o.inter_op_num_threads = 1
 sess = ort.InferenceSession(f"{model}/k.onnx", o, providers=["CPUExecutionProvider"])
 k = Kokoro.from_session(sess, f"{model}/voices.bin")
 idle = 0
-while idle < 40:
+while idle < int(os.environ.get("VOIX_ATTENTE", "40")):
     todo = [j for i, j in enumerate(jobs()) if int(j[0][:4], 16) % n == w and not os.path.exists(f"{cache}/{j[0]}.mp3")]
     if not todo: idle += 1; time.sleep(30); continue
     idle = 0
@@ -19,7 +19,7 @@ while idle < 40:
         short = len(text.split()) < 4
         say = text if text[-1] in ".!?" else text + "."
         try:
-            s, sr = k.create(say, voice=voice, speed=0.9 if short else 0.95, lang="en-gb" if voice[0] == "b" else "en-us")
+            s, sr = k.create(say, voice=voice, speed=1.0 if voice[0] == "f" else 0.9 if short else 0.95, lang={"b": "en-gb", "f": "fr-fr"}.get(voice[0], "en-us"))
         except Exception as e:
             print("ECHEC", key, text, e, flush=True); open(f"{cache}/{key}.mp3", "w").close(); continue
         s = np.concatenate([np.zeros(int(sr*.06)), s, np.zeros(int(sr*.12))])

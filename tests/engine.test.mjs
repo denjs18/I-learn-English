@@ -79,3 +79,24 @@ test('le niveau et les corrections passent d\'une version de l\'app à l\'autre'
   const code = E.talkCode({ words: [['a gizmo', 'un bidule', 'Nice gizmo.', 'Joli bidule.']], fixes: [{ a: 'I am agree', b: 'I agree', w: 'verbe {agree}' }] }), B = E.newProfile('B'), r = E.applyClaude(B, ix, 'Voici ' + code, T0);
   assert.equal(r.words, 1); assert.equal(r.fixes, 1); assert.equal(B.fixes[0].w, 'verbe {agree}'); assert.deepEqual(r.adj, {});
 });
+test('la séance à écouter mélange révisions et nouveautés, et tient dans la durée', () => {
+  const ix = load(), P = E.newProfile('T'), rnd = seeded(7); for (const k in P.lv) P.lv[k] = 2; const W = E.newWords(P, ix, 40, T0, { rnd }); W.forEach((w, i) => { E.recordWord(P, w, 3, 'enfr', T0 - 9 * E.DAY); if (i % 2) P.cards[w.id].u = T0 + 5 * E.DAY; });
+  const it = E.planAudio(P, ix, T0, 10, w => w.th !== 'perso', rnd); assert.ok(it.length >= 20 && it.length <= 28, String(it.length)); assert.ok(it.some(x => x.fresh) && it.filter(x => x.due).length >= 12); assert.equal(new Set(it.map(x => x.w.id)).size, it.length); assert.ok(it.every(x => x.w.ex && x.w.exfr));
+  const ms = it.map(x => ({ w: 1300, en: 2400, fr: 2900, fresh: !!x.fresh })), cues = { intro: 6000, new: 2500, again: 2500, end: 1800 };
+  for (const [m, g] of [[5, 0.9], [10, 1.3], [20, 2]]) {
+    const s = E.audioScript(ms, cues, m, g); assert.ok(s.ms <= m * 6e4 + 9e4 && s.ms >= Math.min(m, 9) * 6e4 * 0.8, `${m} min -> ${(s.ms / 6e4).toFixed(1)}`);
+    let t = 0; for (const x of s.segs) { assert.equal(x.t, t); t += x.d; if (/gap|say|rep/.test(x.k)) assert.equal(x.d % 24, 0); } assert.equal(t, s.ms); assert.equal(s.segs.at(-2).c, 'end');
+    s.segs.forEach((x, j) => { if (x.k === 'say') { assert.equal(x.v, 0); assert.equal(s.segs[j + 1].k, 'en'); assert.ok(x.d > 2400); } }); for (let i = 0; i < s.used; i++) assert.ok(s.segs.some(x => x.i === i && x.k === 'say'), 'chaque phrase est demandée au moins une fois');
+  }
+  const none = E.planAudio(E.newProfile('N'), ix, T0, 10, w => w.th !== 'perso', rnd); assert.ok(none.length >= 4 && none.every(x => x.fresh));
+});
+test('la fin d\'écoute règle les révisions sans rien inventer', () => {
+  const ix = load(), P = E.newProfile('T'), [a, b, c, d] = ix.all.filter(w => w.ex); for (const w of [a, b, c]) E.recordWord(P, w, 3, 'enfr', T0 - 9 * E.DAY); P.cards[c.id].u = T0 + 9 * E.DAY; const u = P.cards[c.id].u;
+  const n = E.closeAudio(P, [{ w: a, due: true }, { w: b, due: true }, { w: c }, { w: d, fresh: true }], new Set([b.id]), T0); assert.equal(n, 3); assert.ok(P.cards[a.id].u > T0 + E.DAY); assert.ok(P.cards[b.id].u < P.cards[a.id].u); assert.equal(P.cards[c.id].u, u); assert.ok(P.cards[d.id]); assert.equal(P.listens, 1);
+});
+test('une préparation réutilise les mots connus de l\'app et passe d\'une version à l\'autre', () => {
+  const ix = load(), P = E.newProfile('A'), size = ix.all.length, d = E.parsePrep('Voici :\nTITLE: Dîner entre amis\nSCENE: You are Sam.\n**WORD:** to greet | saluer | Greet them. | Salue-les.\nWORD: a potluck | un repas partagé | It is a potluck. | C\'est un repas partagé.\nWORD: vide\nLINE: Can I bring anything? | Je peux apporter quelque chose ?\nASK: How do you know Sam? | Comment connais-tu Sam ?\nASK: How do');
+  assert.deepEqual([d.words.length, d.lines.length, d.asks.length], [2, 1, 1]); const x = E.addPrep(P, ix, d, T0); assert.equal(x.ids.length, 3); assert.equal(P.custom.length, 2); assert.ok(!ix.byId.get(x.ids[0]).id.startsWith('perso')); assert.equal(E.prepTodo(P, ix, x).length, 3); assert.equal(ix.all.length, size + 2);
+  E.recordWord(P, ix.byId.get(x.ids[1]), 3, 'enfr', T0); assert.equal(E.prepTodo(P, ix, x).length, 2); const code = E.prepCode(ix, x), ix2 = load(), B = E.newProfile('B'), r = E.applyClaude(B, ix2, 'Code : ' + code, T0); assert.equal(r.prep.title, 'Dîner entre amis'); assert.equal(r.prep.ids.length, 3); assert.equal(r.prep.asks.length, 1); assert.equal(B.history.length, 0);
+  assert.equal(E.addPrep(P, ix, { words: 'x', lines: [null, ['a']] }, T0), null); assert.throws(() => E.applyClaude(B, ix2, 'rien', T0));
+});

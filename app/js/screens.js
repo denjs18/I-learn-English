@@ -1,6 +1,6 @@
 // Les quatre onglets, les pages de détail, l'accueil des nouveaux et les réglages.
 import { $, $$, e, ic, chev, toast, modal, copy, plural, md } from './ui.js';
-import * as M from './media.js'; import * as E from './engine.js'; import * as F from './flows.js'; import { lit } from './exercises.js'; import * as Talk from './talk.js';
+import * as M from './media.js'; import * as E from './engine.js'; import * as F from './flows.js'; import { lit } from './exercises.js'; import * as Talk from './talk.js'; import * as Prep from './prep.js'; import * as Listen from './listen.js';
 import { store, save, use, remove, exportText, importText } from './store.js';
 let IX; let plan = null, planKey = ''; let tab = 'day';
 export const setup = ix => { IX = ix; };
@@ -20,7 +20,7 @@ const thTitle = id => IX.themeById.get(id)?.title || '';
 
 // ---------- Aujourd'hui ----------
 const KIND = { dialogue: 'Dialogue', text: 'Écoute', grammar: 'Grammaire', topic: 'Parler', sound: 'Prononciation' };
-function getPlan() { const p = P(), k = [p.id, E.dayKey(), p.sessions, p.minutes, Object.keys(p.cards).length, p.lastCheck, p.themes.join(), p.focus.g.join(), p.history.length].join(); if (k !== planKey) { plan = E.planSession(p, IX, Date.now()); planKey = k; } return plan; }
+function getPlan() { const p = P(), k = [p.id, E.dayKey(), p.sessions, p.minutes, Object.keys(p.cards).length, p.lastCheck, p.themes.join(), p.focus.g.join(), p.history.length, p.listens || 0, p.custom.length].join(); if (k !== planKey) { plan = E.planSession(p, IX, Date.now()); planKey = k; } return plan; }
 function weekHtml(p) {
   const t = new Date(), mon = new Date(t); mon.setDate(t.getDate() - (t.getDay() + 6) % 7);
   return `<div class="week">${['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((n, i) => { const d = new Date(mon); d.setDate(mon.getDate() + i); const k = E.dayKey(d), on = p.days[k] >= 1; return `<div class="${on ? 'on' : ''} ${k === E.dayKey() ? 'now' : ''}"><i>${on ? ic('ok') : ''}</i><span aria-label="${d.toLocaleDateString('fr-FR', { weekday: 'long' })}${on ? ', fait' : ''}">${n}</span></div>`; }).join('')}</div>`;
@@ -28,19 +28,21 @@ function weekHtml(p) {
 function day() {
   const p = P(), S = getPlan(), done = p.days[E.dayKey()] || 0, full = done >= p.minutes * 0.7, hard = E.insights(p, IX).hard, due = E.checkDue(p, Date.now()), h = new Date().getHours();
   const stops = [S.reviews.length && ['Révisions', plural(S.reviews.length, 'mot')], S.words.length && ['Mots nouveaux', S.words.length], ...S.mods.map(m => [m.x.title, KIND[m.k]]), p.minutes >= 15 && Object.values(p.cards).filter(c => c.s > 6).length >= 20 && ['Sprint', '45 s']].filter(Boolean);
-  const nDays = Object.keys(p.days).filter(k => p.days[k] >= 1).length;
+  const prep = Prep.current(p), nDays = Object.keys(p.days).filter(k => p.days[k] >= 1).length;
   page(`<header class="field"><div class="wrap"><p>${h < 5 || h >= 18 ? 'Bonsoir' : 'Bonjour'} ${e(p.name)}</p><h1>${full ? 'Séance du jour faite' : done >= 1 ? 'On continue ?' : 'Ta séance du jour'}</h1>
   <div class="route">${stops.map(([a, b]) => `<div class="stop"><i></i><b>${e(a)}</b><span>${e(b)}</span></div>`).join('')}</div>
   <button class="btn ${full ? 'white' : 'hot'} full" data-start>${full ? 'Faire une séance de plus' : `Commencer · ${p.minutes} min`}</button></div></header>
   <main class="wrap">${due ? `<section class="section"><div class="call"><h2>C'est l'heure du bilan</h2><p>Six minutes pour vérifier que l'app te donne le bon niveau, et la régler si besoin.</p><button class="btn" data-check>Faire le bilan</button></div></section>` : ''}
   <section class="section stack"><div class="row sp"><h2>Ta semaine</h2>${nDays ? `<span class="mute">${plural(nDays, 'jour')} au total</span>` : ''}</div>${weekHtml(p)}</section>
   <section class="section"><h2>Tu as un moment ?</h2><button class="item" data-quick><span class="grow"><b>Pause de 5 minutes</b><br><span class="mute">Révisions et quelques mots, sans module</span></span>${chev}</button>
+  <button class="item" data-listen><span class="grow"><b>Mode écouteurs</b><br><span class="mute">En voiture ou en marchant, sans regarder l'écran</span></span>${chev}</button>
   <button class="item" data-talk><span class="grow"><b>Parler avec Claude</b><br><span class="mute">Raconte ta journée : il répond et te corrige</span></span>${chev}</button>
+  ${prep ? `<button class="item" data-prep><span class="grow"><b>${e(prep.title)}</b><br><span class="mute">Ta préparation : ${plural(E.prepTodo(p, IX, prep).length, 'mot')} à apprendre</span></span>${chev}</button>` : ''}
   ${hard.length >= 3 ? `<button class="item" data-hard><span class="grow"><b>Mots qui te résistent</b><br><span class="mute" lang="en">${hard.slice(0, 4).map(x => e(x.w.en)).join(', ')}</span></span><span class="tag hot">${hard.length}</span></button>` : ''}</section>
   ${p.notes[0] ? `<section class="section"><div class="note"><b>Le conseil de Claude</b><br>${e(p.notes[0].n)}</div></section>` : ''}</main>`, {
     '[data-start]': () => start(() => F.session({ plan: S, daily: true })), '[data-check]': () => start(F.check),
     '[data-quick]': () => start(() => F.session({ plan: E.planSession(p, IX, Date.now(), { minutes: 5 }), quick: true })),
-    '[data-hard]': () => start(() => F.session({ quick: true, plan: { reviews: hard.slice(0, 15), words: [], mods: [], minutes: 5 } })), '[data-talk]': () => start(Talk.menu),
+    '[data-hard]': () => start(() => F.session({ quick: true, plan: { reviews: hard.slice(0, 15), words: [], mods: [], minutes: 5 } })), '[data-talk]': () => start(Talk.menu), '[data-listen]': () => start(Listen.menu), '[data-prep]': () => start(() => Prep.open(prep)),
   });
 }
 
@@ -76,11 +78,13 @@ const LISTS = { grammar: ['Grammaire', 'Les règles qui font la différence, exp
 const listOf = k => ({ grammar: IX.grammar, dialogue: IX.dialogues, text: IX.texts, topic: IX.topics, sound: IX.sounds })[k];
 function train() {
   page(`<header class="field flat"><div class="wrap stack" style="gap:14px"><h1>Pratiquer</h1><form role="search" id="sf"><input class="inp" id="q" type="search" style="color:var(--ink)" placeholder="Chercher un mot" aria-label="Chercher un mot" autocomplete="off" autocapitalize="off"></form></div></header><main class="wrap"><section class="section" id="res" hidden></section><section class="section" id="menu">
-  <button class="item" data-talk><span class="grow"><b>Parler avec Claude</b><br><span class="mute">Raconte ta journée, joue une scène, sois corrigé</span></span>${chev}</button>${P().fixes?.length ? `<button class="item" data-fixes><span class="grow"><b>Mes phrases corrigées</b><br><span class="mute">Tes erreurs de conversation, à transformer en réflexes</span></span><span class="mute">${P().fixes.length}</span>${chev}</button>` : ''}
+  <button class="item" data-talk><span class="grow"><b>Parler avec Claude</b><br><span class="mute">Raconte ta journée, joue une scène, sois corrigé</span></span>${chev}</button>
+  <button class="item" data-prepare><span class="grow"><b>Prépare-moi à…</b><br><span class="mute">Une situation qui arrive : les mots, puis la répétition</span></span>${chev}</button>
+  <button class="item" data-listen><span class="grow"><b>Mode écouteurs</b><br><span class="mute">Une phrase en français, un silence, la bonne version</span></span>${chev}</button>${P().fixes?.length ? `<button class="item" data-fixes><span class="grow"><b>Mes phrases corrigées</b><br><span class="mute">Tes erreurs de conversation, à transformer en réflexes</span></span><span class="mute">${P().fixes.length}</span>${chev}</button>` : ''}
   ${Object.entries(LISTS).map(([k, [t, d]]) => { const L = listOf(k), n = L.filter(x => P().done[x.id]).length; return `<button class="item" data-list="${k}"><span class="grow"><b>${t}</b><br><span class="mute">${d}</span></span><span class="mute">${n ? n + ' / ' : ''}${L.length}</span>${chev}</button>`; }).join('')}
   <button class="item" data-irr><span class="grow"><b>Verbes irréguliers</b><br><span class="mute">be, was, been : à écouter et à réciter</span></span><span class="mute">${IX.irregular.length}</span>${chev}</button>
   <button class="item" data-add><span class="grow"><b>Ajouter un mot</b><br><span class="mute">Croisé au travail ou dans une série ? Mets-le dans tes révisions</span></span>${chev}</button></section></main>`, {
-    '[data-talk]': () => start(Talk.menu), '[data-fixes]': () => start(Talk.fixes), '[data-list]': b => list(b.dataset.list), '[data-irr]': irregular, '[data-add]': () => addForm(''), '[data-addq]': b => addForm(b.dataset.addq), ...wordActs,
+    '[data-talk]': () => start(Talk.menu), '[data-prepare]': () => start(Prep.menu), '[data-listen]': () => start(Listen.menu), '[data-fixes]': () => start(Talk.fixes), '[data-list]': b => list(b.dataset.list), '[data-irr]': irregular, '[data-add]': () => addForm(''), '[data-addq]': b => addForm(b.dataset.addq), ...wordActs,
   });
   const q = $('#q'); $('#sf').onsubmit = ev => { ev.preventDefault(); q.blur(); };
   q.oninput = () => { const s = E.norm(q.value), r = $('#res'); $('#menu').hidden = !!s; r.hidden = !s; if (!s) return; r.innerHTML = found(s); };
@@ -125,18 +129,24 @@ function me() {
 
 // ---------- Réglages ----------
 const MIN = [[10, 'Un petit pas chaque jour'], [15, 'Le bon rythme pour progresser'], [25, 'Progression rapide'], [40, 'Immersion']];
+/** Téléchargement des voix ; fr ajoute celles du mode écouteurs. */
+async function dl(fr) {
+  const B = $$('[data-dl],[data-dlfr]'), say = t => { const d = $('#dl'); if (d) d.textContent = t; }; B.forEach(x => x.disabled = true);
+  const bad = await M.downloadAll(x => say(`${Math.round(x * 100)} %`), fr);
+  say(bad ? `${plural(bad, 'paquet')} n'ont pas pu être téléchargés. Réessaie en Wi-Fi.` : fr ? 'Le mode écouteurs marche maintenant sans connexion.' : 'Toutes les voix sont dans ton téléphone.'); B.forEach(x => x.disabled = false);
+}
 function settings() {
   const p = P(), others = store.list.filter(x => x.id !== p.id), inClaude = !!window.claude?.use, th = document.documentElement.dataset.theme || '';
   page(`${head('Réglages', 'Progrès')}<main class="wrap"><section class="section stack"><h2>Temps par jour</h2><div class="chips">${MIN.map(([m]) => `<button class="chip" data-min="${m}" aria-pressed="${p.minutes === m}">${m} min</button>`).join('')}</div></section>
   <section class="section stack"><h2>Affichage</h2><div class="chips">${[['', 'Comme le téléphone'], ['light', 'Clair'], ['dark', 'Sombre']].map(([k, t]) => `<button class="chip" data-theme="${k}" aria-pressed="${th === k}">${t}</button>`).join('')}</div></section>
   <section class="section"><h2>Profils sur ce téléphone</h2><div class="item"><span class="grow"><b>${e(p.name)}</b><br><span class="mute">En cours</span></span></div>${others.map(o => `<button class="item" data-use="${e(o.id)}"><span class="grow"><b>${e(o.name)}</b></span><span class="mute">Passer à ce profil</span>${chev}</button>`).join('')}<button class="btn ghost full" data-new>Ajouter une personne</button></section>
-  ${inClaude ? '' : `<section class="section stack"><h2>Utiliser sans connexion</h2><p>Les leçons sont déjà dans le téléphone. Les voix se téléchargent au fur et à mesure, ou d'un coup en Wi-Fi.</p><button class="btn ghost full" data-dl>Télécharger toutes les voix</button><p id="dl" class="mute" role="status"></p></section>`}
+  ${inClaude ? '' : `<section class="section stack"><h2>Utiliser sans connexion</h2><p>Les leçons sont déjà dans le téléphone. Les voix se téléchargent au fur et à mesure, ou d'un coup en Wi-Fi.</p><button class="btn ghost full" data-dl>Télécharger toutes les voix</button><button class="btn ghost full" data-dlfr>Voix du mode écouteurs</button><p id="dl" class="mute" role="status"></p></section>`}
   <section class="section stack"><h2>Sauvegarde</h2><p>${store.cloud ? 'Ta progression est aussi copiée en ligne, dans un espace privé lié à ton compte Claude.' : 'Ta progression reste sur ce téléphone. Copie-la de temps en temps dans une note, ou pour changer d\'appareil.'}</p><button class="btn ghost full" data-exp>Copier ma sauvegarde</button><details><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer">Restaurer une sauvegarde</summary><div class="stack"><textarea class="inp" id="imp" aria-label="Sauvegarde à restaurer" placeholder="Colle ici ta sauvegarde"></textarea><button class="btn" data-imp>Restaurer</button></div></details></section>
   <section class="section stack"><h2>Repartir</h2><button class="btn ghost full" data-again>Refaire le test de niveau</button><button class="btn txt" data-del>Supprimer ce profil</button></section>
   <section class="section"><details><summary class="mute" style="min-height:44px;display:flex;align-items:center;cursor:pointer">Sources et licences</summary><p class="small mute">Niveaux de vocabulaire : CEFR-J Wordlist (Tono Laboratory, TUFS) et Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). Une partie des phrases d'exemple : Tatoeba (CC BY 2.0 FR), auteurs cités dans le dépôt. Voix : Kokoro (Apache 2.0). Police : Cabin (OFL). Mémoire : algorithme FSRS.</p></details></section></main>`, {
     '[data-back]': () => go('me'), '[data-min]': b => { p.minutes = +b.dataset.min; save(); settings(); }, '[data-theme]': b => { setTheme(b.dataset.theme); settings(); },
     '[data-use]': async b => { await use(b.dataset.use); E.addCustom(IX, P().custom); toast(`Bonjour ${P().name}`); boot(); }, '[data-new]': async () => { await save(true); store.P = null; onboard(true); },
-    '[data-dl]': async b => { b.disabled = true; const bad = await M.downloadAll(x => { const d = $('#dl'); if (d) d.textContent = `${Math.round(x * 100)} %`; }); const d = $('#dl'); if (d) d.textContent = bad ? `${plural(bad, 'paquet')} n'ont pas pu être téléchargés. Réessaie en Wi-Fi.` : 'Toutes les voix sont dans ton téléphone.'; b.disabled = false; },
+    '[data-dl]': () => dl(false), '[data-dlfr]': () => dl(true),
     '[data-exp]': async () => toast(await copy(exportText()) ? 'Sauvegarde copiée : colle-la dans une note' : 'Copie refusée par le navigateur'),
     '[data-imp]': async () => { try { await importText($('#imp').value); E.addCustom(IX, P().custom); toast('Progression restaurée'); boot(); } catch (x) { toast(x instanceof SyntaxError ? 'Ce texte n\'est pas une sauvegarde complète.' : x.message); } },
     '[data-again]': () => start(F.placement), '[data-del]': async () => { if (await modal(`<h2>Supprimer ${e(p.name)} ?</h2><p>Toute sa progression sera effacée de ce téléphone.</p>`, ['Garder', 'Supprimer']) === 1) { await remove(p.id); if (store.list[0]) await use(store.list[0].id); boot(); } },

@@ -37,11 +37,44 @@ function synth(text, british, speed, chain = false) {
     u.lang = want; u.voice = bestVoice(want); u.rate = speed * 0.95; u.onend = u.onerror = () => ok(my === token); speechSynthesis.speak(u); setTimeout(() => ok(false), 15000);
   });
 }
-export function stop() { token++; el.pause(); try { speechSynthesis.cancel(); } catch { } }
+// ---- Piste du mode écouteurs ----
+/** Trame MP3 muette (24 ms, même format que les voix) : les silences font partie de la piste, l'iPhone verrouillé ne la coupe donc pas. */
+const HUSH = new Uint8Array(96); HUSH.set([0xff, 0xf3, 0x44, 0xc4]);
+const msOf = bytes => bytes / 4;                                      // 32 kbit/s : 4 octets par milliseconde
+function clipFr(w) { const t = A?.f?.[w.th]; if (!t) return null; const i = IX.themeById.get(w.th).list.indexOf(w), p = t[Math.floor(i / 60)], k = i % 60; if (!p?.l[k]) return null; let off = 0; for (let j = 0; j < k; j++) off += p.l[j]; return [p.f, off, p.l[k]]; }
+const trio = w => [clipOfWord(w, false), clipOfWord(w, true), clipFr(w)];
+export const canTrack = w => trio(w).every(Boolean);
+const frPacks = () => A?.f ? [...Object.values(A.f).flat().map(p => p.f), A.x.f] : [];
+/** Seulement les octets utiles : quelques phrases ne doivent pas coûter des dizaines de Mo en 4G. */
+async function bytes([f, off, len]) {
+  const cut = b => { if (b.byteLength < off + len) throw 0; return new Uint8Array(b.slice(off, off + len)); }; if (packs.has(f)) return cut(await packs.get(f));
+  try { const hit = await caches.match(new URL(file(f), location.href).pathname); if (hit) return cut(await hit.arrayBuffer()); } catch { }
+  const r = await fetch(file(f), { headers: { Range: `bytes=${off}-${off + len - 1}` } }); if (!r.ok) throw 0; const b = await r.arrayBuffer(); if (r.status === 206) { if (b.byteLength !== len) throw 0; return new Uint8Array(b); } packs.set(f, Promise.resolve(b)); return cut(b);
+}
+/** Rassemble les voix d'une séance : { items gardés, ms, cues, blob(segs) }. Une voix absente écarte sa phrase, pas la séance. */
+export async function gather(items, on = () => { }) {
+  const got = new Array(items.length), todo = items.map((it, i) => [i, trio(it.w)]); let n = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => { for (let j; j = todo.shift();) { try { got[j[0]] = await Promise.all(j[1].map(bytes)); } catch { } on(++n / items.length); } }));
+  const cueB = {}; if (A?.x) { let off = 0; await Promise.all(Object.entries(A.x.l).map(async ([k, l]) => { const c = [A.x.f, off, l]; off += l; if (l) try { cueB[k] = await bytes(c); } catch { } })); }
+  const keep = items.map((it, i) => i).filter(i => got[i]), B = keep.map(i => got[i]);
+  return { items: keep.map(i => items[i]), ms: keep.map((i, k) => ({ w: msOf(B[k][0].length), en: msOf(B[k][1].length), fr: msOf(B[k][2].length), fresh: !!items[i].fresh })), cues: Object.fromEntries(Object.entries(cueB).map(([k, b]) => [k, msOf(b.length)])),
+    blob: segs => new Blob(segs.flatMap(s => s.k === 'cue' ? [cueB[s.c]] : s.k === 'word' ? [B[s.i][0]] : s.k === 'en' ? [B[s.i][1]] : s.k === 'fr' ? [B[s.i][2]] : Array(Math.round(s.d / 24)).fill(HUSH)), { type: 'audio/mpeg' }) };
+}
+let track = null; export const isTrack = () => !!track;
+/** Joue une piste avec les commandes de l'écran verrouillé. on : { time(ms), state(joue), end(), prev(), next() } */
+export function playTrack(blob, on) {
+  stop(); const url = URL.createObjectURL(blob), ms = navigator.mediaSession, set = (a, f) => { try { ms?.setActionHandler(a, f); } catch { } }; let over = false;
+  const my = track = { at: () => el.currentTime * 1000, seek: t => { el.currentTime = Math.max(0, t / 1000); }, play: () => el.play().then(() => true, () => false), pause: () => el.pause(), paused: () => el.paused,
+    label: (title, artist) => { try { ms.metadata = new MediaMetadata({ title, artist, album: 'Aisance', artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }] }); } catch { } },
+    close: () => { if (over) return; over = true; if (track === my) track = null; el.onended = el.onerror = el.onpause = el.onplay = el.ontimeupdate = null; el.pause(); URL.revokeObjectURL(url); for (const a of ['play', 'pause', 'previoustrack', 'nexttrack']) set(a, null); try { ms.metadata = null; } catch { } } };
+  el.src = url; el.playbackRate = 1; el.onended = () => on.end(); el.onerror = () => on.end(true); el.onpause = () => on.state(false); el.onplay = () => on.state(true); el.ontimeupdate = () => on.time(my.at());
+  set('play', () => my.play()); set('pause', () => my.pause()); set('previoustrack', () => on.prev()); set('nexttrack', () => on.next()); return my;
+}
+export function stop() { track?.close(); token++; el.pause(); try { speechSynthesis.cancel(); } catch { } }
 export async function sayWord(w, ex = false, speed = 1) { stop(); const c = clipOfWord(w, ex); try { if (c) return await playClip(c, speed); } catch (x) { if (x?.name === 'NotAllowedError') return false; } return synth(ex ? w.ex : w.en, false, speed); }
 export async function sayText(voice, text, speed = 1) { stop(); const c = clipOfText(voice, text); try { if (c) return await playClip(c, speed); } catch (x) { if (x?.name === 'NotAllowedError') return false; } return synth(text, voice?.[0] === 'b', speed); }
 export const allPacks = () => A ? [...Object.values(A.w).flat().map(p => p.f), ...A.sf] : [];
-export async function downloadAll(on) { const L = allPacks(); let i = 0, bad = 0; for (const f of L) { try { const r = await fetch(file(f)); if (!r.ok) throw 0; await r.arrayBuffer(); } catch { bad++; } on(++i / L.length); } return bad; }
+export async function downloadAll(on, fr = false) { const L = fr ? [...new Set([...allPacks(), ...frPacks()])] : allPacks(); let i = 0, bad = 0; for (const f of L) { try { const r = await fetch(file(f)); if (!r.ok) throw 0; await r.arrayBuffer(); } catch { bad++; } on(++i / L.length); } return bad; }
 
 // ---- Micro ----
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let srOff = false;

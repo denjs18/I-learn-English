@@ -334,8 +334,9 @@ export function applyClaude(P, ix, text, now, max = 0.5) {
   if (res.g.length) { P.focus.g = res.g; for (const g of res.g) if (P.gram[g]) P.gram[g].due = now; } if (res.t.length) P.focus.t = res.t;
   for (const w of arr(o.words).slice(0, 15)) if (Array.isArray(w) && w[0] && w[1] && addWord(P, ix, w[0], w[1], w[2], w[3])) res.words++;
   for (const x of arr(o.fix).slice(0, 15)) if (Array.isArray(x) && x[0] && x[1]) { addFix(P, { a: x[0], b: x[1], w: x[2] || '' }, now); res.fixes++; }
+  if (o.prep && typeof o.prep === 'object') res.prep = addPrep(P, ix, o.prep, now);
   res.note = String(o.note || '').slice(0, 300); if (res.note) P.notes.unshift({ t: now, n: res.note });
-  P.history.push({ t: now, kind: 'claude', lv: { ...P.lv }, kept: null, known: Object.keys(P.cards).length, pace: P.pace });
+  if (Object.keys(res.adj).length || res.g.length || res.note) P.history.push({ t: now, kind: 'claude', lv: { ...P.lv }, kept: null, known: Object.keys(P.cards).length, pace: P.pace });
   return res;
 }
 // ---------- Conversation ----------
@@ -367,8 +368,62 @@ export function addFix(P, { a, b, w = '' }, now) {
 }
 export const dueFixes = (P, now) => (P.fixes || []).filter(x => x.n < 4 && x.u <= now).sort((a, b) => a.u - b.u);
 export function gradeFix(x, ok, now) { x.n = ok ? x.n + 1 : 0; x.u = now + [1, 3, 8, 21, 60][Math.min(4, x.n)] * DAY; }
+const wordId = en => 'perso:' + norm(String(en).replace(/\s+/g, ' ').trim().slice(0, 160)).replace(/[^a-z0-9]+/g, '-');
 export function addWord(P, ix, en, fr, ex = '', exfr = '') {
   const c = s => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, 160); en = c(en); fr = c(fr); if (!en || !fr) return false;
-  const id = 'perso:' + norm(en).replace(/[^a-z0-9]+/g, '-'); if (P.custom.some(w => w.id === id)) return false;
+  const id = wordId(en); if (P.custom.some(w => w.id === id)) return false;
   P.custom.push({ id, en, fr, lv: clamp(Math.floor(P.lv.vocab), 0, 5), ex: c(ex), exfr: c(exfr) }); addCustom(ix, P.custom); return true;
 }
+
+// ---------- Mode écouteurs ----------
+/** Phrases d'une séance à écouter : ce qui est à revoir, puis ce qui est fragile, plus un peu de nouveau. */
+export function planAudio(P, ix, now, minutes, ok = () => true, rnd = Math.random) {
+  const n = Math.round(minutes * 2.4), can = w => w.ex && w.exfr && ok(w), due = dueCards(P, ix, now).filter(x => can(x.w)).map(x => x.w), seen = new Set(due.map(w => w.id));
+  const weak = Object.keys(P.cards).filter(id => ix.byId.has(id) && !seen.has(id) && !P.cards[id].k).map(id => ({ w: ix.byId.get(id), r: strength(P.cards[id], now) })).filter(x => can(x.w)).sort((a, b) => a.r - b.r).map(x => x.w);
+  const known = [...due, ...weak], fresh = clamp(n - known.length, Math.round(n * 0.15), Math.max(4, Math.round(n * 0.4))), isDue = new Set(due);
+  const news = newWords(P, ix, fresh * 3, now, { rnd }).filter(can).slice(0, fresh).map(w => ({ w, fresh: true })), old = known.slice(0, n - news.length).map(w => ({ w, due: isDue.has(w) })), out = [];
+  const every = Math.max(1, Math.round(old.length / (news.length || 1))); while (old.length || news.length) { out.push(...old.splice(0, every)); if (news.length) out.push(news.shift()); } return out;
+}
+const FRAME = 24, fr = ms => Math.max(1, Math.round(ms / FRAME));
+/** Déroulé de la piste. ms : { w, en, fr } par phrase et { intro, new, again, end } pour les consignes. Durées en millisecondes, silences en trames entières.
+ *  Chaque morceau dit aussi quoi montrer : l (libellé), f (français visible), v (anglais visible). */
+export function audioScript(ms, cues, minutes, pace = 1.3) {
+  const S = [], max = minutes * 6e4; let t = 0, view = {};
+  const seg = (i, k, d, v) => { if (v) view = v; if (d > 0) { S.push({ i, k, t, d, ...view }); t += d; } }, gap = (i, d, k = 'gap', v) => seg(i, k, fr(d) * FRAME, v), cue = c => { if (cues[c]) { S.push({ i: -1, k: 'cue', c, t, d: cues[c] }); t += cues[c]; view = {}; gap(-1, 500); } };
+  const answer = m => m.en * pace + 1200, both = l => ({ l, f: 1, v: 1 }), ask = l => ({ l, f: 1, v: 0 });
+  const first = i => {
+    const m = ms[i];
+    if (m.fresh) { seg(i, 'word', m.w, both('Mot nouveau')); gap(i, 450); seg(i, 'en', m.en, { l: 'Écoute', f: 0, v: 1 }); gap(i, 500); seg(i, 'fr', m.fr, both('Écoute')); gap(i, 500); seg(i, 'en', m.en); gap(i, m.en + 700, 'rep', both('Répète')); gap(i, 500); }
+    else { seg(i, 'fr', m.fr, ask('Écoute')); gap(i, answer(m), 'say', ask('À toi, en anglais')); seg(i, 'en', m.en, both('La bonne version')); gap(i, m.en + 600, 'rep', both('Répète')); seg(i, 'en', m.en, both('La bonne version')); gap(i, 900); }
+  };
+  const again = i => { const m = ms[i]; seg(i, 'fr', m.fr, ask('Écoute')); gap(i, answer(m) * 0.85, 'say', ask('À toi, en anglais')); seg(i, 'en', m.en, both('La bonne version')); gap(i, 900); };
+  cue('intro'); let i = 0, told = false, toldNew = false;
+  while (i < ms.length && t < max - 4e4) { const to = Math.min(ms.length, i + 5); for (let k = i; k < to; k++) { if (ms[k].fresh && !toldNew) { cue('new'); toldNew = true; } first(k); } if (!told) { cue('again'); told = true; } for (let k = i; k < to; k++) again(k); i = to; }
+  for (let k = 0; i && t < max - 12e3; k++) { if (k >= i * 3) break; again(k % i); }
+  cue('end'); return { segs: S, ms: t, used: i };
+}
+/** Fin d'écoute : ce qui a manqué revient vite, ce qui était à revoir et réussi est espacé, le nouveau entre dans les révisions. */
+export function closeAudio(P, items, missed, now) {
+  let n = 0; for (const it of items) { const c = P.cards[it.w.id]; if (!c) recordWord(P, it.w, 1, 'enfr', now); else if (missed.has(it.w.id)) recordWord(P, it.w, 1, 'say', now, { isReview: true }); else if (it.due) recordWord(P, it.w, 3, 'say', now, { isReview: true }); else continue; n++; }
+  P.listens = (P.listens || 0) + 1; return n;
+}
+
+// ---------- « Prépare-moi à… » ----------
+const cells = (v, n) => { const p = v.split('|').map(s => s.trim()); return p[0] && p[1] ? [...p, '', '', ''].slice(0, n).map(s => s.slice(0, 160)) : null; };
+/** Lit une préparation balisée (TITLE, SCENE, WORD, LINE, ASK), même pendant qu'elle s'écrit. */
+export function parsePrep(text) {
+  const r = { title: '', scene: '', words: [], lines: [], asks: [] };
+  for (const raw of String(text).replace(/[*`]/g, '').split('\n')) {
+    const m = raw.match(/^\s*(TITLE|SCENE|WORD|LINE|ASK)\s*:\s*(.+)$/); if (!m) continue; const [, k, v] = m;
+    if (k === 'TITLE') r.title = v.trim().slice(0, 60); else if (k === 'SCENE') r.scene = v.trim().slice(0, 600); else { const c = cells(v, k === 'WORD' ? 4 : 2); if (c) r[k === 'WORD' ? 'words' : k === 'LINE' ? 'lines' : 'asks'].push(c); }
+  } return r;
+}
+/** Range une préparation dans le profil. Un mot déjà dans l'app garde sa fiche et sa voix ; les autres entrent dans « Mes mots ». */
+export function addPrep(P, ix, d, now) {
+  const L = x => (Array.isArray(x) ? x : []).filter(w => Array.isArray(w) && w[0] && w[1]).map(w => w.map(s => String(s ?? '').slice(0, 160))), words = L(d.words).slice(0, 12), lines = L(d.lines).slice(0, 10), asks = L(d.asks).slice(0, 6); if (!words.length && !lines.length) return null;
+  const bare = s => norm(s).replace(/^(to|a|an|the) /, ''), base = new Map(); for (const w of ix.all) if (!base.has(bare(w.en))) base.set(bare(w.en), w);
+  const ids = []; for (const w of [...words, ...lines.map(l => [l[0], l[1], '', ''])]) { let hit = base.get(bare(w[0])); if (!hit) { addWord(P, ix, ...w); hit = ix.byId.get(wordId(w[0])); } if (hit && !ids.includes(hit.id)) ids.push(hit.id); }
+  const prep = { id: 'x' + now.toString(36), t: now, title: String(d.title || 'Ma situation').slice(0, 60), scene: String(d.scene || '').slice(0, 600), ids, lines, asks }; P.preps = [prep, ...(P.preps || [])].slice(0, 12); return prep;
+}
+export const prepTodo = (P, ix, x) => x.ids.filter(id => ix.byId.has(id) && !P.cards[id]);
+export const prepCode = (ix, x) => 'AISANCE' + JSON.stringify({ prep: { title: x.title, scene: x.scene, words: x.ids.map(id => ix.byId.get(id)).filter(w => w && !x.lines.some(l => norm(l[0]) === norm(w.en))).map(w => [w.en, w.fr, w.ex, w.exfr]), lines: x.lines, asks: x.asks } });

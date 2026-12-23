@@ -1,6 +1,6 @@
 // Parler : on raconte, Claude répond à voix haute et corrige. Les corrections et les mots manquants reviennent ensuite dans les séances.
 import { $, $$, e, ic, chev, toast, modal, copy, plural } from './ui.js';
-import * as M from './media.js'; import * as E from './engine.js'; import { store, save } from './store.js'; import { foot, fixQ } from './exercises.js'; import { sampleReady, logTime } from './flows.js';
+import * as M from './media.js'; import * as E from './engine.js'; import { store, save } from './store.js'; import { foot, fixQ } from './exercises.js'; import { sampleReady, logTime } from './flows.js'; import * as Prep from './prep.js';
 let IX, home; export const setup = (ix, h) => { IX = ix; home = h; };
 /** Version de l'app ouverte dans Claude : la conversation y est intégrée. */
 const IN_CLAUDE = 'https://claude.ai/artifact/VAPCmGnCZaSNpw27RjrrXr';
@@ -17,7 +17,7 @@ export const SCENES = [
 ];
 export const topicScene = t => ({ id: 'sujet', title: t.title, brief: () => `Topic: "${t.title}". Questions to explore naturally, one at a time: ${t.q.join(' ')}` });
 
-const about = P => { const f = (P.fixes || []).slice(0, 6).map(x => `"${x.a}" → "${x.b}"`).join(' ; '); return `The learner is a French speaker. Speaking level: ${E.levelName(P.lv.speak)} (${P.lv.speak.toFixed(1)}/6), vocabulary: ${E.levelName(P.lv.vocab)}.${f ? ` Mistakes they made recently (notice if they come back): ${f}.` : ''}`; };
+export const about = P => { const f = (P.fixes || []).slice(0, 6).map(x => `"${x.a}" → "${x.b}"`).join(' ; '); return `The learner is a French speaker. Speaking level: ${E.levelName(P.lv.speak)} (${P.lv.speak.toFixed(1)}/6), vocabulary: ${E.levelName(P.lv.vocab)}.${f ? ` Mistakes they made recently (notice if they come back): ${f}.` : ''}`; };
 const rules = (P, brief) => `You are the conversation partner inside an English-learning app. ${about(P)}
 Situation: ${brief}
 
@@ -42,15 +42,15 @@ Speak naturally, at or just above my level, and ask me one question at a time. A
 When I say "bilan", stop and tell me in French what went well and what to work on. Then write this code on one line so that I can paste it into my app: AISANCE{"adj":{"vocab":0,"grammar":0,"speak":0},"g":[],"words":[["english","français","Example.","Exemple."]],"fix":[["what I said","correct sentence","explication courte en français"]],"note":"conseil en une phrase"} (adj between -0.1 and 0.1; words = up to 8 words I was missing; fix = up to 8 real mistakes I made, short sentences).
 Start now.`;
 
-const shell = (title, body) => { onkeydown = null; M.stop(); $$('.foot').forEach(f => f.remove()); $('#app').onclick = null; $('#app').innerHTML = `<div class="play wrap"><div class="top"><button class="x" aria-label="Fermer">${ic('x')}</button><h3 class="grow">${e(title)}</h3><span id="act"></span></div><div class="body in" id="box">${body}</div></div>`; scrollTo(0, 0); $('.x').onclick = () => { M.stop(); home(); }; return $('#box'); };
+export const shell = (title, body) => { onkeydown = null; M.stop(); $$('.foot').forEach(f => f.remove()); $('#app').onclick = null; $('#app').innerHTML = `<div class="play wrap"><div class="top"><button class="x" aria-label="Fermer">${ic('x')}</button><h3 class="grow">${e(title)}</h3><span id="act"></span></div><div class="body in" id="box">${body}</div></div>`; scrollTo(0, 0); $('.x').onclick = () => { M.stop(); home(); }; return $('#box'); };
 
 export function menu() {
   const P = store.P, T = P.talk, n = (P.fixes || []).length;
   const box = shell('Parler', `<h1>De quoi on parle ?</h1><p>Tu parles ou tu écris en anglais. Claude te répond, corrige tes phrases et t'explique en français. Un mot te manque ? Dis-le en français.</p>
   ${T ? `<div class="call"><h3>Conversation en cours</h3><p>${e(T.title)}</p><button class="btn" data-resume>Reprendre</button></div>` : ''}
-  <div>${SCENES.map((s, i) => `<button class="item" data-s="${i}"><span class="grow"><b>${s.title}</b><br><span class="mute">${s.sub}</span></span>${chev}</button>`).join('')}</div>
+  <div><button class="item" data-prep><span class="grow"><b>Prépare-moi à…</b><br><span class="mute">Un dîner, une réunion, un voyage : les mots, puis la répétition</span></span>${chev}</button>${SCENES.map((s, i) => `<button class="item" data-s="${i}"><span class="grow"><b>${s.title}</b><br><span class="mute">${s.sub}</span></span>${chev}</button>`).join('')}</div>
   ${n ? `<button class="btn ghost full" data-fixes>Revoir mes ${plural(n, 'phrase corrigée', 'phrases corrigées')}</button>` : ''}`);
-  box.onclick = ev => { const s = ev.target.closest('[data-s]'); if (s || ev.target.closest('[data-resume]')) M.unlockVoice(); if (s) start(SCENES[+s.dataset.s]); else if (ev.target.closest('[data-resume]')) chat(T); else if (ev.target.closest('[data-fixes]')) fixes(); };
+  box.onclick = ev => { const s = ev.target.closest('[data-s]'); if (s || ev.target.closest('[data-resume]')) M.unlockVoice(); if (s) start(SCENES[+s.dataset.s]); else if (ev.target.closest('[data-prep]')) Prep.menu(); else if (ev.target.closest('[data-resume]')) chat(T); else if (ev.target.closest('[data-fixes]')) fixes(); };
 }
 /** Autoriser le micro recharge la page dans Claude : on revient droit dans la conversation. */
 export function resume() { let on = false; try { on = sessionStorage.getItem('aisance:mic') === '1'; sessionStorage.removeItem('aisance:mic'); } catch { } const T = store.P.talk; if (!on || !T || Date.now() - T.t > 6e6) return false; chat(T); return true; }
@@ -68,11 +68,11 @@ function outside(sc) {
   <div class="call"><h3>Après la conversation</h3><p>Colle ici le code donné à la fin : tes mots manquants et tes phrases corrigées entreront dans tes séances.</p><textarea id="code" class="inp" placeholder="AISANCE{…}" aria-label="Code donné par Claude"></textarea><button class="btn" data-apply>Ajouter à mon app</button></div>`);
   box.onclick = async ev => {
     if (ev.target.closest('[data-copy]')) toast(await copy(prompt) ? 'Message copié' : 'Copie refusée par le navigateur');
-    if (ev.target.closest('[data-apply]')) try { const r = E.applyClaude(P, IX, $('#code').value, Date.now(), 0.1); await save(true); const n = r.words + r.fixes; toast(n ? `${plural(n, 'élément ajouté', 'éléments ajoutés')} à tes séances` : 'App ajustée'); home(); } catch (x) { toast(x.message); }
+    if (ev.target.closest('[data-apply]')) try { const r = E.applyClaude(P, IX, $('#code').value, Date.now(), 0.1); await save(true); if (r.prep) return Prep.open(r.prep); const n = r.words + r.fixes; toast(n ? `${plural(n, 'élément ajouté', 'éléments ajoutés')} à tes séances` : 'App ajustée'); home(); } catch (x) { toast(x.message); }
   };
 }
 
-const ERR = { rate_limited: 'Tu as atteint la limite de Claude pour le moment. Réessaie un peu plus tard.', not_granted: 'Claude n\'est pas autorisé pour cette page. Recharge-la et accepte la demande.', sampling_disabled: 'Claude n\'est pas disponible sur ce compte.', session_expired: 'Reconnecte-toi à Claude, puis reviens ici.' };
+export const ERR = { rate_limited: 'Tu as atteint la limite de Claude pour le moment. Réessaie un peu plus tard.', not_granted: 'Claude n\'est pas autorisé pour cette page. Recharge-la et accepte la demande.', sampling_disabled: 'Claude n\'est pas disponible sur ce compte.', session_expired: 'Reconnecte-toi à Claude, puis reviens ici.' };
 async function chat(T) {
   const P = store.P, sample = await sampleReady(); if (!sample) return start(SCENES.find(s => s.id === T.id) || SCENES[0]);
   const box = shell(T.title, '<div class="stack" id="log" aria-live="polite"></div>'), log = $('#log'), v = P.accent === 'gb' ? 'bf' : 'af'; box.style.paddingBottom = '200px'; let ctl, busy = false, rec = null, t0 = Date.now(), closed = false;
